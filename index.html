@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#145c32">
+<meta name="description" content="Deutsch Minimalista: diccionario monolingüe alemán en lengua fácil.">
+<title>Deutsch Minimalista</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{
+  --green:#145c32; --green2:#1e7a45; --bg:#eef3ee; --card:#ffffff;
+  --text:#14231a; --muted:#5a6e60; --line:#cfded2; --chip:#e2eee4;
+  --shadow:0 2px 14px rgba(20,92,50,.12);
+}
+@media (prefers-color-scheme:dark){
+  :root{--green:#7fd6a4;--green2:#a5e8c0;--bg:#0d1711;--card:#16241b;
+    --text:#e8f3ea;--muted:#a7bdaa;--line:#2a4032;--chip:#1d3125;
+    --shadow:0 2px 14px rgba(0,0,0,.4)}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  padding:env(safe-area-inset-top) 16px calc(28px + env(safe-area-inset-bottom))}
+main{max-width:640px;margin:0 auto}
+header{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:22px 2px 14px}
+h1{margin:0;font-size:27px;letter-spacing:-.02em;color:var(--green)}
+h1 .thin{font-weight:400}
+select{background:var(--card);color:var(--text);border:1px solid var(--line);
+  border-radius:999px;padding:6px 10px;font-size:14px}
+.searchbox{position:relative}
+input[type=search]{width:100%;font-size:19px;padding:15px 46px 15px 17px;border-radius:16px;
+  border:2px solid var(--green);background:var(--card);color:var(--text);outline:none;box-shadow:var(--shadow)}
+input[type=search]:focus{border-color:var(--green2)}
+.clear{position:absolute;right:8px;top:50%;transform:translateY(-50%);border:0;background:transparent;
+  color:var(--muted);font-size:22px;width:38px;height:38px;border-radius:50%;cursor:pointer;display:none}
+.suggest{margin:10px 0 0;padding:0;list-style:none;background:var(--card);border:1px solid var(--line);
+  border-radius:16px;overflow:hidden;box-shadow:var(--shadow);display:none}
+.suggest li button{width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);
+  padding:12px 16px;font-size:17px;color:var(--text);cursor:pointer;display:flex;justify-content:space-between;gap:10px}
+.suggest li:last-child button{border-bottom:0}
+.suggest .pos{color:var(--muted);font-size:13px;white-space:nowrap;padding-top:3px}
+.suggest .art{color:var(--green);font-weight:700}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 0}
+.pill{border:1px solid var(--line);background:var(--card);color:var(--green);border-radius:999px;
+  padding:8px 14px;font-size:15px;cursor:pointer;font-weight:600}
+.pill:active{background:var(--chip)}
+.label{font-size:12.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:20px 2px 8px;font-weight:700}
+.chips{display:flex;gap:7px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:var(--chip);color:var(--text);border-radius:999px;
+  padding:6px 12px;font-size:15px;cursor:pointer}
+.card{margin-top:20px;background:var(--card);border:1px solid var(--line);border-radius:20px;
+  padding:22px;box-shadow:var(--shadow)}
+.word{font-size:36px;font-weight:800;line-height:1.12;letter-spacing:-.01em;word-break:break-word}
+.word .art{color:var(--green)}
+.meta{margin:9px 0 0;color:var(--muted);font-size:15px;line-height:1.5}
+.meta .lvl{border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:12.5px;font-weight:700;color:var(--green)}
+.def{margin:16px 0 0;font-size:20px;line-height:1.5}
+.ex{margin:16px 0 0;padding-top:14px;border-top:1px solid var(--line);font-size:17px;line-height:1.5;color:var(--muted)}
+.ex b{color:var(--green)}
+.actions{display:flex;gap:8px;margin-top:18px;flex-wrap:wrap}
+.actions button{border:1.5px solid var(--green);background:transparent;color:var(--green);
+  border-radius:999px;padding:9px 16px;font-size:15.5px;font-weight:700;cursor:pointer}
+.actions button.on{background:var(--green);color:#fff}
+@media (prefers-color-scheme:dark){.actions button.on{color:#0d1711}}
+.none{margin-top:20px;color:var(--muted);font-size:16.5px;line-height:1.55;padding:0 2px}
+.browse{display:none;margin-top:10px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:8px 16px}
+.browse h2{font-size:15px;color:var(--green);margin:14px 0 6px}
+.browse .words{display:flex;flex-wrap:wrap;gap:6px 14px;padding-bottom:8px}
+.browse button{background:none;border:0;padding:3px 0;font-size:16px;color:var(--text);cursor:pointer}
+.browse button .art{color:var(--green);font-weight:700}
+footer{margin-top:30px;text-align:center;color:var(--muted);font-size:13px;line-height:1.6}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Deutsch <span class="thin">Minimalista</span></h1>
+    <select id="lang" aria-label="Language">
+      <option value="es">ES</option><option value="en">EN</option>
+      <option value="de">DE</option><option value="it">IT</option>
+      <option value="pt">PT</option>
+    </select>
+  </header>
+
+  <div class="searchbox">
+    <input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
+    <button class="clear" id="clear" aria-label="×">×</button>
+  </div>
+  <ul class="suggest" id="suggest"></ul>
+
+  <div class="row">
+    <button class="pill" id="random"></button>
+    <button class="pill" id="browseBtn"></button>
+  </div>
+
+  <div id="favWrap" hidden>
+    <div class="label" id="favLabel"></div>
+    <div class="chips" id="favs"></div>
+  </div>
+  <div id="recWrap" hidden>
+    <div class="label" id="recLabel"></div>
+    <div class="chips" id="recents"></div>
+  </div>
+
+  <section id="out" aria-live="polite"></section>
+  <section class="browse" id="browse"></section>
+
+  <footer id="foot"></footer>
+</main>
+
+<script src="data.js"></script>
+<script>
+"use strict";
+const WORDS = window.WORDS || [];
+const I18N = {
+  es:{ph:"Busca una palabra… p. ej. Hinweis",random:"Palabra al azar",browse:"Ver todas",favs:"Favoritas",recents:"Recientes",example:"Ejemplo",listen:"Escuchar",fav:"Favorita",none:"No está todavía en esta vista previa de 300 palabras. Prueba con otra forma: el plural o el participio también buscan.",foot:"Vista previa v1 · 300 palabras · definiciones originales en alemán fácil<br>Funciona sin conexión después de la primera visita."},
+  en:{ph:"Search a word… e.g. Hinweis",random:"Random word",browse:"Browse all",favs:"Favourites",recents:"Recent",example:"Example",listen:"Listen",fav:"Favourite",none:"Not in this 300-word preview yet. Try another form: plurals and participles also search.",foot:"Preview v1 · 300 words · original definitions in easy German<br>Works offline after the first visit."},
+  de:{ph:"Wort suchen … z. B. Hinweis",random:"Zufallswort",browse:"Alle Wörter",favs:"Favoriten",recents:"Zuletzt",example:"Beispiel",listen:"Hören",fav:"Favorit",none:"Dieses Wort ist in der Vorschau mit 300 Wörtern noch nicht da. Der Plural und das Partizip gehen auch.",foot:"Vorschau v1 · 300 Wörter · eigene Definitionen in einfachem Deutsch<br>Geht nach dem ersten Besuch auch ohne Internet."},
+  it:{ph:"Cerca una parola… es. Hinweis",random:"Parola a caso",browse:"Vedi tutte",favs:"Preferite",recents:"Recenti",example:"Esempio",listen:"Ascolta",fav:"Preferita",none:"Non è ancora in questa anteprima di 300 parole. Prova un'altra forma: anche plurale e participio cercano.",foot:"Anteprima v1 · 300 parole · definizioni originali in tedesco facile<br>Funziona offline dopo la prima visita."},
+  pt:{ph:"Busca uma palavra… ex. Hinweis",random:"Palavra aleatória",browse:"Ver todas",favs:"Favoritas",recents:"Recentes",example:"Exemplo",listen:"Ouvir",fav:"Favorita",none:"Ainda não está nesta prévia de 300 palavras. Tenta outra forma: plural e particípio também buscam.",foot:"Prévia v1 · 300 palavras · definições originais em alemão fácil<br>Funciona sem conexão depois da primeira visita."}
+};
+const $ = id => document.getElementById(id);
+const store = {
+  get(k,d){ try{ const v=JSON.parse(localStorage.getItem("deutsch-minimalista:"+k)); return v??d; }catch(e){ return d; } },
+  set(k,v){ try{ localStorage.setItem("deutsch-minimalista:"+k, JSON.stringify(v)); }catch(e){} }
+};
+let lang = store.get("lang", null);
+if(!I18N[lang]){
+  const nav = (navigator.language||"de").slice(0,2).toLowerCase();
+  lang = I18N[nav] ? nav : "de";
+}
+let favs = store.get("favs", []);
+let recents = store.get("recents", []);
+let current = null;
+
+/* Busca igual con o sin diéresis: Übung = Uebung = Ubung; Straße = Strasse. */
+const norm = s => (s||"").toLowerCase()
+  .replaceAll("ß","ss")
+  .normalize("NFD").replace(/[\u0300-\u036f]/g,"")
+  .replaceAll("ae","a").replaceAll("oe","o").replaceAll("ue","u")
+  .replaceAll("ss","s");
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const byWord = w => WORDS.find(e => e.w === w);
+
+function rank(e, q){
+  const w = norm(e.w), full = norm((e.art?e.art+" ":"")+e.w);
+  if(w === q || full === q) return 0;
+  if(w.startsWith(q)) return 1;
+  if(norm(e.extra).includes(q)) return 2;
+  if(w.includes(q)) return 3;
+  if(norm(e.def).includes(q) || norm(e.ex).includes(q)) return 4;
+  return 9;
+}
+function search(q){
+  q = norm(q.trim());
+  if(!q) return [];
+  return WORDS.map(e=>[rank(e,q),e]).filter(([r])=>r<9)
+    .sort((a,b)=>a[0]-b[0] || a[1].w.localeCompare(b[1].w,"de"))
+    .map(([,e])=>e);
+}
+
+function applyLang(){
+  const t = I18N[lang];
+  document.documentElement.lang = lang;
+  $("lang").value = lang;
+  $("q").placeholder = t.ph;
+  $("random").textContent = "↻ " + t.random;
+  $("browseBtn").textContent = t.browse;
+  $("favLabel").textContent = t.favs;
+  $("recLabel").textContent = t.recents;
+  $("foot").innerHTML = t.foot;
+  renderChips();
+  if(current) show(current, false);
+}
+function chipRow(el, list){
+  el.innerHTML = list.map(w=>{
+    const e = byWord(w); if(!e) return "";
+    return `<button class="chip" data-w="${esc(w)}">${e.art?esc(e.art)+" ":""}${esc(w)}</button>`;
+  }).join("");
+  el.querySelectorAll("button").forEach(b=>b.onclick=()=>show(byWord(b.dataset.w)));
+}
+function renderChips(){
+  $("favWrap").hidden = !favs.length;
+  $("recWrap").hidden = !recents.length;
+  chipRow($("favs"), favs);
+  chipRow($("recents"), recents);
+}
+function show(e, remember=true){
+  if(!e) return;
+  current = e;
+  const t = I18N[lang];
+  const isFav = favs.includes(e.w);
+  $("out").innerHTML = `<article class="card">
+    <div class="word">${e.art?`<span class="art">${esc(e.art)}</span> `:""}${esc(e.w)}</div>
+    <div class="meta">${[e.pos,e.gen,e.extra].filter(Boolean).map(esc).join(" · ")}
+      ${e.level?` <span class="lvl">${esc(e.level)}</span>`:""}</div>
+    <p class="def">${esc(e.def)}</p>
+    <p class="ex"><b>${esc(t.example)}:</b> ${esc(e.ex)}</p>
+    <div class="actions">
+      <button id="listen">▶ ${esc(t.listen)}</button>
+      <button id="fav" class="${isFav?"on":""}">${isFav?"★":"☆"} ${esc(t.fav)}</button>
+    </div></article>`;
+  $("listen").onclick = () => {
+    try{
+      speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance((e.art?e.art+" ":"")+e.w+". "+e.ex);
+      u.lang = "de-DE"; u.rate = .92;
+      const v = speechSynthesis.getVoices().find(v=>v.lang && v.lang.toLowerCase().startsWith("de"));
+      if(v) u.voice = v;
+      speechSynthesis.speak(u);
+    }catch(err){}
+  };
+  $("fav").onclick = () => {
+    favs = favs.includes(e.w) ? favs.filter(w=>w!==e.w) : [e.w, ...favs].slice(0,30);
+    store.set("favs", favs); renderChips(); show(e,false);
+  };
+  if(remember){
+    recents = [e.w, ...recents.filter(w=>w!==e.w)].slice(0,8);
+    store.set("recents", recents); renderChips();
+  }
+}
+function suggest(){
+  const q = $("q").value;
+  $("clear").style.display = q ? "block" : "none";
+  const list = search(q).slice(0,8);
+  const box = $("suggest");
+  if(!q.trim()){ box.style.display="none"; box.innerHTML=""; return; }
+  if(!list.length){
+    box.style.display="none"; box.innerHTML="";
+    $("out").innerHTML = `<p class="none">${esc(I18N[lang].none)}</p>`;
+    current = null; return;
+  }
+  box.innerHTML = list.map(e=>`<li><button data-w="${esc(e.w)}">
+    <span>${e.art?`<span class="art">${esc(e.art)}</span> `:""}${esc(e.w)}</span>
+    <span class="pos">${esc(e.pos)}</span></button></li>`).join("");
+  box.style.display = "block";
+  box.querySelectorAll("button").forEach(b=>b.onclick=()=>{
+    $("q").value = b.dataset.w; box.style.display="none";
+    $("clear").style.display="block"; show(byWord(b.dataset.w));
+  });
+  show(list[0], false);
+}
+$("q").addEventListener("input", suggest);
+$("q").addEventListener("keydown", ev=>{
+  if(ev.key === "Enter"){ const l = search($("q").value); if(l[0]){ show(l[0]); $("suggest").style.display="none"; } }
+});
+$("clear").onclick = ()=>{ $("q").value=""; suggest(); $("q").focus(); };
+$("lang").onchange = ()=>{ lang = $("lang").value; store.set("lang", lang); applyLang(); };
+$("random").onclick = ()=> show(WORDS[Math.floor(Math.random()*WORDS.length)]);
+$("browseBtn").onclick = ()=>{
+  const box = $("browse");
+  const open = box.style.display === "block";
+  box.style.display = open ? "none" : "block";
+  if(open || box.dataset.done) return;
+  const sorted = [...WORDS].sort((a,b)=>a.w.localeCompare(b.w,"de"));
+  let html = "", letter = "";
+  for(const e of sorted){
+    const l = e.w[0].toUpperCase().replace("Ä","A").replace("Ö","O").replace("Ü","U");
+    if(l !== letter){ if(letter) html += "</div>"; letter = l; html += `<h2>${esc(l)}</h2><div class="words">`; }
+    html += `<button data-w="${esc(e.w)}">${e.art?`<span class="art">${esc(e.art)}</span> `:""}${esc(e.w)}</button>`;
+  }
+  box.innerHTML = html + "</div>";
+  box.dataset.done = "1";
+  box.querySelectorAll("button").forEach(b=>b.onclick=()=>{
+    show(byWord(b.dataset.w)); window.scrollTo({top:0,behavior:"smooth"});
+  });
+};
+document.addEventListener("keydown", ev=>{
+  if(ev.key === "/" && document.activeElement !== $("q")){ ev.preventDefault(); $("q").focus(); }
+});
+
+applyLang();
+show(byWord("Hinweis") || WORDS[0], false);
+
+if("serviceWorker" in navigator){
+  window.addEventListener("load", ()=> navigator.serviceWorker.register("sw.js").catch(()=>{}));
+}
+</script>
+</body>
+</html>
