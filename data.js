@@ -1,4 +1,4 @@
-/* Deutsch Minimalista v3 — 600 Wörter, eigene Definitionen in einfachem Deutsch. */
+/* Deutsch Minimalista v4 — 900 Wörter, eigene Definitionen in einfachem Deutsch. */
 window.WORDS = [
  {
   "art": "der",
@@ -5999,5 +5999,3005 @@ window.WORDS = [
   "level": "A1",
   "pos": "Substantiv",
   "w": "Weihnachten"
+ },
+ {
+  "w": "eins",
+  "art": "",
+  "pos": "Zahlwort",
+  "gen": "",
+  "extra": "1",
+  "def": "Die erste Zahl. Ein Ding oder eine Person.",
+  "ex": "Ich habe eins.",
+  "level": "A1"
+ },
+ {
+  "w": "zwei",
+  "art": "",
+  "pos": "Zahlwort",
+  "gen": "",
+  "extra": "2",
+  "def": "Eins und eins zusammen.",
+  "ex": "Wir sind zwei Personen.",
+  "level": "A1"
+ },
+ {
+  "w": "drei",
+  "art": "",
+  "pos": "Zahlwort",
+  "gen": "",
+  "extra": "3",
+  "def": "Zwei und eins zusammen.",
+  "ex": "Ich habe drei Bücher.",
+  "level": "A1"
+ },
+ {
+  "w": "vier",
+  "art": "",
+  "pos": "Zahlwort",
+  "gen": "",
+  "extra": "4",
+  "def": "Drei und eins zusammen.",
+  "ex": "Das Zimmer hat vier Wände.",
+  "level": "A1"
+ },
+ {
+  "w": "fünf",
+  "art": "",
+  "pos": "Zahlwort",
+  "gen": "",
+  "extra": "5",
+  "def": "Vier und eins zusammen.",
+  "ex": "Ich habe fünf Finger an einer Hand.",
+  "level": "A1"
+ },
+ {
+  "w": "sechs",
+  "art": "",
+  "pos": "Zahlwort",
+  "gen": "",
+  "extra": "6",
+  "def": "Fünf und eins zusammen.",
+  "ex": "Der Kurs hat sechs Schüler.",
+  "level": "A1"
+ },
+ {
+  "w": "sieben",
+  "art": "",
+  "pos": "Zahlwort",
+  "gen": "",
+  "extra": "7",
+  "def": "Sechs und eins zusammen.",
+  "ex": "Eine Woche hat sieben Tage.",
+  "level": "A1"
+ },
+ {
+  "w": "acht",
+  "art": "",
+  "pos": "Zahlwort",
+  "gen": "",
+  "extra": "8",
+  "def": "Sieben und eins zusammen.",
+  "ex": "Der Unterricht beginnt um acht Uhr.",
+  "level": "A1"
+ },
+ {
+  "w": "neun",
+  "art": "",
+  "pos": "Zahlwort",
+  "gen": "",
+  "extra": "9",
+  "def": "Acht und eins zusammen.",
+  "ex": "Das Kind ist neun Jahre alt.",
+  "level": "A1"
+ },
+ {
+  "w": "zehn",
+  "art": "",
+  "pos": "Zahlwort",
+  "gen": "",
+  "extra": "10",
+  "def": "Neun und eins zusammen.",
+  "ex": "Ich habe zehn Euro.",
+  "level": "A1"
+ },
+ {
+  "w": "elf",
+  "art": "",
+  "pos": "Zahlwort",
+  "gen": "",
+  "extra": "11",
+  "def": "Zehn und eins zusammen.",
+  "ex": "Es ist elf Uhr.",
+  "level": "A1"
+ },
+ {
+  "w": "zwölf",
+  "art": "",
+  "pos": "Zahlwort",
+  "gen": "",
+  "extra": "12",
+  "def": "Elf und eins zusammen.",
+  "ex": "Ein Jahr hat zwölf Monate.",
+  "level": "A1"
+ },
+ {
+  "w": "zwanzig",
+  "art": "",
+  "pos": "Zahlwort",
+  "gen": "",
+  "extra": "20",
+  "def": "Zweimal zehn zusammen.",
+  "ex": "Sie ist zwanzig Jahre alt.",
+  "level": "A1"
+ },
+ {
+  "w": "dreißig",
+  "art": "",
+  "pos": "Zahlwort",
+  "gen": "",
+  "extra": "30",
+  "def": "Dreimal zehn zusammen.",
+  "ex": "Der Monat hat dreißig Tage.",
+  "level": "A1"
+ },
+ {
+  "w": "vierzig",
+  "art": "",
+  "pos": "Zahlwort",
+  "gen": "",
+  "extra": "40",
+  "def": "Viermal zehn zusammen.",
+  "ex": "Er ist vierzig Jahre alt.",
+  "level": "A1"
+ },
+ {
+  "w": "fünfzig",
+  "art": "",
+  "pos": "Zahlwort",
+  "gen": "",
+  "extra": "50",
+  "def": "Fünfmal zehn zusammen.",
+  "ex": "Das Buch kostet fünfzig Euro.",
+  "level": "A1"
+ },
+ {
+  "w": "sechzig",
+  "art": "",
+  "pos": "Zahlwort",
+  "gen": "",
+  "extra": "60",
+  "def": "Sechsmal zehn zusammen.",
+  "ex": "Eine Stunde hat sechzig Minuten.",
+  "level": "A1"
+ },
+ {
+  "w": "siebzig",
+  "art": "",
+  "pos": "Zahlwort",
+  "gen": "",
+  "extra": "70",
+  "def": "Siebenmal zehn zusammen.",
+  "ex": "Meine Großmutter ist siebzig Jahre alt.",
+  "level": "A1"
+ },
+ {
+  "w": "achtzig",
+  "art": "",
+  "pos": "Zahlwort",
+  "gen": "",
+  "extra": "80",
+  "def": "Achtmal zehn zusammen.",
+  "ex": "Der Zug fährt achtzig Kilometer in einer Stunde.",
+  "level": "A2"
+ },
+ {
+  "w": "neunzig",
+  "art": "",
+  "pos": "Zahlwort",
+  "gen": "",
+  "extra": "90",
+  "def": "Neunmal zehn zusammen.",
+  "ex": "Er ist neunzig Jahre alt.",
+  "level": "A1"
+ },
+ {
+  "w": "hundert",
+  "art": "",
+  "pos": "Zahlwort",
+  "gen": "",
+  "extra": "100",
+  "def": "Zehnmal zehn zusammen.",
+  "ex": "Hundert Menschen sind hier.",
+  "level": "A1"
+ },
+ {
+  "w": "tausend",
+  "art": "",
+  "pos": "Zahlwort",
+  "gen": "",
+  "extra": "1000",
+  "def": "Zehnmal hundert zusammen.",
+  "ex": "Die Stadt hat tausend Einwohner.",
+  "level": "A1"
+ },
+ {
+  "w": "erste",
+  "art": "",
+  "pos": "Ordinalzahl",
+  "gen": "",
+  "extra": "der erste · die erste · das erste",
+  "def": "Vor allen anderen. Nummer eins in einer Reihe.",
+  "ex": "Der erste Tag war schön.",
+  "level": "A1"
+ },
+ {
+  "w": "zweite",
+  "art": "",
+  "pos": "Ordinalzahl",
+  "gen": "",
+  "extra": "der zweite · die zweite · das zweite",
+  "def": "Nach dem ersten. Nummer zwei in einer Reihe.",
+  "ex": "Die zweite Übung ist einfach.",
+  "level": "A1"
+ },
+ {
+  "w": "dritte",
+  "art": "",
+  "pos": "Ordinalzahl",
+  "gen": "",
+  "extra": "der dritte · die dritte · das dritte",
+  "def": "Nach dem zweiten. Nummer drei in einer Reihe.",
+  "ex": "Das dritte Buch ist neu.",
+  "level": "A1"
+ },
+ {
+  "w": "letzte",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "der letzte · die letzte · das letzte",
+  "def": "Am Ende. Nach ihm kommt nichts mehr.",
+  "ex": "Das ist die letzte Frage.",
+  "level": "A1"
+ },
+ {
+  "w": "nächste",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "der nächste · die nächste · das nächste",
+  "def": "Direkt danach. Es kommt bald nach jetzt.",
+  "ex": "Nächste Woche fahre ich nach Bozen.",
+  "level": "A1"
+ },
+ {
+  "w": "wenige",
+  "art": "",
+  "pos": "Indefinitpronomen",
+  "gen": "",
+  "extra": "",
+  "def": "Nur eine kleine Zahl. Nicht viele.",
+  "ex": "Wenige Schüler sind heute hier.",
+  "level": "A2"
+ },
+ {
+  "w": "viele",
+  "art": "",
+  "pos": "Indefinitpronomen",
+  "gen": "",
+  "extra": "",
+  "def": "Eine große Zahl. Nicht wenige.",
+  "ex": "Viele Menschen lernen Deutsch.",
+  "level": "A1"
+ },
+ {
+  "w": "einige",
+  "art": "",
+  "pos": "Indefinitpronomen",
+  "gen": "",
+  "extra": "",
+  "def": "Eine kleine Zahl von Personen oder Sachen.",
+  "ex": "Einige Schüler kommen später.",
+  "level": "A2"
+ },
+ {
+  "w": "mehrere",
+  "art": "",
+  "pos": "Indefinitpronomen",
+  "gen": "",
+  "extra": "",
+  "def": "Mehr als zwei, aber nicht sehr viele.",
+  "ex": "Mehrere Bücher liegen auf dem Tisch.",
+  "level": "A2"
+ },
+ {
+  "w": "genug",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Es ist nicht zu wenig. Es reicht.",
+  "ex": "Ich habe genug Zeit.",
+  "level": "A1"
+ },
+ {
+  "w": "rot",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "Eine Farbe wie Blut oder eine reife Tomate.",
+  "ex": "Die Blume ist rot.",
+  "level": "A1"
+ },
+ {
+  "w": "blau",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "Eine Farbe wie der Himmel am Tag.",
+  "ex": "Das Meer ist blau.",
+  "level": "A1"
+ },
+ {
+  "w": "grün",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "Eine Farbe wie Gras und Blätter.",
+  "ex": "Der Baum ist grün.",
+  "level": "A1"
+ },
+ {
+  "w": "gelb",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "Eine Farbe wie die Sonne oder eine reife Banane.",
+  "ex": "Das Auto ist gelb.",
+  "level": "A1"
+ },
+ {
+  "w": "schwarz",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "Eine sehr dunkle Farbe, wie die Nacht.",
+  "ex": "Die Katze ist schwarz.",
+  "level": "A1"
+ },
+ {
+  "w": "weiß",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "Eine helle Farbe wie Schnee oder Milch.",
+  "ex": "Das Hemd ist weiß.",
+  "level": "A1"
+ },
+ {
+  "w": "grau",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "Eine Farbe zwischen Schwarz und Weiß.",
+  "ex": "Der Himmel ist heute grau.",
+  "level": "A1"
+ },
+ {
+  "w": "braun",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "Eine Farbe wie Holz oder Erde.",
+  "ex": "Ihre Augen sind braun.",
+  "level": "A1"
+ },
+ {
+  "w": "rosa",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "Eine helle Farbe zwischen Rot und Weiß.",
+  "ex": "Das Kleid ist rosa.",
+  "level": "A1"
+ },
+ {
+  "w": "lila",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "Eine Farbe zwischen Blau und Rot.",
+  "ex": "Die Blume ist lila.",
+  "level": "A2"
+ },
+ {
+  "w": "orange",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "Eine Farbe wie eine reife Orange, zwischen Rot und Gelb.",
+  "ex": "Die Jacke ist orange.",
+  "level": "A1"
+ },
+ {
+  "w": "bunt",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "Mit vielen Farben zusammen.",
+  "ex": "Das Bild ist bunt.",
+  "level": "A1"
+ },
+ {
+  "w": "geradeaus",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Immer gerade weiter. Nicht links und nicht rechts.",
+  "ex": "Geh geradeaus bis zur Ecke.",
+  "level": "A1"
+ },
+ {
+  "w": "zurück",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Wieder an den alten Ort. In die andere Richtung.",
+  "ex": "Ich komme morgen zurück.",
+  "level": "A1"
+ },
+ {
+  "w": "weg",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Nicht mehr hier. An einem anderen Ort.",
+  "ex": "Der Schlüssel ist weg.",
+  "level": "A1"
+ },
+ {
+  "w": "herein",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Von draußen nach drinnen, zu der Person, die spricht.",
+  "ex": "Komm bitte herein!",
+  "level": "A2"
+ },
+ {
+  "w": "hinaus",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Von drinnen nach draußen, weg von der Person, die spricht.",
+  "ex": "Die Kinder gehen hinaus in den Garten.",
+  "level": "A2"
+ },
+ {
+  "w": "drinnen",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "In einem Haus oder Raum. Nicht draußen.",
+  "ex": "Drinnen ist es warm.",
+  "level": "A2"
+ },
+ {
+  "w": "überall",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "An allen Orten. Hier und dort und überall.",
+  "ex": "Überall liegen Bücher.",
+  "level": "A2"
+ },
+ {
+  "w": "nirgendwo",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "An keinem Ort. Nicht hier und nicht dort.",
+  "ex": "Ich finde den Schlüssel nirgendwo.",
+  "level": "A2"
+ },
+ {
+  "w": "irgendwo",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "An einem Ort, aber du weißt nicht genau, wo.",
+  "ex": "Mein Handy ist irgendwo hier.",
+  "level": "A2"
+ },
+ {
+  "w": "vorgestern",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Am Tag vor gestern.",
+  "ex": "Vorgestern war ich in Bozen.",
+  "level": "A1"
+ },
+ {
+  "w": "übermorgen",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Am Tag nach morgen.",
+  "ex": "Übermorgen beginnt der Kurs.",
+  "level": "A1"
+ },
+ {
+  "w": "damals",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "In einer Zeit in der Vergangenheit.",
+  "ex": "Damals war ich ein Kind.",
+  "level": "A2"
+ },
+ {
+  "w": "früher",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "In der Vergangenheit, vor jetzt. Oder vor der normalen Zeit.",
+  "ex": "Früher wohnte ich in Kolumbien.",
+  "level": "A2"
+ },
+ {
+  "w": "inzwischen",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "In der Zeit zwischen zwei Dingen. Oder bis jetzt.",
+  "ex": "Inzwischen ist das Essen fertig.",
+  "level": "B1"
+ },
+ {
+  "w": "gleichzeitig",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Zur gleichen Zeit. Zwei Dinge passieren zusammen.",
+  "ex": "Wir sprechen gleichzeitig.",
+  "level": "B1"
+ },
+ {
+  "w": "plötzlich",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Schnell und ohne Warnung. Niemand erwartet es.",
+  "ex": "Plötzlich regnet es stark.",
+  "level": "A2"
+ },
+ {
+  "w": "endlich",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Nach langer Zeit. Du hast lange darauf gewartet.",
+  "ex": "Endlich ist der Zug da.",
+  "level": "A2"
+ },
+ {
+  "w": "schließlich",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Am Ende, nach vielen Dingen.",
+  "ex": "Schließlich finden wir eine Lösung.",
+  "level": "B1"
+ },
+ {
+  "w": "zuerst",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Am Anfang, vor allen anderen Dingen.",
+  "ex": "Zuerst trinke ich einen Kaffee.",
+  "level": "A1"
+ },
+ {
+  "w": "danach",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Nach einer Sache. Später als diese Sache.",
+  "ex": "Wir essen und danach gehen wir spazieren.",
+  "level": "A1"
+ },
+ {
+  "w": "vorher",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Vor einer Sache. Früher als diese Sache.",
+  "ex": "Vorher war ich zu Hause.",
+  "level": "A2"
+ },
+ {
+  "w": "bisher",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Bis jetzt, von früher bis heute.",
+  "ex": "Bisher ist alles gut.",
+  "level": "B1"
+ },
+ {
+  "w": "täglich",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Jeden Tag.",
+  "ex": "Ich lerne täglich Deutsch.",
+  "level": "A2"
+ },
+ {
+  "w": "denn",
+  "art": "",
+  "pos": "Konjunktion",
+  "gen": "",
+  "extra": "",
+  "def": "Du nennst den Grund. Denn steht zwischen zwei Hauptsätzen.",
+  "ex": "Ich bleibe zu Hause, denn ich bin krank.",
+  "level": "A2"
+ },
+ {
+  "w": "sondern",
+  "art": "",
+  "pos": "Konjunktion",
+  "gen": "",
+  "extra": "",
+  "def": "Nicht diese Sache, aber eine andere Sache. Es steht nach einer Verneinung.",
+  "ex": "Das ist kein Buch, sondern ein Heft.",
+  "level": "A2"
+ },
+ {
+  "w": "entweder",
+  "art": "",
+  "pos": "Konjunktion",
+  "gen": "",
+  "extra": "entweder ... oder",
+  "def": "Eine von zwei Möglichkeiten. Du wählst eine.",
+  "ex": "Entweder kommst du heute oder morgen.",
+  "level": "B1"
+ },
+ {
+  "w": "weder",
+  "art": "",
+  "pos": "Konjunktion",
+  "gen": "",
+  "extra": "weder ... noch",
+  "def": "Keine von zwei Möglichkeiten. Beide sind nicht richtig.",
+  "ex": "Er trinkt weder Kaffee noch Tee.",
+  "level": "B1"
+ },
+ {
+  "w": "falls",
+  "art": "",
+  "pos": "Konjunktion",
+  "gen": "",
+  "extra": "",
+  "def": "Wenn eine Sache passiert. Es ist eine Möglichkeit.",
+  "ex": "Falls es regnet, bleiben wir zu Hause.",
+  "level": "B1"
+ },
+ {
+  "w": "sobald",
+  "art": "",
+  "pos": "Konjunktion",
+  "gen": "",
+  "extra": "",
+  "def": "Direkt nach einer Sache. Ohne Wartezeit.",
+  "ex": "Sobald ich zu Hause bin, rufe ich dich an.",
+  "level": "B1"
+ },
+ {
+  "w": "solange",
+  "art": "",
+  "pos": "Konjunktion",
+  "gen": "",
+  "extra": "",
+  "def": "In der ganzen Zeit von einer Sache.",
+  "ex": "Solange du lernst, bleibe ich ruhig.",
+  "level": "B1"
+ },
+ {
+  "w": "bevor",
+  "art": "",
+  "pos": "Konjunktion",
+  "gen": "",
+  "extra": "",
+  "def": "Vor einer anderen Sache. Diese Sache kommt zuerst.",
+  "ex": "Bevor ich gehe, trinke ich Wasser.",
+  "level": "A2"
+ },
+ {
+  "w": "nachdem",
+  "art": "",
+  "pos": "Konjunktion",
+  "gen": "",
+  "extra": "",
+  "def": "Nach einer anderen Sache. Diese Sache ist schon fertig.",
+  "ex": "Nachdem wir gegessen haben, gehen wir spazieren.",
+  "level": "B1"
+ },
+ {
+  "w": "seitdem",
+  "art": "",
+  "pos": "Konjunktion",
+  "gen": "",
+  "extra": "",
+  "def": "Von einer Zeit in der Vergangenheit bis heute.",
+  "ex": "Seitdem ich in Meran wohne, lerne ich Deutsch.",
+  "level": "B1"
+ },
+ {
+  "w": "ob",
+  "art": "",
+  "pos": "Konjunktion",
+  "gen": "",
+  "extra": "",
+  "def": "Du weißt es nicht sicher. Es ist eine Frage in einem Satz.",
+  "ex": "Ich weiß nicht, ob er heute kommt.",
+  "level": "A2"
+ },
+ {
+  "w": "deswegen",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Du nennst die Folge. Der Grund steht davor.",
+  "ex": "Es regnet. Deswegen bleibe ich zu Hause.",
+  "level": "A2"
+ },
+ {
+  "w": "also",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Du sagst eine Folge oder ein Ergebnis.",
+  "ex": "Du bist müde, also gehst du ins Bett.",
+  "level": "A2"
+ },
+ {
+  "w": "dennoch",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Es gibt ein Problem. Du machst es trotzdem.",
+  "ex": "Es regnet. Dennoch gehen wir spazieren.",
+  "level": "B1"
+ },
+ {
+  "w": "jedoch",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Es gibt einen Gegensatz. Aber es ist so.",
+  "ex": "Er ist müde, jedoch arbeitet er weiter.",
+  "level": "B1"
+ },
+ {
+  "w": "allerdings",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Es gibt einen Gegensatz oder eine Einschränkung.",
+  "ex": "Das Buch ist gut, allerdings ist es teuer.",
+  "level": "B1"
+ },
+ {
+  "w": "übrigens",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Du sagst eine neue Information neben dem Thema.",
+  "ex": "Übrigens, morgen habe ich einen Termin.",
+  "level": "B1"
+ },
+ {
+  "w": "außerdem",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Noch eine Sache dazu. Mehr als das Erste.",
+  "ex": "Er spricht Deutsch und außerdem Italienisch.",
+  "level": "A2"
+ },
+ {
+  "w": "Gesetz",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Gesetze",
+  "def": "Eine Regel vom Staat. Alle Menschen müssen sie beachten.",
+  "ex": "Das Gesetz gilt für alle.",
+  "level": "B1"
+ },
+ {
+  "w": "Recht",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Rechte",
+  "def": "Du darfst etwas machen. Das Gesetz erlaubt es dir.",
+  "ex": "Jedes Kind hat ein Recht auf Schule.",
+  "level": "B1"
+ },
+ {
+  "w": "Pflicht",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Pflichten",
+  "def": "Du musst etwas machen. Es ist deine Aufgabe.",
+  "ex": "Es ist meine Pflicht, pünktlich zu kommen.",
+  "level": "B1"
+ },
+ {
+  "w": "Verantwortung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "meist ohne Plural",
+  "def": "Du passt auf eine Sache oder Person auf. Du trägst die Folgen.",
+  "ex": "Eltern haben Verantwortung für ihre Kinder.",
+  "level": "B1"
+ },
+ {
+  "w": "Freiheit",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Freiheiten",
+  "def": "Du kannst selbst entscheiden. Niemand kontrolliert dich.",
+  "ex": "Freiheit ist wichtig für alle Menschen.",
+  "level": "B1"
+ },
+ {
+  "w": "Frieden",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural",
+  "def": "Es gibt keinen Krieg. Die Menschen leben ruhig zusammen.",
+  "ex": "Wir wünschen uns Frieden.",
+  "level": "B1"
+ },
+ {
+  "w": "Krieg",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Kriege",
+  "def": "Länder oder Gruppen kämpfen mit Waffen gegeneinander.",
+  "ex": "Der Krieg macht viele Menschen traurig.",
+  "level": "B1"
+ },
+ {
+  "w": "Polizei",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "meist ohne Plural",
+  "def": "Diese Menschen schützen die Stadt. Sie helfen bei Gefahr und Verbrechen.",
+  "ex": "Die Polizei hilft den Menschen.",
+  "level": "A2"
+ },
+ {
+  "w": "Gericht",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Gerichte",
+  "def": "Ein Richter entscheidet dort über Recht und Unrecht.",
+  "ex": "Das Gericht entscheidet morgen.",
+  "level": "B1"
+ },
+ {
+  "w": "Strafe",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Strafen",
+  "def": "Du hast etwas Falsches gemacht. Du musst dafür bezahlen oder ins Gefängnis.",
+  "ex": "Die Strafe ist hoch.",
+  "level": "B1"
+ },
+ {
+  "w": "Firma",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Firmen",
+  "def": "Menschen arbeiten dort zusammen. Sie verkaufen Dinge oder Dienste.",
+  "ex": "Die Firma hat viele Mitarbeiter.",
+  "level": "A2"
+ },
+ {
+  "w": "Projekt",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Projekte",
+  "def": "Eine große Aufgabe mit einem Plan und einem Ziel.",
+  "ex": "Unser Projekt beginnt im Januar.",
+  "level": "A2"
+ },
+ {
+  "w": "Bewerbung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Bewerbungen",
+  "def": "Du schreibst an eine Firma: Ich möchte diese Arbeit.",
+  "ex": "Ich schreibe eine Bewerbung für die Stelle.",
+  "level": "B1"
+ },
+ {
+  "w": "Ausbildung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Ausbildungen",
+  "def": "Du lernst einen Beruf in der Schule und bei der Arbeit.",
+  "ex": "Die Ausbildung dauert drei Jahre.",
+  "level": "B1"
+ },
+ {
+  "w": "Studium",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Studien",
+  "def": "Du lernst ein Fach an einer Universität.",
+  "ex": "Mein Studium beginnt im Oktober.",
+  "level": "B1"
+ },
+ {
+  "w": "Wohnzimmer",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Wohnzimmer · wohnen + Zimmer",
+  "def": "Ein Zimmer in der Wohnung. Du sitzt dort, liest oder siehst fern.",
+  "ex": "Wir sitzen im Wohnzimmer.",
+  "level": "A1"
+ },
+ {
+  "w": "Schlafzimmer",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Schlafzimmer · schlafen + Zimmer",
+  "def": "Ein Zimmer in der Wohnung. Du schläfst dort in einem Bett.",
+  "ex": "Das Schlafzimmer ist ruhig.",
+  "level": "A1"
+ },
+ {
+  "w": "Badezimmer",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Badezimmer · Bad + Zimmer",
+  "def": "Ein Zimmer mit Dusche oder Badewanne. Du wäschst dich dort.",
+  "ex": "Das Badezimmer ist klein.",
+  "level": "A1"
+ },
+ {
+  "w": "Flur",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Flure",
+  "def": "Ein schmaler Raum in der Wohnung. Von dort gehst du in die Zimmer.",
+  "ex": "Die Schuhe stehen im Flur.",
+  "level": "A2"
+ },
+ {
+  "w": "Treppe",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Treppen",
+  "def": "Viele Stufen nach oben oder nach unten. Du gehst darauf.",
+  "ex": "Die Treppe ist steil.",
+  "level": "A1"
+ },
+ {
+  "w": "Aufzug",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Aufzüge",
+  "def": "Eine kleine Kabine in einem Haus. Sie fährt nach oben und nach unten.",
+  "ex": "Wir nehmen den Aufzug.",
+  "level": "A2"
+ },
+ {
+  "w": "Balkon",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Balkone",
+  "def": "Ein kleiner Platz außen an der Wohnung. Du sitzt dort in der Sonne.",
+  "ex": "Die Blumen stehen auf dem Balkon.",
+  "level": "A2"
+ },
+ {
+  "w": "Terrasse",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Terrassen",
+  "def": "Ein Platz draußen am Haus. Du isst oder sitzt dort.",
+  "ex": "Wir frühstücken auf der Terrasse.",
+  "level": "A2"
+ },
+ {
+  "w": "Dach",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Dächer",
+  "def": "Der obere Teil von einem Haus. Es schützt vor Regen und Schnee.",
+  "ex": "Das Dach ist rot.",
+  "level": "A2"
+ },
+ {
+  "w": "Wand",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Wände",
+  "def": "Sie ist an der Seite von einem Zimmer. Bilder hängen oft daran.",
+  "ex": "Das Bild hängt an der Wand.",
+  "level": "A1"
+ },
+ {
+  "w": "Boden",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Böden",
+  "def": "Der untere Teil von einem Zimmer. Du gehst darauf.",
+  "ex": "Der Boden ist sauber.",
+  "level": "A2"
+ },
+ {
+  "w": "Decke",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Decken",
+  "def": "Der obere Teil von einem Zimmer. Eine Lampe hängt oft daran.",
+  "ex": "Die Lampe hängt an der Decke.",
+  "level": "A2"
+ },
+ {
+  "w": "Keller",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Keller",
+  "def": "Ein Raum unter dem Haus. Du stellst dort alte Dinge hin.",
+  "ex": "Die Fahrräder stehen im Keller.",
+  "level": "A2"
+ },
+ {
+  "w": "Garage",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Garagen",
+  "def": "Ein Raum für ein Auto. Das Auto steht dort sicher.",
+  "ex": "Das Auto ist in der Garage.",
+  "level": "A2"
+ },
+ {
+  "w": "Eingang",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Eingänge",
+  "def": "Die Tür in ein Haus oder Gebäude. Du gehst dort hinein.",
+  "ex": "Der Eingang ist links.",
+  "level": "A2"
+ },
+ {
+  "w": "Ausgang",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Ausgänge",
+  "def": "Die Tür aus einem Gebäude. Du gehst dort hinaus.",
+  "ex": "Der Ausgang ist dort drüben.",
+  "level": "A2"
+ },
+ {
+  "w": "Klingel",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Klingeln",
+  "def": "Du drückst darauf an der Tür. Dann hört man einen Ton im Haus.",
+  "ex": "Die Klingel ist laut.",
+  "level": "A2"
+ },
+ {
+  "w": "Briefkasten",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Briefkästen · Brief + Kasten",
+  "def": "Ein Kasten am Haus. Der Postbote legt Briefe hinein.",
+  "ex": "Ein Brief liegt im Briefkasten.",
+  "level": "A2"
+ },
+ {
+  "w": "Heizung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Heizungen",
+  "def": "Sie macht die Wohnung warm. Im Winter ist sie an.",
+  "ex": "Die Heizung ist kaputt.",
+  "level": "A2"
+ },
+ {
+  "w": "Ofen",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Öfen",
+  "def": "Du backst Brot oder Kuchen darin. Er wird sehr heiß.",
+  "ex": "Der Kuchen ist im Ofen.",
+  "level": "A2"
+ },
+ {
+  "w": "Herd",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Herde",
+  "def": "Du kochst darauf mit Töpfen und Pfannen.",
+  "ex": "Die Suppe steht auf dem Herd.",
+  "level": "A2"
+ },
+ {
+  "w": "Waschmaschine",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Waschmaschinen",
+  "def": "Eine Maschine wäscht deine Kleidung mit Wasser.",
+  "ex": "Die Waschmaschine ist laut.",
+  "level": "A2"
+ },
+ {
+  "w": "Staubsauger",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Staubsauger",
+  "def": "Eine Maschine macht den Boden sauber. Sie saugt Staub und Schmutz.",
+  "ex": "Ich putze mit dem Staubsauger.",
+  "level": "B1"
+ },
+ {
+  "w": "Handtuch",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Handtücher",
+  "def": "Du trocknest deine Hände oder deinen Körper damit.",
+  "ex": "Das Handtuch ist nass.",
+  "level": "A1"
+ },
+ {
+  "w": "Seife",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Seifen",
+  "def": "Du wäschst deine Hände und deinen Körper damit.",
+  "ex": "Die Seife riecht gut.",
+  "level": "A1"
+ },
+ {
+  "w": "Zahnbürste",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Zahnbürsten · Zahn + Bürste",
+  "def": "Du putzt deine Zähne damit.",
+  "ex": "Meine Zahnbürste ist blau.",
+  "level": "A1"
+ },
+ {
+  "w": "Spiegel",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Spiegel",
+  "def": "Du siehst dein Gesicht darin.",
+  "ex": "Sie sieht in den Spiegel.",
+  "level": "A1"
+ },
+ {
+  "w": "Schere",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Scheren",
+  "def": "Du schneidest Papier oder Stoff damit.",
+  "ex": "Die Schere ist scharf.",
+  "level": "A1"
+ },
+ {
+  "w": "Messer",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Messer",
+  "def": "Du schneidest Essen damit. Es ist scharf.",
+  "ex": "Das Messer liegt auf dem Tisch.",
+  "level": "A1"
+ },
+ {
+  "w": "Gabel",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Gabeln",
+  "def": "Du isst damit. Sie hat vier spitze Teile.",
+  "ex": "Die Gabel ist neben dem Teller.",
+  "level": "A1"
+ },
+ {
+  "w": "Löffel",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Löffel",
+  "def": "Du isst Suppe oder Joghurt damit.",
+  "ex": "Ich brauche einen Löffel.",
+  "level": "A1"
+ },
+ {
+  "w": "Teller",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Teller",
+  "def": "Dein Essen liegt darauf.",
+  "ex": "Der Teller ist voll.",
+  "level": "A1"
+ },
+ {
+  "w": "Tasse",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Tassen",
+  "def": "Du trinkst Kaffee oder Tee daraus.",
+  "ex": "Die Tasse ist heiß.",
+  "level": "A1"
+ },
+ {
+  "w": "Glas",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Gläser",
+  "def": "Du trinkst Wasser oder Saft daraus. Es ist aus Glas und kann brechen.",
+  "ex": "Das Glas ist leer.",
+  "level": "A1"
+ },
+ {
+  "w": "Flasche",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Flaschen",
+  "def": "Wasser oder Saft ist darin. Du trinkst daraus oder gießt in ein Glas.",
+  "ex": "Die Flasche ist voll.",
+  "level": "A1"
+ },
+ {
+  "w": "Topf",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Töpfe",
+  "def": "Du kochst Suppe oder Reis darin.",
+  "ex": "Der Topf steht auf dem Herd.",
+  "level": "A2"
+ },
+ {
+  "w": "Pfanne",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Pfannen",
+  "def": "Du brätst Eier oder Fleisch darin.",
+  "ex": "Das Ei ist in der Pfanne.",
+  "level": "A2"
+ },
+ {
+  "w": "Schüssel",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Schüsseln",
+  "def": "Salat oder Suppe ist darin. Sie ist rund und tief.",
+  "ex": "Die Schüssel steht auf dem Tisch.",
+  "level": "A2"
+ },
+ {
+  "w": "Korb",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Körbe",
+  "def": "Du trägst Obst oder Brot darin.",
+  "ex": "Die Äpfel sind im Korb.",
+  "level": "A2"
+ },
+ {
+  "w": "Kiste",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Kisten",
+  "def": "Ein Kasten für Dinge. Du stellst Sachen hinein.",
+  "ex": "Die Bücher sind in der Kiste.",
+  "level": "A2"
+ },
+ {
+  "w": "Rucksack",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Rucksäcke",
+  "def": "Eine Tasche für den Rücken. Du trägst sie in der Schule oder auf Reisen.",
+  "ex": "Mein Rucksack ist schwer.",
+  "level": "A1"
+ },
+ {
+  "w": "Koffer",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Koffer",
+  "def": "Du packst deine Kleidung für eine Reise hinein.",
+  "ex": "Der Koffer steht an der Tür.",
+  "level": "A1"
+ },
+ {
+  "w": "Mahlzeit",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Mahlzeiten",
+  "def": "Frühstück, Mittagessen und Abendessen sind Mahlzeiten.",
+  "ex": "Das ist eine warme Mahlzeit.",
+  "level": "A2"
+ },
+ {
+  "w": "Vorspeise",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Vorspeisen",
+  "def": "Ein kleines Essen vor dem Hauptgericht. Zum Beispiel eine Suppe oder ein Salat.",
+  "ex": "Als Vorspeise nehme ich eine Suppe.",
+  "level": "B1"
+ },
+ {
+  "w": "Hauptgericht",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Hauptgerichte",
+  "def": "Das große Essen in der Mitte. Es kommt nach der Vorspeise.",
+  "ex": "Das Hauptgericht ist Fisch mit Reis.",
+  "level": "B1"
+ },
+ {
+  "w": "Nachtisch",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Nachtische",
+  "def": "Ein süßes Essen am Ende. Zum Beispiel Eis oder Kuchen.",
+  "ex": "Zum Nachtisch gibt es Eis.",
+  "level": "A2"
+ },
+ {
+  "w": "Gewürz",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Gewürze",
+  "def": "Es gibt dem Essen einen besonderen Geschmack. Pfeffer ist ein Gewürz.",
+  "ex": "Dieses Gewürz ist scharf.",
+  "level": "B1"
+ },
+ {
+  "w": "Pfeffer",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural",
+  "def": "Ein scharfes Gewürz, schwarz oder weiß. Du gibst ein wenig ins Essen.",
+  "ex": "Der Pfeffer macht die Suppe scharf.",
+  "level": "A2"
+ },
+ {
+  "w": "Knoblauch",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural",
+  "def": "Ein weißes Gemüse mit starkem Geruch. Du gibst es in viele Gerichte.",
+  "ex": "Ich koche mit Knoblauch.",
+  "level": "A2"
+ },
+ {
+  "w": "Gurke",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Gurken",
+  "def": "Ein langes grünes Gemüse. Du isst es oft im Salat.",
+  "ex": "Die Gurke ist frisch.",
+  "level": "A1"
+ },
+ {
+  "w": "Paprika",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Paprika",
+  "def": "Ein Gemüse in Rot, Grün oder Gelb. Es schmeckt süß oder scharf.",
+  "ex": "Die Paprika ist rot.",
+  "level": "A1"
+ },
+ {
+  "w": "Pilz",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Pilze",
+  "def": "Er wächst im Wald oder auf dem Feld. Viele Pilze kannst du essen.",
+  "ex": "Die Pilze sind in der Pfanne.",
+  "level": "A2"
+ },
+ {
+  "w": "Bohne",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Bohnen",
+  "def": "Ein kleines Gemüse, oft grün oder weiß. Du kochst es in Suppen.",
+  "ex": "Die Bohnen sind heiß.",
+  "level": "A2"
+ },
+ {
+  "w": "Mais",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural",
+  "def": "Gelbe Körner an einer Pflanze. Du isst sie warm oder im Salat.",
+  "ex": "Der Mais ist süß.",
+  "level": "A2"
+ },
+ {
+  "w": "Mehl",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "meist ohne Plural",
+  "def": "Weißes Pulver aus Getreide. Du machst Brot und Kuchen damit.",
+  "ex": "Ich brauche Mehl für den Kuchen.",
+  "level": "A2"
+ },
+ {
+  "w": "Honig",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural",
+  "def": "Er ist süß und gelb. Bienen machen ihn.",
+  "ex": "Ich esse Brot mit Honig.",
+  "level": "A1"
+ },
+ {
+  "w": "Marmelade",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Marmeladen",
+  "def": "Sie ist süß und aus Obst. Du gibst sie auf Brot.",
+  "ex": "Die Marmelade ist aus Erdbeeren.",
+  "level": "A1"
+ },
+ {
+  "w": "Schokolade",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Schokoladen",
+  "def": "Sie ist süß und braun. Kinder essen sie sehr gern.",
+  "ex": "Die Schokolade schmeckt gut.",
+  "level": "A1"
+ },
+ {
+  "w": "Eis",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "meist ohne Plural",
+  "def": "Es ist kalt und süß. Im Sommer essen viele Menschen Eis.",
+  "ex": "Das Eis ist sehr kalt.",
+  "level": "A1"
+ },
+ {
+  "w": "Sahne",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "meist ohne Plural",
+  "def": "Sie ist weiß und kommt von der Milch. Du gibst sie in Kaffee oder auf Kuchen.",
+  "ex": "Der Kuchen hat Sahne.",
+  "level": "A2"
+ },
+ {
+  "w": "Joghurt",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Joghurts",
+  "def": "Er ist weiß und ein wenig sauer. Er kommt von der Milch.",
+  "ex": "Ich esse einen Joghurt zum Frühstück.",
+  "level": "A1"
+ },
+ {
+  "w": "Wurst",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Würste",
+  "def": "Sie ist aus Fleisch. Du isst sie mit Brot oder warm.",
+  "ex": "Die Wurst ist scharf.",
+  "level": "A1"
+ },
+ {
+  "w": "Schinken",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Schinken",
+  "def": "Fleisch vom Schwein. Du isst es oft auf Brot.",
+  "ex": "Das Brot hat Schinken und Käse.",
+  "level": "A2"
+ },
+ {
+  "w": "Hähnchen",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Hähnchen",
+  "def": "Ein junges Huhn. Menschen essen sein Fleisch.",
+  "ex": "Das Hähnchen ist im Ofen.",
+  "level": "A2"
+ },
+ {
+  "w": "Rind",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Rinder",
+  "def": "Ein großes Tier auf dem Feld. Es gibt Milch und Fleisch.",
+  "ex": "Das Rind steht auf dem Feld.",
+  "level": "A2"
+ },
+ {
+  "w": "Schwein",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Schweine",
+  "def": "Ein Tier auf dem Bauernhof. Es ist oft rosa.",
+  "ex": "Das Schwein ist dick.",
+  "level": "A1"
+ },
+ {
+  "w": "Lamm",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Lämmer",
+  "def": "Ein junges Schaf. Es ist klein und weiß.",
+  "ex": "Das Lamm ist bei seiner Mutter.",
+  "level": "A2"
+ },
+ {
+  "w": "Ente",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Enten",
+  "def": "Ein Vogel am Wasser. Sie kann schwimmen und fliegen.",
+  "ex": "Die Ente schwimmt im See.",
+  "level": "A1"
+ },
+ {
+  "w": "Thunfisch",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Thunfische",
+  "def": "Ein großer Fisch im Meer. Menschen essen ihn oft aus der Dose.",
+  "ex": "Der Salat hat Thunfisch.",
+  "level": "A2"
+ },
+ {
+  "w": "Lachs",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Lachse",
+  "def": "Ein Fisch mit rosa Fleisch. Er lebt im Meer und im Fluss.",
+  "ex": "Der Lachs schmeckt gut.",
+  "level": "A2"
+ },
+ {
+  "w": "Gesundheit",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "meist ohne Plural",
+  "def": "Dein Körper ist gut und nicht krank. Sport und Schlaf helfen.",
+  "ex": "Gesundheit ist wichtig.",
+  "level": "A2"
+ },
+ {
+  "w": "Krankheit",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Krankheiten",
+  "def": "Dein Körper ist nicht gesund. Du brauchst Ruhe oder einen Arzt.",
+  "ex": "Die Krankheit dauert eine Woche.",
+  "level": "A2"
+ },
+ {
+  "w": "Unfall",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Unfälle",
+  "def": "Etwas Schlimmes passiert plötzlich. Zum Beispiel mit einem Auto.",
+  "ex": "Der Unfall war auf der Straße.",
+  "level": "A2"
+ },
+ {
+  "w": "Verletzung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Verletzungen",
+  "def": "Dein Körper ist nach einem Unfall oder Sport kaputt. Es tut weh.",
+  "ex": "Die Verletzung am Bein tut weh.",
+  "level": "B1"
+ },
+ {
+  "w": "Wunde",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Wunden",
+  "def": "Die Haut ist offen und blutet vielleicht. Ein Arzt macht sie sauber.",
+  "ex": "Die Wunde ist klein.",
+  "level": "B1"
+ },
+ {
+  "w": "Knochen",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Knochen",
+  "def": "Er ist hart und weiß in deinem Körper. Alle Knochen zusammen halten dich.",
+  "ex": "Der Knochen im Arm ist gebrochen.",
+  "level": "A2"
+ },
+ {
+  "w": "Muskel",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Muskeln",
+  "def": "Er bewegt deinen Körper. Mit Sport werden Muskeln stark.",
+  "ex": "Meine Muskeln tun weh.",
+  "level": "B1"
+ },
+ {
+  "w": "Gehirn",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Gehirne",
+  "def": "Es ist in deinem Kopf. Du denkst und erinnerst dich damit.",
+  "ex": "Das Gehirn braucht Schlaf.",
+  "level": "B1"
+ },
+ {
+  "w": "Lunge",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Lungen",
+  "def": "Sie ist in deiner Brust. Du atmest damit.",
+  "ex": "Rauchen ist schlecht für die Lunge.",
+  "level": "B1"
+ },
+ {
+  "w": "Leber",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Lebern",
+  "def": "Sie ist in deinem Bauch. Sie macht dein Blut sauber.",
+  "ex": "Die Leber ist ein wichtiges Organ.",
+  "level": "B1"
+ },
+ {
+  "w": "Niere",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Nieren",
+  "def": "Sie ist in deinem Rücken. Sie macht Wasser aus dem Körper sauber.",
+  "ex": "Jeder Mensch hat zwei Nieren.",
+  "level": "B1"
+ },
+ {
+  "w": "Magen",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Mägen",
+  "def": "Das Essen geht dorthin. Wenn du hungrig bist, fühlst du ihn.",
+  "ex": "Mein Magen tut weh.",
+  "level": "A2"
+ },
+ {
+  "w": "Blutdruck",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural · Blut + Druck",
+  "def": "Die Kraft vom Blut in deinem Körper. Ein Arzt misst ihn.",
+  "ex": "Mein Blutdruck ist zu hoch.",
+  "level": "B1"
+ },
+ {
+  "w": "Temperatur",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Temperaturen",
+  "def": "So warm oder kalt ist es. Du misst sie in Grad.",
+  "ex": "Die Temperatur ist heute zwanzig Grad.",
+  "level": "A2"
+ },
+ {
+  "w": "Erkältung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Erkältungen",
+  "def": "Du bist ein wenig krank. Deine Nase läuft und du hustest.",
+  "ex": "Ich habe eine Erkältung.",
+  "level": "A2"
+ },
+ {
+  "w": "Grippe",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Grippen",
+  "def": "Eine Krankheit mit Fieber und Schmerzen. Sie ist stärker als eine Erkältung.",
+  "ex": "Die Grippe dauert oft eine Woche.",
+  "level": "A2"
+ },
+ {
+  "w": "Allergie",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Allergien",
+  "def": "Dein Körper reagiert schlecht auf etwas. Zum Beispiel auf Pollen oder Nüsse.",
+  "ex": "Er hat eine Allergie gegen Nüsse.",
+  "level": "B1"
+ },
+ {
+  "w": "Infektion",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Infektionen",
+  "def": "Viren oder Bakterien machen dich krank.",
+  "ex": "Die Infektion ist im Hals.",
+  "level": "B1"
+ },
+ {
+  "w": "Virus",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Viren",
+  "def": "Es ist sehr klein und macht Menschen krank. Grippe kommt von einem Virus.",
+  "ex": "Das Virus macht viele Menschen krank.",
+  "level": "B1"
+ },
+ {
+  "w": "Impfung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Impfungen",
+  "def": "Ein Arzt gibt dir eine Spritze. Sie schützt dich vor einer Krankheit.",
+  "ex": "Die Impfung schützt vor Grippe.",
+  "level": "B1"
+ },
+ {
+  "w": "Stau",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Staus",
+  "def": "Viele Autos stehen auf der Straße. Sie fahren sehr langsam oder gar nicht.",
+  "ex": "Auf der Autobahn ist ein Stau.",
+  "level": "A2"
+ },
+ {
+  "w": "Baustelle",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Baustellen",
+  "def": "Arbeiter bauen dort ein Haus oder eine Straße. Es ist oft laut.",
+  "ex": "Die Baustelle ist vor unserem Haus.",
+  "level": "B1"
+ },
+ {
+  "w": "Umleitung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Umleitungen",
+  "def": "Die Straße ist zu. Du musst einen anderen Weg fahren.",
+  "ex": "Die Umleitung ist lang.",
+  "level": "B1"
+ },
+ {
+  "w": "Kreuzung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Kreuzungen",
+  "def": "Zwei Straßen treffen sich dort. Autos fahren in vier Richtungen.",
+  "ex": "An der Kreuzung ist eine Ampel.",
+  "level": "A2"
+ },
+ {
+  "w": "Ampel",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Ampeln",
+  "def": "Sie zeigt Rot, Gelb und Grün. Bei Rot musst du warten.",
+  "ex": "Die Ampel ist rot.",
+  "level": "A1"
+ },
+ {
+  "w": "Bürgersteig",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Bürgersteige",
+  "def": "Der Weg neben der Straße für Menschen. Autos fahren nicht dort.",
+  "ex": "Die Kinder gehen auf dem Bürgersteig.",
+  "level": "B1"
+ },
+ {
+  "w": "Radweg",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Radwege",
+  "def": "Ein Weg nur für Fahrräder. Autos dürfen dort nicht fahren.",
+  "ex": "Der Radweg ist neben der Straße.",
+  "level": "A2"
+ },
+ {
+  "w": "Autobahn",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Autobahnen",
+  "def": "Eine große Straße für Autos. Sie fahren dort sehr schnell.",
+  "ex": "Wir fahren auf der Autobahn nach Bozen.",
+  "level": "A2"
+ },
+ {
+  "w": "Tunnel",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Tunnel",
+  "def": "Ein Weg unter einem Berg oder unter der Erde.",
+  "ex": "Der Tunnel ist lang und dunkel.",
+  "level": "A2"
+ },
+ {
+  "w": "Brücke",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Brücken",
+  "def": "Sie geht über einen Fluss oder eine Straße. Du gehst oder fährst darüber.",
+  "ex": "Die Brücke geht über den Fluss.",
+  "level": "A2"
+ },
+ {
+  "w": "abholen",
+  "art": "",
+  "pos": "Verb, trennbar",
+  "gen": "",
+  "extra": "holt ab · holte ab · hat abgeholt",
+  "def": "Du gehst zu einem Ort. Du nimmst eine Person oder Sache mit.",
+  "ex": "Ich hole dich am Bahnhof ab.",
+  "level": "A2"
+ },
+ {
+  "w": "abgeben",
+  "art": "",
+  "pos": "Verb, trennbar",
+  "gen": "",
+  "extra": "gibt ab · gab ab · hat abgegeben",
+  "def": "Du gibst eine Sache an eine andere Person oder Stelle.",
+  "ex": "Bitte gib den Schlüssel an der Rezeption ab.",
+  "level": "A2"
+ },
+ {
+  "w": "anbieten",
+  "art": "",
+  "pos": "Verb, trennbar",
+  "gen": "",
+  "extra": "bietet an · bot an · hat angeboten",
+  "def": "Du sagst: Du kannst das haben oder machen.",
+  "ex": "Sie bietet mir einen Kaffee an.",
+  "level": "A2"
+ },
+ {
+  "w": "annehmen",
+  "art": "",
+  "pos": "Verb, trennbar",
+  "gen": "",
+  "extra": "nimmt an · nahm an · hat angenommen",
+  "def": "Du sagst Ja zu einer Sache. Du nimmst sie.",
+  "ex": "Er nimmt die Einladung an.",
+  "level": "B1"
+ },
+ {
+  "w": "ablehnen",
+  "art": "",
+  "pos": "Verb, trennbar",
+  "gen": "",
+  "extra": "lehnte ab · hat abgelehnt",
+  "def": "Du sagst Nein zu einer Sache. Du willst sie nicht.",
+  "ex": "Sie lehnt das Angebot ab.",
+  "level": "B1"
+ },
+ {
+  "w": "anmelden",
+  "art": "",
+  "pos": "Verb, trennbar",
+  "gen": "",
+  "extra": "meldet an · meldete an · hat angemeldet",
+  "def": "Du schreibst deinen Namen in eine Liste. Dann darfst du mitmachen.",
+  "ex": "Ich melde mich für den Kurs an.",
+  "level": "A2"
+ },
+ {
+  "w": "abmelden",
+  "art": "",
+  "pos": "Verb, trennbar",
+  "gen": "",
+  "extra": "meldet ab · meldete ab · hat abgemeldet",
+  "def": "Du sagst: Ich mache nicht mehr mit. Dein Name geht aus der Liste.",
+  "ex": "Er meldet sich vom Kurs ab.",
+  "level": "A2"
+ },
+ {
+  "w": "anrufen",
+  "art": "",
+  "pos": "Verb, trennbar",
+  "gen": "",
+  "extra": "ruft an · rief an · hat angerufen",
+  "def": "Du sprichst am Telefon mit einer Person.",
+  "ex": "Ich rufe dich heute Abend an.",
+  "level": "A1"
+ },
+ {
+  "w": "zurückrufen",
+  "art": "",
+  "pos": "Verb, trennbar",
+  "gen": "",
+  "extra": "ruft zurück · rief zurück · hat zurückgerufen",
+  "def": "Eine Person hat dich angerufen. Jetzt rufst du sie an.",
+  "ex": "Bitte rufen Sie mich später zurück.",
+  "level": "A2"
+ },
+ {
+  "w": "aussprechen",
+  "art": "",
+  "pos": "Verb, trennbar",
+  "gen": "",
+  "extra": "spricht aus · sprach aus · hat ausgesprochen",
+  "def": "Du sagst ein Wort laut und richtig.",
+  "ex": "Wie spricht man dieses Wort aus?",
+  "level": "A2"
+ },
+ {
+  "w": "übersetzen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "übersetzte · hat übersetzt",
+  "def": "Du sagst einen Text in einer anderen Sprache.",
+  "ex": "Kannst du den Satz ins Deutsche übersetzen?",
+  "level": "A2"
+ },
+ {
+  "w": "buchstabieren",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "buchstabierte · hat buchstabiert",
+  "def": "Du sagst die Buchstaben von einem Wort einzeln.",
+  "ex": "Bitte buchstabieren Sie Ihren Namen.",
+  "level": "A1"
+ },
+ {
+  "w": "korrigieren",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "korrigierte · hat korrigiert",
+  "def": "Du machst einen Fehler richtig.",
+  "ex": "Der Lehrer korrigiert die Texte.",
+  "level": "A2"
+ },
+ {
+  "w": "beschreiben",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "beschrieb · hat beschrieben",
+  "def": "Du sagst mit Worten, wie eine Person oder Sache ist.",
+  "ex": "Beschreibe bitte dein Zimmer.",
+  "level": "A2"
+ },
+ {
+  "w": "berichten",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "berichtete · hat berichtet · über + Akkusativ",
+  "def": "Du erzählst von einem Ereignis. Andere bekommen Informationen.",
+  "ex": "Die Zeitung berichtet über den Unfall.",
+  "level": "B1"
+ },
+ {
+  "w": "informieren",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "informierte · hat informiert · über + Akkusativ",
+  "def": "Du gibst einer Person wichtige Informationen.",
+  "ex": "Die Schule informiert die Eltern über den Termin.",
+  "level": "A2"
+ },
+ {
+  "w": "ankündigen",
+  "art": "",
+  "pos": "Verb, trennbar",
+  "gen": "",
+  "extra": "kündigt an · kündigte an · hat angekündigt",
+  "def": "Du sagst vorher: Das passiert bald.",
+  "ex": "Der Chef kündigt eine neue Regel an.",
+  "level": "B1"
+ },
+ {
+  "w": "mitteilen",
+  "art": "",
+  "pos": "Verb, trennbar",
+  "gen": "",
+  "extra": "teilt mit · teilte mit · hat mitgeteilt",
+  "def": "Du sagst einer Person eine wichtige Information.",
+  "ex": "Teilen Sie mir bitte Ihre Adresse mit.",
+  "level": "B1"
+ },
+ {
+  "w": "bestätigen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "bestätigte · hat bestätigt",
+  "def": "Du sagst: Ja, das ist richtig oder fest.",
+  "ex": "Bitte bestätigen Sie den Termin.",
+  "level": "B1"
+ },
+ {
+  "w": "behaupten",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "behauptete · hat behauptet",
+  "def": "Du sagst: Das ist wahr. Andere wissen es vielleicht nicht.",
+  "ex": "Er behauptet, er war zu Hause.",
+  "level": "B1"
+ },
+ {
+  "w": "zugeben",
+  "art": "",
+  "pos": "Verb, trennbar",
+  "gen": "",
+  "extra": "gibt zu · gab zu · hat zugegeben",
+  "def": "Du sagst ehrlich: Ja, ich habe das gemacht.",
+  "ex": "Sie gibt ihren Fehler zu.",
+  "level": "B1"
+ },
+ {
+  "w": "widersprechen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "widerspricht · widersprach · hat widersprochen · mit Dativ",
+  "def": "Du sagst: Nein, das ist nicht richtig.",
+  "ex": "Ich widerspreche dir nur selten.",
+  "level": "B1"
+ },
+ {
+  "w": "zustimmen",
+  "art": "",
+  "pos": "Verb, trennbar",
+  "gen": "",
+  "extra": "stimmte zu · hat zugestimmt · mit Dativ",
+  "def": "Du sagst: Ja, ich denke auch so.",
+  "ex": "Alle stimmen dem Plan zu.",
+  "level": "B1"
+ },
+ {
+  "w": "vorschlagen",
+  "art": "",
+  "pos": "Verb, trennbar",
+  "gen": "",
+  "extra": "schlägt vor · schlug vor · hat vorgeschlagen",
+  "def": "Du sagst eine Idee. Andere können Ja oder Nein sagen.",
+  "ex": "Ich schlage einen Spaziergang vor.",
+  "level": "B1"
+ },
+ {
+  "w": "raten",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "rät · riet · hat geraten · mit Dativ",
+  "def": "Du gibst einer Person einen guten Tipp. Raten heißt auch: Du sagst eine Antwort ohne Wissen.",
+  "ex": "Ich rate dir zu mehr Ruhe.",
+  "level": "B1"
+ },
+ {
+  "w": "warnen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "warnte · hat gewarnt · vor + Dativ",
+  "def": "Du sagst: Vorsicht, das ist gefährlich.",
+  "ex": "Die Polizei warnt vor dem Sturm.",
+  "level": "B1"
+ },
+ {
+  "w": "drohen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "drohte · hat gedroht · mit Dativ",
+  "def": "Du sagst böse: Ich mache dir etwas Schlechtes.",
+  "ex": "Er droht mir mit der Polizei.",
+  "level": "B1"
+ },
+ {
+  "w": "schwören",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "schwor · hat geschworen",
+  "def": "Du versprichst sehr fest: Das ist wahr.",
+  "ex": "Ich schwöre, ich war dort.",
+  "level": "B2"
+ },
+ {
+  "w": "lügen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "log · hat gelogen",
+  "def": "Du sagst etwas Falsches. Du sagst nicht die Wahrheit.",
+  "ex": "Lüg mich bitte nicht an.",
+  "level": "B1"
+ },
+ {
+  "w": "betrügen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "betrog · hat betrogen",
+  "def": "Du bist nicht ehrlich. Du nimmst Geld oder einen Vorteil mit einer Lüge.",
+  "ex": "Er betrügt seine Kunden.",
+  "level": "B1"
+ },
+ {
+  "w": "stehlen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "stiehlt · stahl · hat gestohlen",
+  "def": "Du nimmst eine fremde Sache. Sie gehört dir nicht.",
+  "ex": "Jemand hat mein Fahrrad gestohlen.",
+  "level": "B1"
+ },
+ {
+  "w": "töten",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "tötete · hat getötet",
+  "def": "Du machst, dass ein Mensch oder Tier stirbt.",
+  "ex": "Der Mann hat einen Menschen getötet.",
+  "level": "B1"
+ },
+ {
+  "w": "verletzen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "verletzte · hat verletzt",
+  "def": "Du machst den Körper von einer Person kaputt. Es tut weh.",
+  "ex": "Er hat sich am Bein verletzt.",
+  "level": "B1"
+ },
+ {
+  "w": "heilen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "heilte · hat geheilt / ist geheilt",
+  "def": "Eine Krankheit oder Wunde wird wieder gut. Ein Arzt kann auch heilen.",
+  "ex": "Die Wunde heilt langsam.",
+  "level": "B1"
+ },
+ {
+  "w": "pflegen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "pflegte · hat gepflegt",
+  "def": "Du hilfst einer kranken oder alten Person jeden Tag.",
+  "ex": "Sie pflegt ihre Mutter zu Hause.",
+  "level": "B1"
+ },
+ {
+  "w": "behandeln",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "behandelte · hat behandelt",
+  "def": "Ein Arzt hilft einer kranken Person. Er gibt Medizin oder macht eine Therapie.",
+  "ex": "Der Arzt behandelt den Patienten.",
+  "level": "B1"
+ },
+ {
+  "w": "untersuchen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "untersuchte · hat untersucht",
+  "def": "Du schaust eine Sache oder einen Körper genau an.",
+  "ex": "Die Ärztin untersucht mein Herz.",
+  "level": "B1"
+ },
+ {
+  "w": "operieren",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "operierte · hat operiert",
+  "def": "Ein Arzt öffnet den Körper. Er repariert etwas innen.",
+  "ex": "Man muss sein Knie operieren.",
+  "level": "B1"
+ },
+ {
+  "w": "impfen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "impfte · hat geimpft",
+  "def": "Ein Arzt gibt eine Spritze. Sie schützt vor einer Krankheit.",
+  "ex": "Der Arzt impft das Kind.",
+  "level": "B1"
+ },
+ {
+  "w": "messen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "misst · maß · hat gemessen",
+  "def": "Du schaust: Wie groß, lang oder warm ist etwas?",
+  "ex": "Die Krankenschwester misst mein Fieber.",
+  "level": "B1"
+ },
+ {
+  "w": "wiegen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "wog · hat gewogen",
+  "def": "Du schaust: Wie schwer ist eine Person oder Sache?",
+  "ex": "Wie viel wiegst du?",
+  "level": "A2"
+ },
+ {
+  "w": "zählen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "zählte · hat gezählt",
+  "def": "Du sagst die Zahlen: eins, zwei, drei.",
+  "ex": "Das Kind zählt die Äpfel.",
+  "level": "A2"
+ },
+ {
+  "w": "rechnen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "rechnete · hat gerechnet",
+  "def": "Du arbeitest mit Zahlen. Zum Beispiel: zwei plus drei ist fünf.",
+  "ex": "Die Schüler rechnen im Kopf.",
+  "level": "A2"
+ },
+ {
+  "w": "schätzen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "schätzte · hat geschätzt",
+  "def": "Du sagst eine Zahl ungefähr. Du weißt sie nicht genau.",
+  "ex": "Ich schätze, er ist vierzig Jahre alt.",
+  "level": "B1"
+ },
+ {
+  "w": "vergleichen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "verglich · hat verglichen",
+  "def": "Du schaust zwei Sachen an. Was ist gleich, was ist anders?",
+  "ex": "Vergleiche die beiden Preise.",
+  "level": "B1"
+ },
+ {
+  "w": "unterscheiden",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "unterschied · hat unterschieden",
+  "def": "Du siehst den Unterschied zwischen zwei Sachen.",
+  "ex": "Ich kann die beiden Farben kaum unterscheiden.",
+  "level": "B1"
+ },
+ {
+  "w": "erkennen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "erkannte · hat erkannt",
+  "def": "Du siehst eine Person und weißt: Ich kenne sie.",
+  "ex": "Ich erkenne dich an deiner Stimme.",
+  "level": "B1"
+ },
+ {
+  "w": "bemerken",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "bemerkte · hat bemerkt",
+  "def": "Du siehst oder fühlst etwas. Es fällt dir auf.",
+  "ex": "Hast du den Fehler bemerkt?",
+  "level": "B1"
+ },
+ {
+  "w": "beobachten",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "beobachtete · hat beobachtet",
+  "def": "Du schaust eine Person oder Sache lange und genau an.",
+  "ex": "Wir beobachten die Vögel im Garten.",
+  "level": "B1"
+ },
+ {
+  "w": "forschen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "forschte · hat geforscht",
+  "def": "Du suchst neue Antworten in der Wissenschaft.",
+  "ex": "Sie forscht an der Universität.",
+  "level": "B1"
+ },
+ {
+  "w": "notwendig",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "Es muss sein. Du brauchst es wirklich.",
+  "ex": "Schlaf ist für den Körper notwendig.",
+  "level": "B1"
+ },
+ {
+  "w": "nützlich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "Es hilft dir. Es ist gut für eine Aufgabe.",
+  "ex": "Dieses Wörterbuch ist sehr nützlich.",
+  "level": "A2"
+ },
+ {
+  "w": "wertvoll",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "Es ist wichtig oder teuer. Es hat großen Wert.",
+  "ex": "Das ist ein wertvolles Geschenk.",
+  "level": "B1"
+ },
+ {
+  "w": "günstig",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "Es kostet wenig Geld. Oder die Zeit ist gut.",
+  "ex": "Das Hotel ist günstig und sauber.",
+  "level": "A2"
+ },
+ {
+  "w": "kostenlos",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "Du bezahlst kein Geld dafür.",
+  "ex": "Der Eintritt ist heute kostenlos.",
+  "level": "A2"
+ },
+ {
+  "w": "öffentlich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "Alle Menschen dürfen es sehen oder benutzen.",
+  "ex": "Das ist ein öffentlicher Park.",
+  "level": "B1"
+ },
+ {
+  "w": "privat",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "Es gehört nur dir oder deiner Familie. Nicht für alle.",
+  "ex": "Das ist meine private Nummer.",
+  "level": "A2"
+ },
+ {
+  "w": "persönlich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "Es ist nur für dich selbst. Oder du sprichst direkt mit einer Person.",
+  "ex": "Ich habe eine persönliche Frage.",
+  "level": "B1"
+ },
+ {
+  "w": "allgemein",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "Es ist für alle oder für viele Sachen richtig.",
+  "ex": "Das ist eine allgemeine Regel.",
+  "level": "B1"
+ },
+ {
+  "w": "speziell",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "Es ist nur für eine Sache oder Person. Es ist besonders.",
+  "ex": "Ich habe eine spezielle Frage.",
+  "level": "B1"
+ },
+ {
+  "w": "normal",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "Es ist üblich. Es ist nicht besonders.",
+  "ex": "Das ist ganz normal.",
+  "level": "A1"
+ },
+ {
+  "w": "ungewöhnlich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "Es ist nicht normal. Es passiert selten.",
+  "ex": "Das ist ein ungewöhnlicher Name.",
+  "level": "B1"
+ },
+ {
+  "w": "typisch",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "So ist es oft bei einer Person oder Sache.",
+  "ex": "Das ist typisch für den Winter.",
+  "level": "B1"
+ },
+ {
+  "w": "häufig",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "Es passiert oft, viele Male.",
+  "ex": "Ein häufiger Fehler ist das falsche Wort.",
+  "level": "A2"
+ },
+ {
+  "w": "üblich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "So macht man es meistens. Es ist normal.",
+  "ex": "In Italien ist ein Kaffee am Morgen üblich.",
+  "level": "B1"
+ },
+ {
+  "w": "bekannt",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "Viele Menschen kennen es. Oder du kennst es schon.",
+  "ex": "Das Lied ist sehr bekannt.",
+  "level": "A2"
+ },
+ {
+  "w": "unbekannt",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "Niemand kennt es. Oder du kennst es nicht.",
+  "ex": "Ein unbekannter Mann wartet an der Tür.",
+  "level": "B1"
+ },
+ {
+  "w": "berühmt",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "Viele Menschen kennen diese Person oder Sache.",
+  "ex": "Sie ist eine berühmte Sängerin.",
+  "level": "A2"
+ },
+ {
+  "w": "beliebt",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "Viele Menschen mögen es gern.",
+  "ex": "Fußball ist in Deutschland sehr beliebt.",
+  "level": "B1"
+ },
+ {
+  "w": "erfolgreich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "Du erreichst dein Ziel. Es geht gut.",
+  "ex": "Er ist ein erfolgreicher Lehrer.",
+  "level": "B1"
+ },
+ {
+  "w": "fähig",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "Du kannst etwas gut machen.",
+  "ex": "Sie ist fähig und arbeitet schnell.",
+  "level": "B1"
+ },
+ {
+  "w": "wahrscheinlich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "Es passiert fast sicher. Aber es ist nicht hundert Prozent klar.",
+  "ex": "Morgen regnet es wahrscheinlich.",
+  "level": "B1"
+ },
+ {
+  "w": "unmöglich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "Es geht nicht. Niemand kann es machen.",
+  "ex": "Das ist unmöglich ohne Hilfe.",
+  "level": "B1"
+ },
+ {
+  "w": "erforderlich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "Es ist nötig. Ohne das geht es nicht.",
+  "ex": "Für die Reise ist ein Pass erforderlich.",
+  "level": "B2"
+ },
+ {
+  "w": "erlaubt",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "",
+  "def": "Du darfst es machen. Es ist nicht verboten.",
+  "ex": "Rauchen ist hier nicht erlaubt.",
+  "level": "A2"
+ },
+ {
+  "w": "Tier",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Tiere",
+  "def": "Ein Lebewesen ist kein Mensch und keine Pflanze. Hund und Katze sind Tiere.",
+  "ex": "Das Tier schläft im Garten.",
+  "level": "A1"
+ },
+ {
+  "w": "Jahreszeit",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Jahreszeiten · Jahr + Zeit",
+  "def": "Ein Teil vom Jahr. Frühling, Sommer, Herbst und Winter sind Jahreszeiten.",
+  "ex": "Meine Lieblingsjahreszeit ist der Sommer.",
+  "level": "A2"
+ },
+ {
+  "w": "Frühling",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Frühlinge",
+  "def": "Die Jahreszeit nach dem Winter. Blumen wachsen und es wird warm.",
+  "ex": "Im Frühling blühen die Blumen.",
+  "level": "A1"
+ },
+ {
+  "w": "Sommer",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Sommer",
+  "def": "Die warme Jahreszeit. Die Sonne scheint oft.",
+  "ex": "Im Sommer fahren wir ans Meer.",
+  "level": "A1"
+ },
+ {
+  "w": "Herbst",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Herbste",
+  "def": "Die Jahreszeit nach dem Sommer. Die Blätter werden gelb und rot.",
+  "ex": "Im Herbst regnet es oft.",
+  "level": "A1"
+ },
+ {
+  "w": "Winter",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Winter",
+  "def": "Die kalte Jahreszeit. Es schneit oft.",
+  "ex": "Im Winter ist es in Meran kalt.",
+  "level": "A1"
+ },
+ {
+  "w": "Januar",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural",
+  "def": "Der erste Monat im Jahr. Es ist Winter.",
+  "ex": "Im Januar ist es oft kalt.",
+  "level": "A1"
+ },
+ {
+  "w": "Februar",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural",
+  "def": "Der zweite Monat im Jahr. Er ist kurz.",
+  "ex": "Im Februar habe ich Geburtstag.",
+  "level": "A1"
+ },
+ {
+  "w": "März",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural",
+  "def": "Der dritte Monat im Jahr. Der Frühling beginnt.",
+  "ex": "Im März machen wir eine Reise.",
+  "level": "A1"
+ },
+ {
+  "w": "April",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural",
+  "def": "Der vierte Monat im Jahr. Das Wetter ändert sich oft.",
+  "ex": "Im April machen wir eine Reise.",
+  "level": "A1"
+ },
+ {
+  "w": "Mai",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural",
+  "def": "Der fünfte Monat im Jahr. Viele Blumen blühen.",
+  "ex": "Im Mai machen wir eine Reise.",
+  "level": "A1"
+ },
+ {
+  "w": "Juni",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural",
+  "def": "Der sechste Monat im Jahr. Der Sommer beginnt.",
+  "ex": "Im Juni machen wir eine Reise.",
+  "level": "A1"
+ },
+ {
+  "w": "Juli",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural",
+  "def": "Der siebte Monat im Jahr. Es ist oft heiß.",
+  "ex": "Im Juli machen wir eine Reise.",
+  "level": "A1"
+ },
+ {
+  "w": "August",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural",
+  "def": "Der achte Monat im Jahr. Viele Menschen haben Urlaub.",
+  "ex": "Im August machen wir eine Reise.",
+  "level": "A1"
+ },
+ {
+  "w": "September",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural",
+  "def": "Der neunte Monat im Jahr. Die Schule beginnt oft wieder.",
+  "ex": "Im September machen wir eine Reise.",
+  "level": "A1"
+ },
+ {
+  "w": "Oktober",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural",
+  "def": "Der zehnte Monat im Jahr. Es ist Herbst.",
+  "ex": "Im Oktober machen wir eine Reise.",
+  "level": "A1"
+ },
+ {
+  "w": "November",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural",
+  "def": "Der elfte Monat im Jahr. Es wird dunkel und kalt.",
+  "ex": "Im November machen wir eine Reise.",
+  "level": "A1"
+ },
+ {
+  "w": "Dezember",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural",
+  "def": "Der zwölfte Monat im Jahr. Weihnachten ist in diesem Monat.",
+  "ex": "Im Dezember ist es oft kalt.",
+  "level": "A1"
+ },
+ {
+  "w": "Montag",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Montage",
+  "def": "Der erste Tag in der Woche. Viele Menschen arbeiten wieder.",
+  "ex": "Am Montag habe ich Unterricht.",
+  "level": "A1"
+ },
+ {
+  "w": "Dienstag",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Dienstage",
+  "def": "Der zweite Tag in der Woche. Er kommt nach dem Montag.",
+  "ex": "Am Dienstag habe ich Unterricht.",
+  "level": "A1"
+ },
+ {
+  "w": "Mittwoch",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Mittwoche",
+  "def": "Der dritte Tag in der Woche. Er ist in der Mitte.",
+  "ex": "Am Mittwoch habe ich Unterricht.",
+  "level": "A1"
+ },
+ {
+  "w": "Donnerstag",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Donnerstage",
+  "def": "Der vierte Tag in der Woche. Er kommt nach dem Mittwoch.",
+  "ex": "Am Donnerstag habe ich Unterricht.",
+  "level": "A1"
+ },
+ {
+  "w": "Freitag",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Freitage",
+  "def": "Der fünfte Tag in der Woche. Das Wochenende ist bald.",
+  "ex": "Am Freitag habe ich Unterricht.",
+  "level": "A1"
+ },
+ {
+  "w": "Samstag",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Samstage",
+  "def": "Der sechste Tag in der Woche. Viele Menschen haben frei.",
+  "ex": "Am Samstag bleibe ich zu Hause.",
+  "level": "A1"
+ },
+ {
+  "w": "Sonntag",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Sonntage",
+  "def": "Der siebte Tag in der Woche. Viele Menschen ruhen sich aus.",
+  "ex": "Am Sonntag bleibe ich zu Hause.",
+  "level": "A1"
  }
 ];
