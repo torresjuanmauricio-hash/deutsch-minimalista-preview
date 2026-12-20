@@ -1,10 +1,10 @@
-# Deutsch Minimalista — vista previa v4
+# Deutsch Minimalista — vista previa v5
 
 Diccionario monolingüe alemán en lengua fácil.
 Busca una palabra y ve su artículo, categoría gramatical, género,
 plural o formas del verbo, una definición simple y un ejemplo.
 
-- 900 palabras en esta vista previa, de una meta de 3.000.
+- 1.200 palabras en esta vista previa, de una meta de 3.000.
 - Definiciones originales en alemán fácil (A1/A2). Sin traducción.
 - La búsqueda acepta formas: plural, participio y escritura sin diéresis
   (`ubung` encuentra **Übung**).
