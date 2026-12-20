@@ -15,3 +15,19 @@ plural o formas del verbo, una definición simple y un ejemplo.
 - PWA instalable. Funciona sin conexión después de la primera visita.
 
 Vista previa para revisión de Juan Mauricio. No es la versión final.
+
+## Meta: 3.000 palabras frecuentes
+
+La vista previa crece por lotes de 300 palabras, con revisión de género,
+plural, formas verbales y definición en cada lote.
+
+- Las 300 actuales se conservan.
+- La selección siguiente cruza frecuencia real de uso
+  (FrequencyWords de Hermit Dave, datos CC BY-SA 4.0 desde OpenSubtitles 2018;
+  listas de frecuencia de Wortschatz Leipzig vía Wiktionary)
+  con el vocabulario Goethe A1-B1.
+- La frecuencia manda en el orden, pero se limpia a mano: fuera nombres
+  propios, formas flexionadas duplicadas y palabras de subtítulos poco útiles.
+  Cada palabra entra como lema, con su artículo y su categoría.
+- Las definiciones y los ejemplos son originales, en alemán fácil.
+  No se copia texto de diccionarios comerciales.
