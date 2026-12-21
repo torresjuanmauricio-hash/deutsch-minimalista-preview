@@ -1,4 +1,4 @@
-/* Deutsch Minimalista v10 — 2700 Wörter, eigene Definitionen in einfachem Deutsch. */
+/* Deutsch Minimalista v11 — 3000 Wörter, eigene Definitionen in einfachem Deutsch. */
 window.WORDS = [
  {
   "art": "der",
@@ -26999,5 +26999,3005 @@ window.WORDS = [
   "def": "Der Geldplan der Bundesregierung für ein Jahr. Dort stehen Einnahmen und Ausgaben.",
   "ex": "Der Bundeshaushalt ist sehr groß.",
   "level": "B2"
+ },
+ {
+  "w": "Explosion",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Explosionen",
+  "def": "Etwas geht mit einem lauten Knall kaputt. Feuer und Druck kommen sehr schnell.",
+  "ex": "Die Explosion war in der ganzen Stadt zu hören.",
+  "level": "B1"
+ },
+ {
+  "w": "Brandstiftung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Brandstiftungen",
+  "def": "Eine Person macht mit Absicht Feuer. Das ist verboten.",
+  "ex": "Die Polizei sucht den Täter der Brandstiftung.",
+  "level": "B2"
+ },
+ {
+  "w": "Diebstahl",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Diebstähle",
+  "def": "Eine Person nimmt heimlich Sachen von anderen. Das ist verboten.",
+  "ex": "Der Diebstahl des Fahrrads war gestern.",
+  "level": "B1"
+ },
+ {
+  "w": "Einbruch",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Einbrüche",
+  "def": "Eine Person geht ohne Erlaubnis in ein Haus. Sie will dort etwas stehlen.",
+  "ex": "Nach dem Einbruch war die Tür kaputt.",
+  "level": "B1"
+ },
+ {
+  "w": "Raub",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural",
+  "def": "Eine Person nimmt mit Gewalt Sachen von anderen. Das ist ein schweres Verbrechen.",
+  "ex": "Der Raub in der Bank dauerte nur Minuten.",
+  "level": "B2"
+ },
+ {
+  "w": "Überfall",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Überfälle",
+  "def": "Plötzlich greift jemand Menschen an. Er will Geld oder Sachen.",
+  "ex": "Der Überfall auf den Laden war am Abend.",
+  "level": "B1"
+ },
+ {
+  "w": "Erpressung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Erpressungen",
+  "def": "Jemand droht einer Person. Die Person soll Geld geben.",
+  "ex": "Die Erpressung wurde der Polizei gemeldet.",
+  "level": "B2"
+ },
+ {
+  "w": "Entführung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Entführungen",
+  "def": "Jemand nimmt eine Person mit Gewalt mit. Die Person darf nicht frei gehen.",
+  "ex": "Die Entführung des Kindes endete gut.",
+  "level": "B1"
+ },
+ {
+  "w": "Geiselnahme",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Geiselnahmen",
+  "def": "Jemand hält Menschen fest. Er will etwas für ihre Freiheit.",
+  "ex": "Die Geiselnahme dauerte viele Stunden.",
+  "level": "B2"
+ },
+ {
+  "w": "Lösegeld",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Lösegelder",
+  "def": "Geld für die Freiheit einer Person. Die Täter fordern dieses Geld.",
+  "ex": "Die Familie zahlte kein Lösegeld.",
+  "level": "B2"
+ },
+ {
+  "w": "Betrug",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural",
+  "def": "Jemand lügt für Geld oder Vorteile. Andere Menschen verlieren dabei etwas.",
+  "ex": "Der Betrug im Internet wird immer häufiger.",
+  "level": "B1"
+ },
+ {
+  "w": "Fälschung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Fälschungen",
+  "def": "Eine falsche Sache sieht echt aus. Jemand hat sie nachgemacht.",
+  "ex": "Die Fälschung des Passes war gut gemacht.",
+  "level": "B2"
+ },
+ {
+  "w": "Bestechung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Bestechungen",
+  "def": "Jemand gibt Geld für einen Vorteil. Das ist verboten.",
+  "ex": "Bestechung ist in der Firma verboten.",
+  "level": "B2"
+ },
+ {
+  "w": "Korruption",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "meist ohne Plural",
+  "def": "Menschen mit Macht nehmen heimlich Geld. Sie entscheiden dann nicht ehrlich.",
+  "ex": "Korruption schadet dem ganzen Land.",
+  "level": "B2"
+ },
+ {
+  "w": "Unterschlagung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Unterschlagungen",
+  "def": "Jemand behält Geld von der Firma für sich. Das Geld gehört ihm nicht.",
+  "ex": "Die Unterschlagung wurde spät entdeckt.",
+  "level": "B2"
+ },
+ {
+  "w": "Steuerhinterziehung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Steuerhinterziehungen",
+  "def": "Jemand zahlt mit Absicht zu wenig Steuern. Er versteckt sein Einkommen.",
+  "ex": "Steuerhinterziehung kann ins Gefängnis führen.",
+  "level": "B2"
+ },
+ {
+  "w": "Geldwäsche",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "meist ohne Plural",
+  "def": "Illegales Geld sieht legal aus. Jemand versteckt seine Herkunft.",
+  "ex": "Die Bank prüft den Verdacht auf Geldwäsche.",
+  "level": "B2"
+ },
+ {
+  "w": "Schmuggel",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural",
+  "def": "Jemand bringt Waren heimlich über eine Grenze. Er zahlt dafür keine Steuern.",
+  "ex": "Der Schmuggel von Zigaretten ist verboten.",
+  "level": "B2"
+ },
+ {
+  "w": "Drogenhandel",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural",
+  "def": "Jemand verkauft illegale Drogen. Das ist ein schweres Verbrechen.",
+  "ex": "Die Polizei kämpft gegen den Drogenhandel.",
+  "level": "B2"
+ },
+ {
+  "w": "Menschenhandel",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural",
+  "def": "Jemand verkauft Menschen wie Waren. Das ist ein sehr schweres Verbrechen.",
+  "ex": "Menschenhandel gibt es leider in vielen Ländern.",
+  "level": "B2"
+ },
+ {
+  "w": "Waffenschmuggel",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural",
+  "def": "Jemand bringt Waffen heimlich über eine Grenze. Das ist verboten und gefährlich.",
+  "ex": "Der Waffenschmuggel wurde am Hafen entdeckt.",
+  "level": "B2"
+ },
+ {
+  "w": "Steuerzahler",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Steuerzahler",
+  "def": "Eine Person zahlt Steuern an den Staat. So finanziert sie Schulen und Straßen.",
+  "ex": "Jeder Steuerzahler bekommt einen Bescheid.",
+  "level": "B1"
+ },
+ {
+  "w": "Steuerberater",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Steuerberater",
+  "def": "Diese Person hilft bei Steuern. Sie kennt die Regeln gut.",
+  "ex": "Mein Steuerberater macht meine Erklärung.",
+  "level": "B1"
+ },
+ {
+  "w": "Wirtschaftsprüfer",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Wirtschaftsprüfer",
+  "def": "Diese Person prüft die Zahlen einer Firma. Sie kontrolliert alles genau.",
+  "ex": "Der Wirtschaftsprüfer kommt einmal im Jahr.",
+  "level": "B2"
+ },
+ {
+  "w": "Buchhalter",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Buchhalter",
+  "def": "Diese Person schreibt alle Einnahmen und Ausgaben auf. Sie arbeitet mit Zahlen.",
+  "ex": "Der Buchhalter prüft die Rechnungen.",
+  "level": "B1"
+ },
+ {
+  "w": "Personalabteilung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Personalabteilungen",
+  "def": "Diese Abteilung kümmert sich um die Mitarbeiter. Sie stellt neue Leute ein.",
+  "ex": "Die Personalabteilung schickt den Vertrag.",
+  "level": "B1"
+ },
+ {
+  "w": "Buchhaltung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Buchhaltungen",
+  "def": "Hier schreibt man alle Zahlen der Firma auf. Einnahmen und Ausgaben stehen dort.",
+  "ex": "Die Buchhaltung braucht alle Belege.",
+  "level": "B1"
+ },
+ {
+  "w": "Rechnungswesen",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "meist ohne Plural",
+  "def": "Alle Zahlen und Rechnungen einer Firma. Man plant und kontrolliert damit Geld.",
+  "ex": "Das Rechnungswesen ist wichtig für die Firma.",
+  "level": "B2"
+ },
+ {
+  "w": "Controlling",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "meist ohne Plural",
+  "def": "Man plant und kontrolliert die Kosten einer Firma. So sieht man Probleme früh.",
+  "ex": "Das Controlling meldet höhere Kosten.",
+  "level": "B2"
+ },
+ {
+  "w": "Marketing",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "meist ohne Plural",
+  "def": "Eine Firma macht Werbung für ihre Produkte. Sie will Kunden gewinnen.",
+  "ex": "Das Marketing plant eine neue Kampagne.",
+  "level": "B1"
+ },
+ {
+  "w": "Vertrieb",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural",
+  "def": "Eine Firma verkauft ihre Produkte. Diese Abteilung findet Kunden.",
+  "ex": "Der Vertrieb besucht viele Kunden.",
+  "level": "B1"
+ },
+ {
+  "w": "Einkauf",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Einkäufe",
+  "def": "Man kauft Sachen für eine Firma. Oder die gekauften Sachen selbst.",
+  "ex": "Der Einkauf von Papier ist erledigt.",
+  "level": "A2"
+ },
+ {
+  "w": "Logistik",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "meist ohne Plural",
+  "def": "Waren kommen zur richtigen Zeit ans richtige Ziel. Man plant Transport und Lager.",
+  "ex": "Die Logistik liefert die Pakete schnell.",
+  "level": "B1"
+ },
+ {
+  "w": "Produktion",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Produktionen",
+  "def": "Eine Firma stellt Produkte her. Maschinen und Menschen arbeiten dafür.",
+  "ex": "Die Produktion läuft Tag und Nacht.",
+  "level": "B1"
+ },
+ {
+  "w": "Qualitätssicherung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "meist ohne Plural",
+  "def": "Man prüft Produkte auf Fehler. Nur gute Ware geht an Kunden.",
+  "ex": "Die Qualitätssicherung testet jedes Teil.",
+  "level": "B2"
+ },
+ {
+  "w": "Patent",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Patente",
+  "def": "Ein Recht für eine neue Erfindung. Nur der Erfinder darf sie nutzen.",
+  "ex": "Sie hat ein Patent für ihre Idee.",
+  "level": "B1"
+ },
+ {
+  "w": "Marke",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Marken",
+  "def": "Ein Name für Produkte einer Firma. Kunden erkennen ihn wieder.",
+  "ex": "Diese Marke ist sehr bekannt.",
+  "level": "A2"
+ },
+ {
+  "w": "Urheberrecht",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Urheberrechte",
+  "def": "Ein Recht für Texte, Bilder und Musik. Andere dürfen sie nicht einfach kopieren.",
+  "ex": "Das Urheberrecht schützt den Autor.",
+  "level": "B2"
+ },
+ {
+  "w": "Lizenzgebühr",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Lizenzgebühren",
+  "def": "Geld für die Nutzung einer Idee oder Software. Man zahlt es dem Besitzer.",
+  "ex": "Die Lizenzgebühr ist jedes Jahr fällig.",
+  "level": "B2"
+ },
+ {
+  "w": "Franchise",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Franchises",
+  "def": "Eine Firma erlaubt anderen ihren Namen und ihr Konzept. Dafür zahlen sie Geld.",
+  "ex": "Das Franchise hat viele Filialen.",
+  "level": "B2"
+ },
+ {
+  "w": "Außendienst",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural",
+  "def": "Mitarbeiter besuchen Kunden draußen. Sie arbeiten nicht nur im Büro.",
+  "ex": "Der Außendienst fährt zu den Kunden.",
+  "level": "B1"
+ },
+ {
+  "w": "Innendienst",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural",
+  "def": "Mitarbeiter arbeiten im Büro. Sie helfen Kunden am Telefon und per E-Mail.",
+  "ex": "Der Innendienst beantwortet die Fragen.",
+  "level": "B1"
+ },
+ {
+  "w": "Kundendienst",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural",
+  "def": "Diese Abteilung hilft Kunden bei Problemen. Sie repariert auch Geräte.",
+  "ex": "Der Kundendienst kommt morgen zu uns.",
+  "level": "A2"
+ },
+ {
+  "w": "Beschwerdemanagement",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "meist ohne Plural",
+  "def": "Eine Firma bearbeitet Beschwerden von Kunden. Sie sucht gute Lösungen.",
+  "ex": "Das Beschwerdemanagement antwortet schnell.",
+  "level": "B2"
+ },
+ {
+  "w": "Reklamation",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Reklamationen",
+  "def": "Ein Kunde meldet ein Problem mit einem Produkt. Er will Ersatz oder Geld zurück.",
+  "ex": "Die Reklamation war berechtigt.",
+  "level": "B1"
+ },
+ {
+  "w": "Garantie",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Garantien",
+  "def": "Die Firma verspricht Reparatur bei Fehlern. Das gilt für eine bestimmte Zeit.",
+  "ex": "Das Gerät hat zwei Jahre Garantie.",
+  "level": "A2"
+ },
+ {
+  "w": "Gewährleistung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Gewährleistungen",
+  "def": "Der Verkäufer haftet für Fehler am Produkt. Das steht im Gesetz.",
+  "ex": "Die Gewährleistung gilt zwei Jahre.",
+  "level": "B2"
+ },
+ {
+  "w": "Kulanz",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "meist ohne Plural",
+  "def": "Eine Firma hilft freiwillig. Sie muss es eigentlich nicht tun.",
+  "ex": "Aus Kulanz bekam er ein neues Gerät.",
+  "level": "B2"
+ },
+ {
+  "w": "Rückgaberecht",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "meist ohne Plural",
+  "def": "Man darf gekaufte Ware zurückgeben. Man bekommt das Geld zurück.",
+  "ex": "Das Rückgaberecht gilt vierzehn Tage.",
+  "level": "B1"
+ },
+ {
+  "w": "Widerrufsrecht",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "meist ohne Plural",
+  "def": "Man darf einen Vertrag rückgängig machen. Dafür gibt es eine Frist.",
+  "ex": "Das Widerrufsrecht schützt Käufer im Internet.",
+  "level": "B2"
+ },
+ {
+  "w": "Ratenkredit",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Ratenkredite",
+  "def": "Man leiht Geld von der Bank. Man zahlt es in Teilen zurück.",
+  "ex": "Der Ratenkredit läuft über drei Jahre.",
+  "level": "B2"
+ },
+ {
+  "w": "Dispokredit",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Dispokredite",
+  "def": "Die Bank erlaubt ein Minus auf dem Konto. Dafür zahlt man hohe Zinsen.",
+  "ex": "Der Dispokredit ist sehr teuer.",
+  "level": "B2"
+ },
+ {
+  "w": "Leasing",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "meist ohne Plural",
+  "def": "Man nutzt ein Auto oder Gerät gegen Geld. Es gehört einem nicht.",
+  "ex": "Leasing ist für Firmen oft günstig.",
+  "level": "B2"
+ },
+ {
+  "w": "Mietkauf",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Mietkäufe",
+  "def": "Man mietet eine Sache und kauft sie später. Die Miete zählt zum Preis.",
+  "ex": "Der Mietkauf des Autos ist möglich.",
+  "level": "B2"
+ },
+ {
+  "w": "Teilzahlung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Teilzahlungen",
+  "def": "Man zahlt einen Preis in mehreren Teilen. Nicht alles auf einmal.",
+  "ex": "Teilzahlung ist in diesem Shop möglich.",
+  "level": "B1"
+ },
+ {
+  "w": "Schlussrate",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Schlussraten",
+  "def": "Die letzte Zahlung bei einem Kredit. Danach ist alles bezahlt.",
+  "ex": "Die Schlussrate ist im Juni fällig.",
+  "level": "B2"
+ },
+ {
+  "w": "Sondertilgung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Sondertilgungen",
+  "def": "Man zahlt extra Geld für einen Kredit zurück. So wird er schneller fertig.",
+  "ex": "Eine Sondertilgung spart Zinsen.",
+  "level": "B2"
+ },
+ {
+  "w": "Restschuldversicherung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Restschuldversicherungen",
+  "def": "Diese Versicherung zahlt den Kredit bei Krankheit. Oder wenn man keine Arbeit hat.",
+  "ex": "Die Restschuldversicherung kostet extra.",
+  "level": "B2"
+ },
+ {
+  "w": "Kreditauskunft",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Kreditauskünfte",
+  "def": "Informationen über Schulden einer Person. Banken prüfen sie vor einem Kredit.",
+  "ex": "Die Kreditauskunft war positiv.",
+  "level": "B2"
+ },
+ {
+  "w": "Bonität",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "meist ohne Plural",
+  "def": "Wie gut eine Person ihre Rechnungen zahlt. Banken prüfen das genau.",
+  "ex": "Seine Bonität ist sehr gut.",
+  "level": "B2"
+ },
+ {
+  "w": "Kreditwürdigkeit",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "meist ohne Plural",
+  "def": "Eine Bank vertraut einer Person für einen Kredit. Die Person zahlt zuverlässig zurück.",
+  "ex": "Die Kreditwürdigkeit wird geprüft.",
+  "level": "B2"
+ },
+ {
+  "w": "Zahlungsfähigkeit",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "meist ohne Plural",
+  "def": "Eine Person oder Firma kann ihre Rechnungen zahlen. Sie hat genug Geld.",
+  "ex": "Die Zahlungsfähigkeit der Firma ist gut.",
+  "level": "B2"
+ },
+ {
+  "w": "Liquidität",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "meist ohne Plural",
+  "def": "Eine Firma hat genug Geld für Rechnungen. Das Geld ist schnell verfügbar.",
+  "ex": "Die Liquidität ist im Moment knapp.",
+  "level": "B2"
+ },
+ {
+  "w": "Insolvenz",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Insolvenzen",
+  "def": "Eine Firma kann ihre Schulden nicht zahlen. Ein Gericht regelt dann alles.",
+  "ex": "Die Insolvenz der Firma war traurig.",
+  "level": "B2"
+ },
+ {
+  "w": "Konkurs",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Konkurse",
+  "def": "Eine Firma ist pleite und schließt. Sie kann nichts mehr zahlen.",
+  "ex": "Der Konkurs traf viele Mitarbeiter.",
+  "level": "B2"
+ },
+ {
+  "w": "Vergleich",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Vergleiche",
+  "def": "Zwei Seiten einigen sich ohne Urteil. Beide geben etwas nach.",
+  "ex": "Der Vergleich spart Zeit und Geld.",
+  "level": "B1"
+ },
+ {
+  "w": "Zwangsversteigerung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Zwangsversteigerungen",
+  "def": "Ein Gericht verkauft ein Haus wegen Schulden. Der höchste Preis gewinnt.",
+  "ex": "Die Zwangsversteigerung ist nächste Woche.",
+  "level": "B2"
+ },
+ {
+  "w": "Pfändung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Pfändungen",
+  "def": "Der Staat nimmt Sachen oder Geld wegen Schulden. Das darf er mit einem Beschluss.",
+  "ex": "Die Pfändung des Kontos war ein Schock.",
+  "level": "B2"
+ },
+ {
+  "w": "Gerichtsvollzieher",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Gerichtsvollzieher",
+  "def": "Diese Person holt Schulden für ein Gericht ein. Sie kommt auch in die Wohnung.",
+  "ex": "Der Gerichtsvollzieher klingelte an der Tür.",
+  "level": "B2"
+ },
+ {
+  "w": "Mahnung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Mahnungen",
+  "def": "Ein Brief erinnert an eine offene Rechnung. Man soll schnell zahlen.",
+  "ex": "Die zweite Mahnung kam heute.",
+  "level": "B1"
+ },
+ {
+  "w": "Inkasso",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "meist ohne Plural",
+  "def": "Eine Firma holt Schulden für andere ein. Sie schreibt Briefe an Schuldner.",
+  "ex": "Das Inkasso fordert das Geld ein.",
+  "level": "B2"
+ },
+ {
+  "w": "Forderung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Forderungen",
+  "def": "Jemand verlangt Geld oder eine Leistung. Er hat ein Recht darauf.",
+  "ex": "Die Forderung ist noch offen.",
+  "level": "B1"
+ },
+ {
+  "w": "Verbindlichkeit",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Verbindlichkeiten",
+  "def": "Eine Firma schuldet anderen Geld. Sie muss es später zahlen.",
+  "ex": "Die Verbindlichkeiten sind gestiegen.",
+  "level": "B2"
+ },
+ {
+  "w": "Rückstellung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Rückstellungen",
+  "def": "Eine Firma legt Geld für spätere Kosten zurück. So ist sie vorbereitet.",
+  "ex": "Die Rückstellung ist für Steuern.",
+  "level": "B2"
+ },
+ {
+  "w": "Abschreibung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Abschreibungen",
+  "def": "Ein Gerät verliert jedes Jahr an Wert. Die Firma rechnet das in den Büchern.",
+  "ex": "Die Abschreibung senkt den Gewinn.",
+  "level": "B2"
+ },
+ {
+  "w": "Inventur",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Inventuren",
+  "def": "Man zählt alle Waren im Lager. So weiß man den genauen Bestand.",
+  "ex": "Die Inventur ist am Jahresende.",
+  "level": "B2"
+ },
+ {
+  "w": "Lagerbestand",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Lagerbestände",
+  "def": "Alle Waren in einem Lager. Man zählt sie regelmäßig.",
+  "ex": "Der Lagerbestand ist zu hoch.",
+  "level": "B1"
+ },
+ {
+  "w": "Lieferkette",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Lieferketten",
+  "def": "Viele Firmen liefern Teile nacheinander. Am Ende steht das fertige Produkt.",
+  "ex": "Die Lieferkette war unterbrochen.",
+  "level": "B2"
+ },
+ {
+  "w": "Zulieferer",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Zulieferer",
+  "def": "Eine Firma liefert Teile an andere Firmen. Diese bauen damit Produkte.",
+  "ex": "Der Zulieferer liefert pünktlich.",
+  "level": "B1"
+ },
+ {
+  "w": "Großhändler",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Großhändler",
+  "def": "Er kauft Waren in großen Mengen. Er verkauft sie an Geschäfte weiter.",
+  "ex": "Der Großhändler hat gute Preise.",
+  "level": "B1"
+ },
+ {
+  "w": "Einzelhändler",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Einzelhändler",
+  "def": "Er verkauft Waren direkt an Kunden. Er hat oft ein Geschäft.",
+  "ex": "Der Einzelhändler kennt seine Kunden.",
+  "level": "B1"
+ },
+ {
+  "w": "Fachhändler",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Fachhändler",
+  "def": "Er verkauft nur bestimmte Produkte. Er kennt sich damit gut aus.",
+  "ex": "Der Fachhändler berät uns gut.",
+  "level": "B1"
+ },
+ {
+  "w": "Versandhändler",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Versandhändler",
+  "def": "Er verkauft Waren per Post oder Internet. Kunden bestellen von zu Hause.",
+  "ex": "Der Versandhändler liefert schnell.",
+  "level": "B1"
+ },
+ {
+  "w": "Onlinehändler",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Onlinehändler",
+  "def": "Er verkauft Waren im Internet. Kunden bestellen auf seiner Seite.",
+  "ex": "Der Onlinehändler hat viele Angebote.",
+  "level": "B1"
+ },
+ {
+  "w": "Marktplatz",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Marktplätze",
+  "def": "Ein Platz für viele Händler. Auch im Internet gibt es solche Orte.",
+  "ex": "Der Marktplatz ist am Samstag voll.",
+  "level": "A2"
+ },
+ {
+  "w": "Zahlungsdienstleister",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Zahlungsdienstleister",
+  "def": "Eine Firma wickelt Zahlungen im Internet ab. Sie ist sicher und schnell.",
+  "ex": "Der Zahlungsdienstleister prüft die Karte.",
+  "level": "B2"
+ },
+ {
+  "w": "Kommunalhaushalt",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Kommunalhaushalte",
+  "def": "Das Geld einer Stadt oder Gemeinde. Sie plant damit Schulen und Straßen.",
+  "ex": "Der Kommunalhaushalt ist knapp.",
+  "level": "B2"
+ },
+ {
+  "w": "Repository",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Repositorys",
+  "def": "Ein Ort für Code und Dateien eines Projekts. Viele Entwickler arbeiten dort zusammen.",
+  "ex": "Das Repository liegt auf GitHub.",
+  "level": "B2"
+ },
+ {
+  "w": "Branch",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Branches",
+  "def": "Eine eigene Linie im Code. Man arbeitet dort an neuen Ideen.",
+  "ex": "Ich arbeite in einem neuen Branch.",
+  "level": "B2"
+ },
+ {
+  "w": "Commit",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Commits",
+  "def": "Eine gespeicherte Änderung im Code. Sie hat eine kurze Nachricht.",
+  "ex": "Der Commit behebt den Fehler.",
+  "level": "B2"
+ },
+ {
+  "w": "Merge",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Merges",
+  "def": "Zwei Code-Linien kommen zusammen. Die Änderungen werden eins.",
+  "ex": "Der Merge war ohne Konflikte.",
+  "level": "B2"
+ },
+ {
+  "w": "Pullrequest",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Pullrequests",
+  "def": "Man bittet um Prüfung von neuem Code. Andere schauen ihn sich an.",
+  "ex": "Der Pullrequest wartet auf Review.",
+  "level": "B2"
+ },
+ {
+  "w": "Issue",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Issues",
+  "def": "Ein Problem oder eine Aufgabe im Projekt. Man beschreibt es schriftlich.",
+  "ex": "Das Issue ist noch offen.",
+  "level": "B2"
+ },
+ {
+  "w": "Sprint",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Sprints",
+  "def": "Ein kurzer Arbeitsabschnitt im Team. Er dauert oft zwei Wochen.",
+  "ex": "Der Sprint endet am Freitag.",
+  "level": "B2"
+ },
+ {
+  "w": "Scrum",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "meist ohne Plural",
+  "def": "Eine Methode für Teamarbeit in kurzen Abschnitten. Alle sprechen täglich kurz miteinander.",
+  "ex": "Scrum hilft unserem Team.",
+  "level": "B2"
+ },
+ {
+  "w": "Kanban",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "meist ohne Plural",
+  "def": "Eine Methode mit Karten auf einer Tafel. Man sieht jede Aufgabe und ihren Stand.",
+  "ex": "Kanban macht die Arbeit sichtbar.",
+  "level": "B2"
+ },
+ {
+  "w": "Agile",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "meist ohne Plural",
+  "def": "Arbeiten in kleinen Schritten mit viel Austausch. Man reagiert schnell auf Änderungen.",
+  "ex": "Agile ist in vielen Firmen üblich.",
+  "level": "B2"
+ },
+ {
+  "w": "Meilenstein",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Meilensteine",
+  "def": "Ein wichtiges Ziel in einem Projekt. Man feiert es als Erfolg.",
+  "ex": "Der erste Meilenstein ist erreicht.",
+  "level": "B1"
+ },
+ {
+  "w": "Deadline",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Deadlines",
+  "def": "Der letzte Termin für eine Aufgabe. Danach ist es zu spät.",
+  "ex": "Die Deadline ist morgen um zwölf.",
+  "level": "B1"
+ },
+ {
+  "w": "Roadmap",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Roadmaps",
+  "def": "Ein Plan für die Zukunft eines Projekts. Er zeigt Ziele und Zeiten.",
+  "ex": "Die Roadmap zeigt die nächsten Schritte.",
+  "level": "B2"
+ },
+ {
+  "w": "Rand",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Ränder",
+  "def": "Der Rand ist die Linie außen an einer Sache.",
+  "ex": "Der Rand vom Glas ist kaputt.",
+  "level": "A2"
+ },
+ {
+  "w": "Kante",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Kanten",
+  "def": "Eine Kante ist eine harte Linie an einer Sache. Zwei Seiten treffen sich dort.",
+  "ex": "Die Kante vom Tisch ist scharf.",
+  "level": "A2"
+ },
+ {
+  "w": "Zylinder",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Zylinder",
+  "def": "Ein Zylinder ist eine Form. Er ist rund und lang, wie eine Dose.",
+  "ex": "Die Dose hat die Form von einem Zylinder.",
+  "level": "B1"
+ },
+ {
+  "w": "Pyramide",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Pyramiden",
+  "def": "Eine Pyramide ist ein großes Bauwerk. Unten ist sie breit und oben spitz.",
+  "ex": "Die Pyramiden in Ägypten sind sehr alt.",
+  "level": "A2"
+ },
+ {
+  "w": "Kegel",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Kegel",
+  "def": "Ein Kegel ist eine Form. Unten ist er rund und oben spitz.",
+  "ex": "Die Tüte für Eis hat die Form von einem Kegel.",
+  "level": "B1"
+ },
+ {
+  "w": "Prisma",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Prismen",
+  "def": "Ein Prisma ist ein Stück Glas. Es teilt weißes Licht in viele Farben.",
+  "ex": "Das Prisma zeigt einen kleinen Regenbogen.",
+  "level": "B2"
+ },
+ {
+  "w": "Ellipse",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Ellipsen",
+  "def": "Eine Ellipse ist eine Form. Sie ist wie ein langer Kreis.",
+  "ex": "Die Bahn von der Erde ist eine Ellipse.",
+  "level": "B2"
+ },
+ {
+  "w": "Parabel",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Parabeln",
+  "def": "Eine Parabel ist eine offene Kurve in der Mathematik.",
+  "ex": "Der Ball fliegt in einer Parabel.",
+  "level": "B2"
+ },
+ {
+  "w": "Hyperbel",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Hyperbeln",
+  "def": "Eine Hyperbel ist eine Kurve in der Mathematik. Sie hat zwei Teile.",
+  "ex": "Die Hyperbel steht in meinem Mathebuch.",
+  "level": "B2"
+ },
+ {
+  "w": "Grad",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Grade",
+  "def": "Ein Grad misst eine Temperatur oder einen Winkel.",
+  "ex": "Heute sind es zwanzig Grad.",
+  "level": "A1"
+ },
+ {
+  "w": "Tangente",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Tangenten",
+  "def": "Eine Tangente ist eine Linie. Sie berührt einen Kreis an einem Punkt.",
+  "ex": "Die Tangente berührt den Kreis oben.",
+  "level": "B2"
+ },
+ {
+  "w": "Radius",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Radien",
+  "def": "Der Radius geht von der Mitte von einem Kreis bis zum Rand.",
+  "ex": "Der Radius ist fünf Zentimeter lang.",
+  "level": "B1"
+ },
+ {
+  "w": "Umfang",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Umfänge",
+  "def": "Der Umfang ist die Länge außen um eine Form.",
+  "ex": "Der Umfang vom Kreis ist groß.",
+  "level": "B1"
+ },
+ {
+  "w": "Inhalt",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Inhalte",
+  "def": "Der Inhalt ist das, was in einer Sache ist.",
+  "ex": "Der Inhalt von der Flasche ist Wasser.",
+  "level": "A2"
+ },
+ {
+  "w": "Masse",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Massen",
+  "def": "Die Masse sagt, wie schwer eine Sache ist.",
+  "ex": "Die Masse von dem Stein ist ein Kilo.",
+  "level": "B1"
+ },
+ {
+  "w": "Dichte",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Dichten",
+  "def": "Die Dichte sagt, wie viel Masse in einem Raum ist.",
+  "ex": "Die Dichte von Wasser ist klein.",
+  "level": "B2"
+ },
+ {
+  "w": "Beschleunigung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Beschleunigungen",
+  "def": "Beschleunigung heißt: Eine Sache wird schneller.",
+  "ex": "Die Beschleunigung vom Auto ist gut.",
+  "level": "B1"
+ },
+ {
+  "w": "Kapazität",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Kapazitäten",
+  "def": "Die Kapazität sagt, wie viel in eine Sache passt.",
+  "ex": "Die Kapazität vom Akku ist groß.",
+  "level": "B1"
+ },
+ {
+  "w": "Induktivität",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Induktivitäten",
+  "def": "Die Induktivität ist eine Eigenschaft von einer Spule im Stromkreis.",
+  "ex": "Die Induktivität steht auf der Spule.",
+  "level": "B2"
+ },
+ {
+  "w": "Amplitude",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Amplituden",
+  "def": "Die Amplitude ist die größte Höhe von einer Welle.",
+  "ex": "Die Amplitude von dem Ton ist groß.",
+  "level": "B2"
+ },
+ {
+  "w": "Phase",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Phasen",
+  "def": "Eine Phase ist ein Teil von einer Zeit oder von einer Welle.",
+  "ex": "Der Mond hat viele Phasen.",
+  "level": "B1"
+ },
+ {
+  "w": "Resonanz",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Resonanzen",
+  "def": "Resonanz heißt: Eine Sache schwingt stark mit einer anderen Sache.",
+  "ex": "Die Gitarre hat eine gute Resonanz.",
+  "level": "B2"
+ },
+ {
+  "w": "Dämpfung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Dämpfungen",
+  "def": "Dämpfung macht eine Bewegung oder einen Ton schwächer.",
+  "ex": "Die Dämpfung im Auto ist gut.",
+  "level": "B2"
+ },
+ {
+  "w": "Reibung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Reibungen",
+  "def": "Reibung entsteht, wenn zwei Sachen aneinander reiben.",
+  "ex": "Reibung macht die Hände warm.",
+  "level": "B1"
+ },
+ {
+  "w": "Schwerkraft",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Schwerkräfte",
+  "def": "Die Schwerkraft zieht alles zur Erde.",
+  "ex": "Wegen der Schwerkraft fällt der Apfel nach unten.",
+  "level": "B1"
+ },
+ {
+  "w": "Magnetismus",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural",
+  "def": "Magnetismus ist eine Kraft. Sie zieht Eisen an.",
+  "ex": "Magnetismus hält den Zettel am Kühlschrank.",
+  "level": "B1"
+ },
+ {
+  "w": "Elektrizität",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "meist ohne Plural",
+  "def": "Elektrizität ist Energie aus Strom.",
+  "ex": "Elektrizität macht das Licht an.",
+  "level": "A2"
+ },
+ {
+  "w": "Schall",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Schalle",
+  "def": "Schall ist das, was wir hören. Er geht durch die Luft.",
+  "ex": "Der Schall ist sehr laut.",
+  "level": "B1"
+ },
+ {
+  "w": "Wärme",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "meist ohne Plural",
+  "def": "Wärme ist heiße Energie. Sie macht Sachen warm.",
+  "ex": "Die Sonne gibt Wärme.",
+  "level": "A2"
+ },
+ {
+  "w": "Feuchtigkeit",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Feuchtigkeiten",
+  "def": "Feuchtigkeit ist Wasser in der Luft oder in einer Sache.",
+  "ex": "Die Feuchtigkeit im Bad ist hoch.",
+  "level": "B1"
+ },
+ {
+  "w": "Trockenheit",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Trockenheiten",
+  "def": "Trockenheit heißt: Es gibt wenig Wasser.",
+  "ex": "Die Trockenheit ist schlecht für die Pflanzen.",
+  "level": "B1"
+ },
+ {
+  "w": "Helligkeit",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Helligkeiten",
+  "def": "Die Helligkeit sagt, wie hell es ist.",
+  "ex": "Die Helligkeit vom Bildschirm ist zu groß.",
+  "level": "B1"
+ },
+ {
+  "w": "Dunkelheit",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Dunkelheiten",
+  "def": "Dunkelheit heißt: Es gibt kein Licht.",
+  "ex": "In der Dunkelheit sehe ich nichts.",
+  "level": "A2"
+ },
+ {
+  "w": "Schatten",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Schatten",
+  "def": "Ein Schatten ist ein dunkler Platz. Dort kommt kein Licht hin.",
+  "ex": "Der Baum macht einen großen Schatten.",
+  "level": "A2"
+ },
+ {
+  "w": "Reflexion",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Reflexionen",
+  "def": "Reflexion heißt: Licht geht von einer Sache zurück.",
+  "ex": "Die Reflexion im Spiegel zeigt mein Gesicht.",
+  "level": "B1"
+ },
+ {
+  "w": "Brechung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Brechungen",
+  "def": "Brechung heißt: Licht ändert seine Richtung in Wasser oder Glas.",
+  "ex": "Die Brechung macht den Stab im Wasser krumm.",
+  "level": "B2"
+ },
+ {
+  "w": "Beugung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Beugungen",
+  "def": "Beugung heißt: Eine Welle geht um eine Ecke.",
+  "ex": "Die Beugung von Licht ist ein Thema in Physik.",
+  "level": "B2"
+ },
+ {
+  "w": "Interferenz",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Interferenzen",
+  "def": "Interferenz heißt: Zwei Wellen treffen sich und ändern sich.",
+  "ex": "Die Interferenz macht schöne Farben auf der Seife.",
+  "level": "B2"
+ },
+ {
+  "w": "Polarisation",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Polarisationen",
+  "def": "Polarisation heißt: Licht schwingt nur in eine Richtung.",
+  "ex": "Die Sonnenbrille nutzt Polarisation.",
+  "level": "B2"
+ },
+ {
+  "w": "Spektrum",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Spektren",
+  "def": "Ein Spektrum zeigt alle Farben oder alle Teile von einer Sache.",
+  "ex": "Das Spektrum zeigt Rot bis Violett.",
+  "level": "B2"
+ },
+ {
+  "w": "Linse",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Linsen",
+  "def": "Eine Linse ist ein Stück Glas in einer Brille oder Kamera.",
+  "ex": "Die Linse in meiner Brille ist sauber.",
+  "level": "B1"
+ },
+ {
+  "w": "Fernrohr",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Fernrohre",
+  "def": "Mit einem Fernrohr siehst du Sachen weit weg groß.",
+  "ex": "Mit dem Fernrohr sehe ich den Mond.",
+  "level": "A2"
+ },
+ {
+  "w": "Spektroskop",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Spektroskope",
+  "def": "Ein Spektroskop zeigt die Farben in einem Licht.",
+  "ex": "Das Spektroskop steht im Labor.",
+  "level": "B2"
+ },
+ {
+  "w": "Barometer",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Barometer",
+  "def": "Ein Barometer misst den Druck von der Luft.",
+  "ex": "Das Barometer zeigt gutes Wetter.",
+  "level": "B1"
+ },
+ {
+  "w": "Manometer",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Manometer",
+  "def": "Ein Manometer misst den Druck in einem Reifen oder Tank.",
+  "ex": "Das Manometer zeigt zwei Bar.",
+  "level": "B2"
+ },
+ {
+  "w": "Voltmeter",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Voltmeter",
+  "def": "Ein Voltmeter misst die Spannung von Strom.",
+  "ex": "Das Voltmeter zeigt zwölf Volt.",
+  "level": "B2"
+ },
+ {
+  "w": "Amperemeter",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Amperemeter",
+  "def": "Ein Amperemeter misst die Stärke von Strom.",
+  "ex": "Das Amperemeter zeigt ein Ampere.",
+  "level": "B2"
+ },
+ {
+  "w": "Ohmmeter",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Ohmmeter",
+  "def": "Ein Ohmmeter misst den Widerstand von Strom.",
+  "ex": "Das Ohmmeter zeigt hundert Ohm.",
+  "level": "B2"
+ },
+ {
+  "w": "Wattmeter",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Wattmeter",
+  "def": "Ein Wattmeter misst die Leistung von Strom.",
+  "ex": "Das Wattmeter zeigt sechzig Watt.",
+  "level": "B2"
+ },
+ {
+  "w": "Frequenzzähler",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Frequenzzähler",
+  "def": "Ein Frequenzzähler misst, wie oft eine Welle kommt.",
+  "ex": "Der Frequenzzähler steht auf dem Tisch.",
+  "level": "B2"
+ },
+ {
+  "w": "Oszilloskop",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Oszilloskope",
+  "def": "Ein Oszilloskop zeigt Strom als Bild auf einem Bildschirm.",
+  "ex": "Das Oszilloskop zeigt eine grüne Welle.",
+  "level": "B2"
+ },
+ {
+  "w": "Generator",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Generatoren",
+  "def": "Ein Generator macht Strom aus Bewegung.",
+  "ex": "Der Generator macht Strom für das Haus.",
+  "level": "B1"
+ },
+ {
+  "w": "Transformator",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Transformatoren",
+  "def": "Ein Transformator ändert die Spannung von Strom.",
+  "ex": "Der Transformator steht an der Straße.",
+  "level": "B1"
+ },
+ {
+  "w": "Kondensator",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Kondensatoren",
+  "def": "Ein Kondensator speichert Strom für kurze Zeit.",
+  "ex": "Der Kondensator ist klein und rund.",
+  "level": "B2"
+ },
+ {
+  "w": "Diode",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Dioden",
+  "def": "Eine Diode lässt Strom nur in eine Richtung gehen.",
+  "ex": "Die Diode leuchtet rot.",
+  "level": "B2"
+ },
+ {
+  "w": "Transistor",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Transistoren",
+  "def": "Ein Transistor schaltet Strom an und aus. Er ist in jedem Computer.",
+  "ex": "Der Transistor ist sehr klein.",
+  "level": "B1"
+ },
+ {
+  "w": "Halbleiter",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Halbleiter",
+  "def": "Ein Halbleiter ist ein Material für Computerchips.",
+  "ex": "Silizium ist ein Halbleiter.",
+  "level": "B2"
+ },
+ {
+  "w": "Leiterplatte",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Leiterplatten",
+  "def": "Eine Leiterplatte trägt die Teile in einem Computer.",
+  "ex": "Die Leiterplatte ist grün.",
+  "level": "B2"
+ },
+ {
+  "w": "Schaltkreis",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Schaltkreise",
+  "def": "Ein Schaltkreis ist ein Weg für Strom in einem Gerät.",
+  "ex": "Der Schaltkreis ist kaputt.",
+  "level": "B1"
+ },
+ {
+  "w": "Prozessor",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Prozessoren",
+  "def": "Der Prozessor ist das Gehirn von einem Computer.",
+  "ex": "Der Prozessor ist sehr schnell.",
+  "level": "B1"
+ },
+ {
+  "w": "Speicher",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Speicher",
+  "def": "Ein Speicher hält Daten in einem Computer oder Handy.",
+  "ex": "Der Speicher von meinem Handy ist voll.",
+  "level": "A2"
+ },
+ {
+  "w": "Festplatte",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Festplatten",
+  "def": "Eine Festplatte speichert Daten in einem Computer.",
+  "ex": "Die Festplatte hat viel Platz.",
+  "level": "A2"
+ },
+ {
+  "w": "Grafikkarte",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Grafikkarten",
+  "def": "Eine Grafikkarte macht die Bilder auf dem Bildschirm.",
+  "ex": "Die Grafikkarte ist gut für Spiele.",
+  "level": "B1"
+ },
+ {
+  "w": "Netzteil",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Netzteile",
+  "def": "Ein Netzteil gibt Strom an ein Gerät.",
+  "ex": "Das Netzteil vom Laptop ist warm.",
+  "level": "B1"
+ },
+ {
+  "w": "Lüfter",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Lüfter",
+  "def": "Ein Lüfter macht Wind und kühlt ein Gerät.",
+  "ex": "Der Lüfter im Computer ist laut.",
+  "level": "B1"
+ },
+ {
+  "w": "Kühlkörper",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Kühlkörper",
+  "def": "Ein Kühlkörper nimmt Wärme von einem Teil weg.",
+  "ex": "Der Kühlkörper ist aus Metall.",
+  "level": "B2"
+ },
+ {
+  "w": "Gehäuse",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Gehäuse",
+  "def": "Ein Gehäuse ist die Hülle außen um ein Gerät.",
+  "ex": "Das Gehäuse vom Computer ist schwarz.",
+  "level": "B1"
+ },
+ {
+  "w": "Monitor",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Monitore",
+  "def": "Ein Monitor ist ein Bildschirm für einen Computer.",
+  "ex": "Der Monitor ist groß und hell.",
+  "level": "A2"
+ },
+ {
+  "w": "Webcam",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Webcams",
+  "def": "Eine Webcam ist eine kleine Kamera am Computer.",
+  "ex": "Die Webcam zeigt mein Gesicht.",
+  "level": "A2"
+ },
+ {
+  "w": "Router",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Router",
+  "def": "Ein Router gibt Internet an Geräte zu Hause.",
+  "ex": "Der Router steht im Flur.",
+  "level": "A2"
+ },
+ {
+  "w": "Modem",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Modems",
+  "def": "Ein Modem verbindet ein Haus mit dem Internet.",
+  "ex": "Das Modem blinkt grün.",
+  "level": "B1"
+ },
+ {
+  "w": "Switch",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Switches",
+  "def": "Ein Switch verbindet viele Computer in einem Netz.",
+  "ex": "Der Switch steht im Büro.",
+  "level": "B2"
+ },
+ {
+  "w": "Hub",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Hubs",
+  "def": "Ein Hub verbindet Geräte mit einem Computer.",
+  "ex": "Der Hub hat vier Anschlüsse.",
+  "level": "B2"
+ },
+ {
+  "w": "Server",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Server",
+  "def": "Ein Server ist ein Computer. Er gibt Daten an andere Computer.",
+  "ex": "Der Server läuft Tag und Nacht.",
+  "level": "B1"
+ },
+ {
+  "w": "Client",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Clients",
+  "def": "Ein Client ist ein Programm oder Computer. Er fragt einen Server.",
+  "ex": "Der Client lädt die Daten vom Server.",
+  "level": "B2"
+ },
+ {
+  "w": "Datenbank",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Datenbanken",
+  "def": "Eine Datenbank speichert viele Daten in Ordnung.",
+  "ex": "Die Datenbank hat alle Namen.",
+  "level": "B1"
+ },
+ {
+  "w": "Software",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Softwares",
+  "def": "Software sind die Programme in einem Computer.",
+  "ex": "Die Software ist neu.",
+  "level": "A2"
+ },
+ {
+  "w": "Hardware",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Hardwares",
+  "def": "Hardware sind die Teile von einem Computer, die du anfassen kannst.",
+  "ex": "Die Hardware ist alt.",
+  "level": "B1"
+ },
+ {
+  "w": "Firmware",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Firmwares",
+  "def": "Firmware ist ein Programm fest in einem Gerät.",
+  "ex": "Die Firmware vom Router ist neu.",
+  "level": "B2"
+ },
+ {
+  "w": "Betriebssystem",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Betriebssysteme",
+  "def": "Ein Betriebssystem steuert einen Computer oder ein Handy.",
+  "ex": "Das Betriebssystem startet langsam.",
+  "level": "B1"
+ },
+ {
+  "w": "Anwendung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Anwendungen",
+  "def": "Eine Anwendung ist ein Programm für eine Aufgabe.",
+  "ex": "Die Anwendung hilft mir beim Lernen.",
+  "level": "B1"
+ },
+ {
+  "w": "Code",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Codes",
+  "def": "Code ist Text für einen Computer. Er sagt dem Computer, was er tun soll.",
+  "ex": "Der Code hat einen Fehler.",
+  "level": "B1"
+ },
+ {
+  "w": "Algorithmus",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Algorithmen",
+  "def": "Ein Algorithmus ist ein Plan mit Schritten für eine Aufgabe.",
+  "ex": "Der Algorithmus sortiert die Zahlen.",
+  "level": "B1"
+ },
+ {
+  "w": "Variable",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Variablen",
+  "def": "Eine Variable ist ein Name für einen Wert. Der Wert kann sich ändern.",
+  "ex": "Die Variable heißt x.",
+  "level": "B1"
+ },
+ {
+  "w": "Funktion",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Funktionen",
+  "def": "Eine Funktion ist ein Teil von einem Programm. Sie macht eine Aufgabe.",
+  "ex": "Die Funktion rechnet die Summe.",
+  "level": "B1"
+ },
+ {
+  "w": "Schleife",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Schleifen",
+  "def": "Eine Schleife wiederholt Schritte in einem Programm.",
+  "ex": "Die Schleife läuft zehn Mal.",
+  "level": "B1"
+ },
+ {
+  "w": "Bedingung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Bedingungen",
+  "def": "Eine Bedingung sagt: Nur dann geht es weiter.",
+  "ex": "Die Bedingung ist wahr.",
+  "level": "B1"
+ },
+ {
+  "w": "Array",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Arrays",
+  "def": "Ein Array ist eine Liste von Werten in einem Programm.",
+  "ex": "Das Array hat fünf Zahlen.",
+  "level": "B2"
+ },
+ {
+  "w": "Stapel",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Stapel",
+  "def": "Ein Stapel ist eine Liste. Das letzte Teil kommt zuerst heraus.",
+  "ex": "Der Stapel hat drei Bücher.",
+  "level": "B1"
+ },
+ {
+  "w": "Warteschlange",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Warteschlangen",
+  "def": "Eine Warteschlange ist eine Reihe. Der Erste kommt zuerst dran.",
+  "ex": "Die Warteschlange ist lang.",
+  "level": "B1"
+ },
+ {
+  "w": "Graph",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Graphen",
+  "def": "Ein Graph zeigt Punkte und Linien zwischen den Punkten.",
+  "ex": "Der Graph zeigt die Wege in der Stadt.",
+  "level": "B2"
+ },
+ {
+  "w": "Knoten",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Knoten",
+  "def": "Ein Knoten ist ein Punkt in einem Graphen oder Netz.",
+  "ex": "Der Knoten verbindet zwei Linien.",
+  "level": "B1"
+ },
+ {
+  "w": "Zyklus",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Zyklen",
+  "def": "Ein Zyklus wiederholt sich immer wieder.",
+  "ex": "Der Zyklus dauert ein Jahr.",
+  "level": "B1"
+ },
+ {
+  "w": "Rekursion",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Rekursionen",
+  "def": "Rekursion heißt: Eine Funktion ruft sich selbst auf.",
+  "ex": "Die Rekursion braucht ein Ende.",
+  "level": "B2"
+ },
+ {
+  "w": "Iteration",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Iterationen",
+  "def": "Eine Iteration ist ein Schritt in einer Wiederholung.",
+  "ex": "Jede Iteration macht das Ergebnis besser.",
+  "level": "B2"
+ },
+ {
+  "w": "Kompilierung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Kompilierungen",
+  "def": "Kompilierung heißt: Ein Programm wird in Maschinensprache übersetzt.",
+  "ex": "Die Kompilierung dauert eine Minute.",
+  "level": "B2"
+ },
+ {
+  "w": "Debugging",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "meist ohne Plural",
+  "def": "Debugging heißt: Man sucht und repariert Fehler in einem Programm.",
+  "ex": "Debugging braucht viel Zeit.",
+  "level": "B2"
+ },
+ {
+  "w": "Test",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Tests",
+  "def": "Ein Test prüft, ob eine Sache gut funktioniert.",
+  "ex": "Der Test ist gut gelaufen.",
+  "level": "A2"
+ },
+ {
+  "w": "Deployment",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Deployments",
+  "def": "Deployment heißt: Ein Programm geht live für die Nutzer.",
+  "ex": "Das Deployment ist am Freitag.",
+  "level": "B2"
+ },
+ {
+  "w": "Version",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Versionen",
+  "def": "Eine Version ist eine Form von einer Sache zu einer Zeit.",
+  "ex": "Die neue Version ist besser.",
+  "level": "A2"
+ },
+ {
+  "w": "fröhlich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: fröhlicher · Superlativ: am fröhlichsten",
+  "def": "Eine Person ist fröhlich. Sie lacht und ist glücklich.",
+  "ex": "Die Kinder sind fröhlich im Park.",
+  "level": "A1"
+ },
+ {
+  "w": "ängstlich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: ängstlicher · Superlativ: am ängstlichsten",
+  "def": "Eine Person hat Angst. Sie ist nicht ruhig.",
+  "ex": "Das Kind ist ängstlich in der Nacht.",
+  "level": "A2"
+ },
+ {
+  "w": "entspannt",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: entspannter · Superlativ: am entspanntesten",
+  "def": "Eine Person ist ruhig. Sie hat keinen Stress.",
+  "ex": "Nach dem Urlaub bin ich entspannt.",
+  "level": "A2"
+ },
+ {
+  "w": "wach",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Die Augen sind offen. Die Person schläft nicht.",
+  "ex": "Um sechs Uhr bin ich wach.",
+  "level": "A1"
+ },
+ {
+  "w": "unzufrieden",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: unzufriedener · Superlativ: am unzufriedensten",
+  "def": "Eine Person ist nicht zufrieden. Sie will etwas anderes.",
+  "ex": "Er ist unzufrieden mit dem Essen.",
+  "level": "A2"
+ },
+ {
+  "w": "dankbar",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: dankbarer · Superlativ: am dankbarsten",
+  "def": "Eine Person sagt danke. Sie freut sich über Hilfe.",
+  "ex": "Ich bin dankbar für deine Hilfe.",
+  "level": "A2"
+ },
+ {
+  "w": "undankbar",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: undankbarer · Superlativ: am undankbarsten",
+  "def": "Eine Person sagt nicht danke. Sie freut sich nicht über Hilfe.",
+  "ex": "Sei nicht undankbar!",
+  "level": "B1"
+ },
+ {
+  "w": "bescheiden",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: bescheidener · Superlativ: am bescheidensten",
+  "def": "Eine Person will nicht viel. Sie ist einfach und ruhig.",
+  "ex": "Sie ist bescheiden und freundlich.",
+  "level": "B1"
+ },
+ {
+  "w": "arrogant",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: arroganter · Superlativ: am arrogantesten",
+  "def": "Eine Person denkt: Ich bin besser als alle. Sie ist nicht freundlich.",
+  "ex": "Der Mann ist arrogant.",
+  "level": "B1"
+ },
+ {
+  "w": "eitel",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: eitler · Superlativ: am eitelsten",
+  "def": "Eine Person findet sich sehr schön. Sie schaut oft in den Spiegel.",
+  "ex": "Er ist eitel und kauft teure Kleidung.",
+  "level": "B1"
+ },
+ {
+  "w": "neidisch",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: neidischer · Superlativ: am neidischsten",
+  "def": "Eine Person will haben, was andere haben. Sie ist nicht froh für andere.",
+  "ex": "Sie ist neidisch auf ihre Schwester.",
+  "level": "B1"
+ },
+ {
+  "w": "eifersüchtig",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: eifersüchtiger · Superlativ: am eifersüchtigsten",
+  "def": "Eine Person hat Angst: Mein Partner liebt eine andere Person.",
+  "ex": "Er ist eifersüchtig.",
+  "level": "B1"
+ },
+ {
+  "w": "verliebt",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Eine Person liebt eine andere Person sehr. Sie denkt oft an sie.",
+  "ex": "Sie ist verliebt in ihren Freund.",
+  "level": "A2"
+ },
+ {
+  "w": "geboren",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Ein Baby kommt auf die Welt. Dann ist es geboren.",
+  "ex": "Ich bin in Kolumbien geboren.",
+  "level": "A1"
+ },
+ {
+  "w": "gestorben",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Eine Person lebt nicht mehr. Sie ist tot.",
+  "ex": "Der alte Mann ist gestorben.",
+  "level": "A2"
+ },
+ {
+  "w": "verletzt",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Der Körper hat eine Wunde. Es tut weh.",
+  "ex": "Sein Bein ist verletzt.",
+  "level": "A2"
+ },
+ {
+  "w": "geheilt",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Die Person war krank. Jetzt ist sie wieder gesund.",
+  "ex": "Die Wunde ist geheilt.",
+  "level": "B1"
+ },
+ {
+  "w": "operiert",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Ein Arzt hat den Körper geöffnet und repariert.",
+  "ex": "Sie wurde am Knie operiert.",
+  "level": "B1"
+ },
+ {
+  "w": "geimpft",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Die Person hat eine Spritze gegen eine Krankheit bekommen.",
+  "ex": "Bist du gegen Grippe geimpft?",
+  "level": "B1"
+ },
+ {
+  "w": "getestet",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Man hat eine Prüfung gemacht. Man kennt das Ergebnis.",
+  "ex": "Das Wasser ist getestet.",
+  "level": "B1"
+ },
+ {
+  "w": "positiv",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Das Ergebnis sagt: Ja, es ist da. Zum Beispiel ein Test.",
+  "ex": "Der Test ist positiv.",
+  "level": "A2"
+ },
+ {
+  "w": "negativ",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Das Ergebnis sagt: Nein, es ist nicht da.",
+  "ex": "Der Test ist negativ.",
+  "level": "A2"
+ },
+ {
+  "w": "abnormal",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: abnormaler · Superlativ: am abnormalsten",
+  "def": "Etwas ist nicht normal. Es ist anders als sonst.",
+  "ex": "Das ist abnormal.",
+  "level": "B2"
+ },
+ {
+  "w": "unüblich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: unüblicher · Superlativ: am unüblichsten",
+  "def": "Etwas passiert nicht oft. Es ist nicht normal hier.",
+  "ex": "Das ist unüblich in Deutschland.",
+  "level": "B1"
+ },
+ {
+  "w": "atypisch",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Etwas ist nicht typisch. Es passt nicht zum Bild.",
+  "ex": "Das Wetter ist atypisch für den Sommer.",
+  "level": "B2"
+ },
+ {
+  "w": "charakteristisch",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Etwas ist typisch für eine Person oder Sache. Man erkennt sie daran.",
+  "ex": "Das Lachen ist charakteristisch für sie.",
+  "level": "B2"
+ },
+ {
+  "w": "eigenartig",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: eigenartiger · Superlativ: am eigenartigsten",
+  "def": "Etwas ist seltsam. Man versteht es nicht gut.",
+  "ex": "Das Geräusch ist eigenartig.",
+  "level": "B1"
+ },
+ {
+  "w": "merkwürdig",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: merkwürdiger · Superlativ: am merkwürdigsten",
+  "def": "Etwas ist seltsam. Es ist nicht normal.",
+  "ex": "Das ist merkwürdig.",
+  "level": "B1"
+ },
+ {
+  "w": "seltsam",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: seltsamer · Superlativ: am seltsamsten",
+  "def": "Etwas ist anders als normal. Man wundert sich.",
+  "ex": "Er verhält sich seltsam.",
+  "level": "A2"
+ },
+ {
+  "w": "komisch",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: komischer · Superlativ: am komischsten",
+  "def": "Etwas ist lustig oder seltsam. Man lacht oder wundert sich.",
+  "ex": "Der Film ist komisch.",
+  "level": "A2"
+ },
+ {
+  "w": "lustig",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: lustiger · Superlativ: am lustigsten",
+  "def": "Etwas macht Freude. Die Menschen lachen.",
+  "ex": "Das Buch ist lustig.",
+  "level": "A1"
+ },
+ {
+  "w": "ernst",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: ernster · Superlativ: am ernstesten",
+  "def": "Eine Person lacht nicht. Sie denkt an wichtige Dinge.",
+  "ex": "Er ist heute sehr ernst.",
+  "level": "A2"
+ },
+ {
+  "w": "heiter",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: heiterer · Superlativ: am heitersten",
+  "def": "Eine Person ist froh und ruhig. Das Wetter kann auch heiter sein.",
+  "ex": "Sie ist heiter und freundlich.",
+  "level": "B1"
+ },
+ {
+  "w": "düster",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: düsterer · Superlativ: am düstersten",
+  "def": "Es ist dunkel und traurig. Die Stimmung ist nicht gut.",
+  "ex": "Der Raum ist düster.",
+  "level": "B1"
+ },
+ {
+  "w": "hart",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: härter · Superlativ: am härtesten",
+  "def": "Etwas ist fest wie Stein. Man kann es nicht leicht drücken.",
+  "ex": "Das Brot ist hart.",
+  "level": "A1"
+ },
+ {
+  "w": "weich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: weicher · Superlativ: am weichsten",
+  "def": "Etwas ist nicht hart. Es fühlt sich gut an.",
+  "ex": "Das Kissen ist weich.",
+  "level": "A1"
+ },
+ {
+  "w": "rau",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: rauer · Superlativ: am rauesten",
+  "def": "Die Oberfläche ist nicht glatt. Sie fühlt sich grob an.",
+  "ex": "Die Wand ist rau.",
+  "level": "B1"
+ },
+ {
+  "w": "glatt",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: glatter · Superlativ: am glattesten",
+  "def": "Die Oberfläche ist eben. Man rutscht leicht.",
+  "ex": "Der Boden ist glatt.",
+  "level": "A2"
+ },
+ {
+  "w": "spitz",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: spitzer · Superlativ: am spitzesten",
+  "def": "Etwas hat eine scharfe Spitze. Es kann stechen.",
+  "ex": "Das Messer ist spitz.",
+  "level": "A2"
+ },
+ {
+  "w": "stumpf",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: stumpfer · Superlativ: am stumpfesten",
+  "def": "Etwas ist nicht scharf. Es schneidet nicht gut.",
+  "ex": "Das Messer ist stumpf.",
+  "level": "B1"
+ },
+ {
+  "w": "breit",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: breiter · Superlativ: am breitesten",
+  "def": "Etwas hat eine große Breite. Es ist nicht schmal.",
+  "ex": "Die Straße ist breit.",
+  "level": "A1"
+ },
+ {
+  "w": "schmal",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: schmaler · Superlativ: am schmalsten",
+  "def": "Etwas hat eine kleine Breite. Es ist nicht breit.",
+  "ex": "Der Weg ist schmal.",
+  "level": "A1"
+ },
+ {
+  "w": "dick",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: dicker · Superlativ: am dicksten",
+  "def": "Etwas hat viel Volumen. Eine Person kann auch dick sein.",
+  "ex": "Das Buch ist dick.",
+  "level": "A1"
+ },
+ {
+  "w": "dünn",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: dünner · Superlativ: am dünnsten",
+  "def": "Etwas hat wenig Volumen. Eine Person kann auch dünn sein.",
+  "ex": "Das Papier ist dünn.",
+  "level": "A1"
+ },
+ {
+  "w": "besetzt",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Der Platz ist nicht frei. Eine Person sitzt schon dort.",
+  "ex": "Der Stuhl ist besetzt.",
+  "level": "A2"
+ },
+ {
+  "w": "verfügbar",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Etwas ist da. Man kann es benutzen oder kaufen.",
+  "ex": "Das Zimmer ist verfügbar.",
+  "level": "B1"
+ },
+ {
+  "w": "erhältlich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Man kann etwas kaufen. Es ist im Geschäft.",
+  "ex": "Das Buch ist hier erhältlich.",
+  "level": "B1"
+ },
+ {
+  "w": "lieferbar",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Man kann etwas bestellen. Die Firma schickt es zu dir.",
+  "ex": "Das Fahrrad ist lieferbar.",
+  "level": "B1"
+ },
+ {
+  "w": "ausverkauft",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Alles ist verkauft. Es gibt nichts mehr.",
+  "ex": "Die Karten sind ausverkauft.",
+  "level": "A2"
+ },
+ {
+  "w": "reduziert",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Der Preis ist jetzt kleiner. Es kostet weniger als vorher.",
+  "ex": "Die Jacke ist reduziert.",
+  "level": "A2"
+ },
+ {
+  "w": "kostenpflichtig",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Es kostet Geld. Es ist nicht kostenlos.",
+  "ex": "Der Kurs ist kostenpflichtig.",
+  "level": "B1"
+ },
+ {
+  "w": "hilfreich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: hilfreicher · Superlativ: am hilfreichsten",
+  "def": "Etwas hilft. Es macht die Arbeit leichter.",
+  "ex": "Dein Tipp ist hilfreich.",
+  "level": "A2"
+ },
+ {
+  "w": "schädlich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: schädlicher · Superlativ: am schädlichsten",
+  "def": "Etwas macht krank oder kaputt. Es ist nicht gut.",
+  "ex": "Rauchen ist schädlich.",
+  "level": "B1"
+ },
+ {
+  "w": "mild",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: milder · Superlativ: am mildesten",
+  "def": "Etwas ist nicht stark. Es ist sanft.",
+  "ex": "Das Wetter ist mild.",
+  "level": "B1"
+ },
+ {
+  "w": "intensiv",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: intensiver · Superlativ: am intensivsten",
+  "def": "Etwas ist sehr stark. Man spürt es deutlich.",
+  "ex": "Der Geruch ist intensiv.",
+  "level": "B1"
+ },
+ {
+  "w": "extensiv",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: extensiver · Superlativ: am extensivsten",
+  "def": "Etwas geht über eine große Fläche oder lange Zeit.",
+  "ex": "Sie liest extensiv.",
+  "level": "B2"
+ },
+ {
+  "w": "aktiv",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: aktiver · Superlativ: am aktivsten",
+  "def": "Eine Person macht viel. Sie bewegt sich und arbeitet.",
+  "ex": "Er ist sehr aktiv im Sport.",
+  "level": "A2"
+ },
+ {
+  "w": "passiv",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: passiver · Superlativ: am passivsten",
+  "def": "Eine Person macht wenig. Sie wartet nur.",
+  "ex": "Sei nicht so passiv!",
+  "level": "B1"
+ },
+ {
+  "w": "dynamisch",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: dynamischer · Superlativ: am dynamischsten",
+  "def": "Etwas bewegt sich viel und ändert sich schnell.",
+  "ex": "Die Stadt ist dynamisch.",
+  "level": "B1"
+ },
+ {
+  "w": "statisch",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Etwas bewegt sich nicht. Es bleibt immer gleich.",
+  "ex": "Das Bild ist statisch.",
+  "level": "B2"
+ },
+ {
+  "w": "starr",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: starrer · Superlativ: am starrsten",
+  "def": "Etwas ist hart und bewegt sich nicht.",
+  "ex": "Seine Hände sind starr vor Kälte.",
+  "level": "B1"
+ },
+ {
+  "w": "elastisch",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: elastischer · Superlativ: am elastischsten",
+  "def": "Etwas dehnt sich und kommt zurück. Zum Beispiel Gummi.",
+  "ex": "Das Band ist elastisch.",
+  "level": "B1"
+ },
+ {
+  "w": "plastisch",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Etwas ist aus Plastik oder man kann es formen.",
+  "ex": "Die Figur ist plastisch.",
+  "level": "B2"
+ },
+ {
+  "w": "flüssig",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Etwas fließt wie Wasser. Es ist nicht fest.",
+  "ex": "Das Eis ist jetzt flüssig.",
+  "level": "A2"
+ },
+ {
+  "w": "fest",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: fester · Superlativ: am festesten",
+  "def": "Etwas ist hart und stabil. Es fließt nicht.",
+  "ex": "Das Eis ist fest.",
+  "level": "A1"
+ },
+ {
+  "w": "gasförmig",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Etwas ist ein Gas. Man kann es oft nicht sehen.",
+  "ex": "Wasser kann gasförmig sein.",
+  "level": "B2"
+ },
+ {
+  "w": "kristallin",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Etwas hat Kristalle. Es glänzt wie Glas.",
+  "ex": "Das Salz ist kristallin.",
+  "level": "B2"
+ },
+ {
+  "w": "amorph",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Etwas hat keine feste Form. Es ist ohne Struktur.",
+  "ex": "Das Material ist amorph.",
+  "level": "B2"
+ },
+ {
+  "w": "transparent",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: transparenter · Superlativ: am transparentesten",
+  "def": "Man kann durch etwas sehen. Es ist klar wie Glas.",
+  "ex": "Die Folie ist transparent.",
+  "level": "B1"
+ },
+ {
+  "w": "undurchsichtig",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: undurchsichtiger · Superlativ: am undurchsichtigsten",
+  "def": "Man kann nicht durch etwas sehen.",
+  "ex": "Die Wand ist undurchsichtig.",
+  "level": "B1"
+ },
+ {
+  "w": "glänzend",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: glänzender · Superlativ: am glänzendsten",
+  "def": "Etwas wirft Licht zurück. Es leuchtet schön.",
+  "ex": "Das Auto ist glänzend.",
+  "level": "A2"
+ },
+ {
+  "w": "matt",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: matter · Superlativ: am mattesten",
+  "def": "Etwas glänzt nicht. Die Farbe ist nicht stark.",
+  "ex": "Die Farbe ist matt.",
+  "level": "B1"
+ },
+ {
+  "w": "farbig",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Etwas hat Farben. Es ist nicht nur schwarz und weiß.",
+  "ex": "Das Bild ist farbig.",
+  "level": "A1"
+ },
+ {
+  "w": "farblos",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Etwas hat keine Farbe. Es ist klar.",
+  "ex": "Wasser ist farblos.",
+  "level": "A2"
+ },
+ {
+  "w": "einfarbig",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Etwas hat nur eine Farbe.",
+  "ex": "Das Kleid ist einfarbig.",
+  "level": "B1"
+ },
+ {
+  "w": "gestreift",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Etwas hat Streifen. Zum Beispiel Linien auf dem Hemd.",
+  "ex": "Das Hemd ist gestreift.",
+  "level": "A2"
+ },
+ {
+  "w": "kariert",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Etwas hat Quadrate in zwei Farben.",
+  "ex": "Die Hose ist kariert.",
+  "level": "A2"
+ },
+ {
+  "w": "gepunktet",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Etwas hat kleine Punkte.",
+  "ex": "Das Kleid ist gepunktet.",
+  "level": "A2"
+ },
+ {
+  "w": "geblümt",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Etwas hat Blumen als Muster.",
+  "ex": "Die Bluse ist geblümt.",
+  "level": "B1"
+ },
+ {
+  "w": "uni",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Etwas hat nur eine Farbe und kein Muster.",
+  "ex": "Ich mag uni T-Shirts.",
+  "level": "B1"
+ },
+ {
+  "w": "gemustert",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Etwas hat ein Muster. Zum Beispiel Punkte oder Streifen.",
+  "ex": "Der Stoff ist gemustert.",
+  "level": "B1"
+ },
+ {
+  "w": "schlicht",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: schlichter · Superlativ: am schlichtesten",
+  "def": "Etwas ist einfach und ohne viel Schmuck.",
+  "ex": "Das Kleid ist schlicht.",
+  "level": "B1"
+ },
+ {
+  "w": "elegant",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: eleganter · Superlativ: am elegantesten",
+  "def": "Etwas sieht schön und fein aus.",
+  "ex": "Sie trägt ein elegantes Kleid.",
+  "level": "A2"
+ },
+ {
+  "w": "sportlich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: sportlicher · Superlativ: am sportlichsten",
+  "def": "Eine Person macht gern Sport. Kleidung kann auch sportlich sein.",
+  "ex": "Er ist sportlich.",
+  "level": "A2"
+ },
+ {
+  "w": "lässig",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: lässiger · Superlativ: am lässigsten",
+  "def": "Eine Person ist entspannt. Die Kleidung ist bequem.",
+  "ex": "Er trägt lässige Kleidung.",
+  "level": "B1"
+ },
+ {
+  "w": "förmlich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: förmlicher · Superlativ: am förmlichsten",
+  "def": "Etwas ist offiziell und höflich. Nicht locker.",
+  "ex": "Der Brief ist förmlich.",
+  "level": "B1"
+ },
+ {
+  "w": "informell",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: informeller · Superlativ: am informellsten",
+  "def": "Etwas ist locker und nicht offiziell.",
+  "ex": "Das Treffen ist informell.",
+  "level": "B1"
+ },
+ {
+  "w": "offiziell",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Etwas kommt vom Amt oder von der Regierung. Es ist formell gültig.",
+  "ex": "Die Nachricht ist offiziell.",
+  "level": "B1"
+ },
+ {
+  "w": "inoffiziell",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Etwas ist nicht offiziell. Es ist nicht formell gültig.",
+  "ex": "Das ist inoffiziell.",
+  "level": "B1"
+ },
+ {
+  "w": "geheim",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: geheimer · Superlativ: am geheimsten",
+  "def": "Niemand darf es wissen. Es ist versteckt.",
+  "ex": "Das ist ein geheimes Treffen.",
+  "level": "A2"
+ },
+ {
+  "w": "vertraulich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Etwas ist privat. Man darf es nicht weiter sagen.",
+  "ex": "Die E-Mail ist vertraulich.",
+  "level": "B1"
+ },
+ {
+  "w": "anonym",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Man kennt den Namen nicht. Die Person bleibt unbekannt.",
+  "ex": "Der Brief ist anonym.",
+  "level": "B1"
+ },
+ {
+  "w": "berüchtigt",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: berüchtigter · Superlativ: am berüchtigtsten",
+  "def": "Viele kennen eine Person. Aber sie ist bekannt für schlechte Dinge.",
+  "ex": "Er ist ein berüchtigter Dieb.",
+  "level": "B2"
+ },
+ {
+  "w": "populär",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: populärer · Superlativ: am populärsten",
+  "def": "Viele Menschen mögen eine Person oder Sache.",
+  "ex": "Das Lied ist populär.",
+  "level": "B1"
+ },
+ {
+  "w": "unpopulär",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: unpopulärer · Superlativ: am unpopulärsten",
+  "def": "Wenige Menschen mögen eine Person oder Sache.",
+  "ex": "Die Entscheidung ist unpopulär.",
+  "level": "B1"
+ },
+ {
+  "w": "unbeliebt",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: unbeliebter · Superlativ: am unbeliebtesten",
+  "def": "Andere mögen eine Person nicht gern.",
+  "ex": "Er ist unbeliebt in der Klasse.",
+  "level": "B1"
+ },
+ {
+  "w": "angesehen",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: angesehener · Superlativ: am angesehensten",
+  "def": "Viele Menschen respektieren eine Person. Sie hat einen guten Ruf.",
+  "ex": "Sie ist eine angesehene Ärztin.",
+  "level": "B1"
+ },
+ {
+  "w": "respektiert",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Andere achten eine Person. Sie hören auf sie.",
+  "ex": "Der Lehrer ist respektiert.",
+  "level": "B1"
+ },
+ {
+  "w": "verachtet",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Andere finden eine Person schlecht. Sie respektieren sie nicht.",
+  "ex": "Er wird von allen verachtet.",
+  "level": "B2"
+ },
+ {
+  "w": "bewundert",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Andere finden eine Person toll. Sie schauen zu ihr auf.",
+  "ex": "Die Sängerin wird bewundert.",
+  "level": "B1"
  }
 ];
