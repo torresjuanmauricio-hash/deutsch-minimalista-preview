@@ -1,7 +1,7 @@
-/* Deutsch Minimalista — vista previa v7.
+/* Deutsch Minimalista — vista previa v8.
    Solo se guardan los archivos de la app. Favoritas y recientes
    quedan en el teléfono y nunca salen de él. */
-const CACHE = "deutsch-minimalista-v7";
+const CACHE = "deutsch-minimalista-v8";
 const SHELL = [
   "./",
   "./index.html",
