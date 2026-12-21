@@ -1,4 +1,4 @@
-/* Deutsch Minimalista v8 — 2100 Wörter, eigene Definitionen in einfachem Deutsch. */
+/* Deutsch Minimalista v9 — 2400 Wörter, eigene Definitionen in einfachem Deutsch. */
 window.WORDS = [
  {
   "art": "der",
@@ -20999,5 +20999,3005 @@ window.WORDS = [
   "def": "Jetzt in diesem Moment. Oder vor sehr kurzer Zeit.",
   "ex": "Ich esse gerade zu Mittag.",
   "level": "A2"
+ },
+ {
+  "w": "Satellit",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Satelliten",
+  "def": "Ein Gerät im Weltraum. Es fliegt um die Erde.",
+  "ex": "Der Satellit sendet Bilder von der Erde.",
+  "level": "B1"
+ },
+ {
+  "w": "Raumstation",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Raumstationen",
+  "def": "Ein großes Haus im Weltraum. Menschen leben und arbeiten dort.",
+  "ex": "Die Astronauten leben auf der Raumstation.",
+  "level": "B1"
+ },
+ {
+  "w": "Fernglas",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Ferngläser",
+  "def": "Ein Gerät für die Augen. Du siehst damit weit entfernte Dinge groß.",
+  "ex": "Mit dem Fernglas sehe ich den Vogel.",
+  "level": "A2"
+ },
+ {
+  "w": "Lupe",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Lupen",
+  "def": "Ein kleines Glas. Kleine Dinge sehen damit groß aus.",
+  "ex": "Ich lese den kleinen Text mit der Lupe.",
+  "level": "A2"
+ },
+ {
+  "w": "Kamera",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Kameras",
+  "def": "Ein Gerät für Fotos und Videos.",
+  "ex": "Die Kamera macht gute Fotos.",
+  "level": "A1"
+ },
+ {
+  "w": "Fotoapparat",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Fotoapparate",
+  "def": "Ein Gerät für Fotos. Es ist wie eine Kamera.",
+  "ex": "Mein Fotoapparat ist schon alt.",
+  "level": "A2"
+ },
+ {
+  "w": "Videokamera",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Videokameras",
+  "def": "Eine Kamera für Videos.",
+  "ex": "Wir filmen das Fest mit der Videokamera.",
+  "level": "A2"
+ },
+ {
+  "w": "Laptop",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Laptops",
+  "def": "Ein kleiner Computer. Du kannst ihn überall mitnehmen.",
+  "ex": "Ich arbeite am Laptop.",
+  "level": "A1"
+ },
+ {
+  "w": "Tablet",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Tablets",
+  "def": "Ein flacher Computer ohne Tastatur. Du berührst den Bildschirm.",
+  "ex": "Das Kind spielt auf dem Tablet.",
+  "level": "A1"
+ },
+ {
+  "w": "Smartphone",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Smartphones",
+  "def": "Ein modernes Telefon mit Internet und vielen Programmen.",
+  "ex": "Mein Smartphone ist immer dabei.",
+  "level": "A1"
+ },
+ {
+  "w": "Lautsprecher",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Lautsprecher",
+  "def": "Ein Gerät für Ton. Musik kommt laut daraus.",
+  "ex": "Die Musik kommt aus dem Lautsprecher.",
+  "level": "A2"
+ },
+ {
+  "w": "Kopfhörer",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Kopfhörer",
+  "def": "Ein Gerät für die Ohren. Nur du hörst die Musik.",
+  "ex": "Ich höre Musik mit Kopfhörern.",
+  "level": "A1"
+ },
+ {
+  "w": "Mikrofon",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Mikrofone",
+  "def": "Ein Gerät für die Stimme. Es macht deine Stimme laut.",
+  "ex": "Sprich bitte in das Mikrofon.",
+  "level": "A2"
+ },
+ {
+  "w": "Tastatur",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Tastaturen",
+  "def": "Viele Tasten am Computer. Du schreibst damit.",
+  "ex": "Die Tastatur hat viele Tasten.",
+  "level": "A2"
+ },
+ {
+  "w": "Scanner",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Scanner",
+  "def": "Ein Gerät am Computer. Es macht aus Papier ein Bild.",
+  "ex": "Der Scanner liest das Dokument.",
+  "level": "A2"
+ },
+ {
+  "w": "Kopierer",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Kopierer",
+  "def": "Eine Maschine im Büro. Sie macht Kopien von Papier.",
+  "ex": "Der Kopierer ist kaputt.",
+  "level": "A2"
+ },
+ {
+  "w": "Wecker",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Wecker",
+  "def": "Eine Uhr. Sie macht Lärm und weckt dich am Morgen.",
+  "ex": "Mein Wecker klingelt um sechs Uhr.",
+  "level": "A1"
+ },
+ {
+  "w": "Kalender",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Kalender",
+  "def": "Ein Buch oder Blatt mit allen Tagen und Monaten.",
+  "ex": "Der Termin steht im Kalender.",
+  "level": "A1"
+ },
+ {
+  "w": "Notizbuch",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Notizbücher",
+  "def": "Ein kleines Buch. Du schreibst Ideen und Notizen hinein.",
+  "ex": "Ich schreibe alles in mein Notizbuch.",
+  "level": "A2"
+ },
+ {
+  "w": "Tagebuch",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Tagebücher",
+  "def": "Ein Buch für jeden Tag. Du schreibst dein Leben hinein.",
+  "ex": "Sie schreibt jeden Abend in ihr Tagebuch.",
+  "level": "A2"
+ },
+ {
+  "w": "Briefumschlag",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Briefumschläge",
+  "def": "Papier für einen Brief. Der Brief kommt hinein.",
+  "ex": "Der Brief ist im Briefumschlag.",
+  "level": "A2"
+ },
+ {
+  "w": "Briefmarke",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Briefmarken",
+  "def": "Ein kleines Bild auf dem Brief. Du bezahlst damit die Post.",
+  "ex": "Ich klebe eine Briefmarke auf den Brief.",
+  "level": "A2"
+ },
+ {
+  "w": "Postkarte",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Postkarten",
+  "def": "Eine Karte mit einem Bild. Du schickst sie aus dem Urlaub.",
+  "ex": "Ich schicke dir eine Postkarte aus Rom.",
+  "level": "A1"
+ },
+ {
+  "w": "Paket",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Pakete",
+  "def": "Eine große Box mit Dingen. Die Post bringt sie.",
+  "ex": "Das Paket kommt morgen.",
+  "level": "A1"
+ },
+ {
+  "w": "Päckchen",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Päckchen",
+  "def": "Ein kleines Paket.",
+  "ex": "Ich habe ein Päckchen bekommen.",
+  "level": "A2"
+ },
+ {
+  "w": "Blumenstrauß",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Blumensträuße",
+  "def": "Viele Blumen zusammen in der Hand.",
+  "ex": "Er schenkt ihr einen Blumenstrauß.",
+  "level": "A2"
+ },
+ {
+  "w": "Kerze",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Kerzen",
+  "def": "Sie brennt mit einer kleinen Flamme und macht Licht.",
+  "ex": "Die Kerze brennt auf dem Tisch.",
+  "level": "A1"
+ },
+ {
+  "w": "Poster",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Poster",
+  "def": "Ein großes Bild an der Wand.",
+  "ex": "Ein Poster hängt über meinem Bett.",
+  "level": "A1"
+ },
+ {
+  "w": "Krokodil",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Krokodile",
+  "def": "Ein großes Tier im Wasser. Es hat viele scharfe Zähne.",
+  "ex": "Das Krokodil liegt am Fluss.",
+  "level": "A2"
+ },
+ {
+  "w": "Wal",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Wale",
+  "def": "Ein sehr großes Tier im Meer. Es ist kein Fisch.",
+  "ex": "Der Wal schwimmt im Ozean.",
+  "level": "A2"
+ },
+ {
+  "w": "Hai",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Haie",
+  "def": "Ein großer Fisch im Meer. Er hat scharfe Zähne.",
+  "ex": "Der Hai schwimmt schnell.",
+  "level": "A2"
+ },
+ {
+  "w": "Delfin",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Delfine",
+  "def": "Ein kluges Tier im Meer. Es springt gern aus dem Wasser.",
+  "ex": "Der Delfin springt hoch.",
+  "level": "A2"
+ },
+ {
+  "w": "Pinguin",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Pinguine",
+  "def": "Ein Vogel im kalten Süden. Er schwimmt gut, aber er fliegt nicht.",
+  "ex": "Der Pinguin steht im Schnee.",
+  "level": "A2"
+ },
+ {
+  "w": "Eule",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Eulen",
+  "def": "Ein Vogel in der Nacht. Sie hat große Augen.",
+  "ex": "Die Eule fliegt in der Nacht.",
+  "level": "A2"
+ },
+ {
+  "w": "Adler",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Adler",
+  "def": "Ein großer starker Vogel. Er fliegt sehr hoch.",
+  "ex": "Der Adler fliegt über die Berge.",
+  "level": "B1"
+ },
+ {
+  "w": "Taube",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Tauben",
+  "def": "Ein Vogel in der Stadt. Er ist oft grau.",
+  "ex": "Die Taube sitzt auf dem Dach.",
+  "level": "A2"
+ },
+ {
+  "w": "Schwan",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Schwäne",
+  "def": "Ein großer weißer Vogel auf dem Wasser. Er hat einen langen Hals.",
+  "ex": "Der Schwan schwimmt auf dem See.",
+  "level": "B1"
+ },
+ {
+  "w": "Gans",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Gänse",
+  "def": "Ein großer Vogel auf dem Bauernhof. Sie schwimmt gern.",
+  "ex": "Die Gans ist weiß.",
+  "level": "A2"
+ },
+ {
+  "w": "Hahn",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Hähne",
+  "def": "Ein männliches Huhn. Er kräht am Morgen laut.",
+  "ex": "Der Hahn weckt uns am Morgen.",
+  "level": "A2"
+ },
+ {
+  "w": "Esel",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Esel",
+  "def": "Ein Tier wie ein kleines Pferd. Er hat lange Ohren.",
+  "ex": "Der Esel trägt die Taschen.",
+  "level": "A2"
+ },
+ {
+  "w": "Kamel",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Kamele",
+  "def": "Ein großes Tier in der Wüste. Es hat Höcker auf dem Rücken.",
+  "ex": "Das Kamel geht durch die Wüste.",
+  "level": "B1"
+ },
+ {
+  "w": "Leopard",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Leoparden",
+  "def": "Eine große wilde Katze mit Flecken.",
+  "ex": "Der Leopard läuft sehr schnell.",
+  "level": "B1"
+ },
+ {
+  "w": "Gepard",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Geparden",
+  "def": "Eine wilde Katze. Sie ist das schnellste Tier an Land.",
+  "ex": "Der Gepard jagt ein Tier.",
+  "level": "B1"
+ },
+ {
+  "w": "Nashorn",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Nashörner",
+  "def": "Ein großes graues Tier. Es hat ein Horn auf der Nase.",
+  "ex": "Das Nashorn ist sehr stark.",
+  "level": "B1"
+ },
+ {
+  "w": "Nilpferd",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Nilpferde",
+  "def": "Ein großes dickes Tier im Wasser in Afrika.",
+  "ex": "Das Nilpferd liegt im Fluss.",
+  "level": "B1"
+ },
+ {
+  "w": "Gorilla",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Gorillas",
+  "def": "Ein sehr großer starker Affe.",
+  "ex": "Der Gorilla lebt im Wald.",
+  "level": "B1"
+ },
+ {
+  "w": "Eisbär",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Eisbären",
+  "def": "Ein großer weißer Bär im kalten Norden.",
+  "ex": "Der Eisbär läuft im Schnee.",
+  "level": "A2"
+ },
+ {
+  "w": "Panda",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Pandas",
+  "def": "Ein schwarz-weißer Bär aus China. Er frisst Bambus.",
+  "ex": "Der Panda sitzt und frisst.",
+  "level": "A2"
+ },
+ {
+  "w": "Koala",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Koalas",
+  "def": "Ein kleines Tier aus Australien. Es lebt in Bäumen.",
+  "ex": "Der Koala schläft im Baum.",
+  "level": "B1"
+ },
+ {
+  "w": "Känguru",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Kängurus",
+  "def": "Ein Tier aus Australien. Es springt und trägt sein Baby im Beutel.",
+  "ex": "Das Känguru springt weit.",
+  "level": "B1"
+ },
+ {
+  "w": "Fuchs",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Füchse",
+  "def": "Ein wildes Tier mit rotem Fell und langem Schwanz.",
+  "ex": "Der Fuchs läuft durch den Wald.",
+  "level": "A2"
+ },
+ {
+  "w": "Wildschwein",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Wildschweine",
+  "def": "Ein wildes Schwein im Wald.",
+  "ex": "Das Wildschwein sucht Futter.",
+  "level": "B1"
+ },
+ {
+  "w": "Eichhörnchen",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Eichhörnchen",
+  "def": "Ein kleines Tier im Baum. Es frisst Nüsse und hat einen buschigen Schwanz.",
+  "ex": "Das Eichhörnchen klettert auf den Baum.",
+  "level": "B1"
+ },
+ {
+  "w": "Igel",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Igel",
+  "def": "Ein kleines Tier mit Stacheln auf dem Rücken.",
+  "ex": "Der Igel versteckt sich im Gras.",
+  "level": "A2"
+ },
+ {
+  "w": "Hase",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Hasen",
+  "def": "Ein Tier mit langen Ohren. Es läuft und springt schnell.",
+  "ex": "Der Hase springt über das Feld.",
+  "level": "A2"
+ },
+ {
+  "w": "Ratte",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Ratten",
+  "def": "Ein kleines graues Tier mit langem Schwanz.",
+  "ex": "Die Ratte läuft in die Ecke.",
+  "level": "B1"
+ },
+ {
+  "w": "Fledermaus",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Fledermäuse",
+  "def": "Ein kleines Tier in der Nacht. Es fliegt wie ein Vogel.",
+  "ex": "Die Fledermaus fliegt am Abend.",
+  "level": "B1"
+ },
+ {
+  "w": "Kröte",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Kröten",
+  "def": "Ein Tier wie ein Frosch. Seine Haut ist trocken und rau.",
+  "ex": "Die Kröte sitzt am Teich.",
+  "level": "B2"
+ },
+ {
+  "w": "Eidechse",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Eidechsen",
+  "def": "Ein kleines Tier mit vier Beinen und langem Schwanz. Es liegt gern in der Sonne.",
+  "ex": "Die Eidechse liegt auf dem Stein.",
+  "level": "B2"
+ },
+ {
+  "w": "Wespe",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Wespen",
+  "def": "Ein gelb-schwarzes Insekt. Es kann stechen.",
+  "ex": "Die Wespe fliegt um den Kuchen.",
+  "level": "B1"
+ },
+ {
+  "w": "Käfer",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Käfer",
+  "def": "Ein kleines Insekt mit hartem Rücken.",
+  "ex": "Der Käfer läuft auf dem Blatt.",
+  "level": "B1"
+ },
+ {
+  "w": "Marienkäfer",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Marienkäfer",
+  "def": "Ein kleiner roter Käfer mit schwarzen Punkten.",
+  "ex": "Der Marienkäfer sitzt auf der Blume.",
+  "level": "B1"
+ },
+ {
+  "w": "Libelle",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Libellen",
+  "def": "Ein Insekt am Wasser. Es hat vier lange Flügel.",
+  "ex": "Die Libelle fliegt über den Teich.",
+  "level": "B2"
+ },
+ {
+  "w": "Heuschrecke",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Heuschrecken",
+  "def": "Ein grünes Insekt. Es springt sehr weit.",
+  "ex": "Die Heuschrecke springt im Gras.",
+  "level": "B2"
+ },
+ {
+  "w": "Schnecke",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Schnecken",
+  "def": "Ein kleines langsames Tier mit einem Haus auf dem Rücken.",
+  "ex": "Die Schnecke ist sehr langsam.",
+  "level": "A2"
+ },
+ {
+  "w": "Wurm",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Würmer",
+  "def": "Ein langes kleines Tier ohne Beine in der Erde.",
+  "ex": "Der Wurm ist in der Erde.",
+  "level": "B1"
+ },
+ {
+  "w": "Qualle",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Quallen",
+  "def": "Ein weiches Tier im Meer. Es sieht aus wie Glas.",
+  "ex": "Die Qualle schwimmt im Meer.",
+  "level": "B2"
+ },
+ {
+  "w": "Seestern",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Seesterne",
+  "def": "Ein Tier im Meer. Es hat fünf Arme wie ein Stern.",
+  "ex": "Der Seestern liegt im Sand.",
+  "level": "B2"
+ },
+ {
+  "w": "Muschel",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Muscheln",
+  "def": "Ein Tier im Meer mit einer harten Schale. Du findest die Schale am Strand.",
+  "ex": "Ich finde eine Muschel am Strand.",
+  "level": "B1"
+ },
+ {
+  "w": "Krabbe",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Krabben",
+  "def": "Ein Tier am Meer mit Scheren. Es läuft seitwärts.",
+  "ex": "Die Krabbe läuft im Sand.",
+  "level": "B2"
+ },
+ {
+  "w": "Hummer",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Hummer",
+  "def": "Ein großes rotes Tier im Meer mit starken Scheren.",
+  "ex": "Der Hummer lebt im Meer.",
+  "level": "B2"
+ },
+ {
+  "w": "Tintenfisch",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Tintenfische",
+  "def": "Ein Tier im Meer mit acht Armen.",
+  "ex": "Der Tintenfisch hat acht Arme.",
+  "level": "B2"
+ },
+ {
+  "w": "Seepferdchen",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Seepferdchen",
+  "def": "Ein sehr kleines Tier im Meer. Sein Kopf sieht aus wie ein Pferdekopf.",
+  "ex": "Das Seepferdchen schwimmt langsam.",
+  "level": "B2"
+ },
+ {
+  "w": "Pony",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Ponys",
+  "def": "Ein kleines Pferd.",
+  "ex": "Das Pony steht auf der Wiese.",
+  "level": "A2"
+ },
+ {
+  "w": "Maultier",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Maultiere",
+  "def": "Ein Tier von Pferd und Esel. Es trägt schwere Dinge.",
+  "ex": "Das Maultier trägt die Taschen.",
+  "level": "B2"
+ },
+ {
+  "w": "Ochse",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Ochsen",
+  "def": "Ein männliches Rind auf dem Bauernhof.",
+  "ex": "Der Ochse zieht den Wagen.",
+  "level": "B2"
+ },
+ {
+  "w": "Stier",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Stiere",
+  "def": "Ein starkes männliches Rind mit Hörnern.",
+  "ex": "Der Stier steht auf dem Feld.",
+  "level": "B1"
+ },
+ {
+  "w": "Kalb",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Kälber",
+  "def": "Ein junges Rind, ein Baby von der Kuh.",
+  "ex": "Das Kalb trinkt Milch.",
+  "level": "B1"
+ },
+ {
+  "w": "Truthahn",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Truthähne",
+  "def": "Ein großer Vogel auf dem Bauernhof.",
+  "ex": "Der Truthahn ist groß und laut.",
+  "level": "B2"
+ },
+ {
+  "w": "Pfau",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Pfauen",
+  "def": "Ein Vogel mit sehr schönen langen Federn.",
+  "ex": "Der Pfau zeigt seine Federn.",
+  "level": "B2"
+ },
+ {
+  "w": "Papagei",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Papageien",
+  "def": "Ein bunter Vogel. Er kann Wörter sprechen.",
+  "ex": "Der Papagei sagt Hallo.",
+  "level": "B1"
+ },
+ {
+  "w": "Kolibri",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Kolibris",
+  "def": "Ein sehr kleiner Vogel. Er fliegt vor den Blumen.",
+  "ex": "Der Kolibri trinkt aus der Blume.",
+  "level": "B2"
+ },
+ {
+  "w": "Specht",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Spechte",
+  "def": "Ein Vogel im Baum. Er klopft mit dem Schnabel an das Holz.",
+  "ex": "Der Specht klopft an den Baum.",
+  "level": "B2"
+ },
+ {
+  "w": "Storch",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Störche",
+  "def": "Ein großer weißer Vogel mit langen Beinen und langem Schnabel.",
+  "ex": "Der Storch steht auf dem Dach.",
+  "level": "B1"
+ },
+ {
+  "w": "Kranich",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Kraniche",
+  "def": "Ein großer grauer Vogel mit langen Beinen.",
+  "ex": "Der Kranich fliegt nach Süden.",
+  "level": "B2"
+ },
+ {
+  "w": "Flamingo",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Flamingos",
+  "def": "Ein rosa Vogel mit langen Beinen. Er steht im Wasser.",
+  "ex": "Der Flamingo steht auf einem Bein.",
+  "level": "B2"
+ },
+ {
+  "w": "Pelikan",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Pelikane",
+  "def": "Ein großer Vogel am Wasser. Er hat einen großen Schnabel für Fische.",
+  "ex": "Der Pelikan fängt einen Fisch.",
+  "level": "B2"
+ },
+ {
+  "w": "Möwe",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Möwen",
+  "def": "Ein weißer Vogel am Meer. Er schreit laut.",
+  "ex": "Die Möwe fliegt über das Meer.",
+  "level": "B1"
+ },
+ {
+  "w": "Albatros",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Albatrosse",
+  "def": "Ein sehr großer Vogel über dem Meer. Seine Flügel sind sehr lang.",
+  "ex": "Der Albatros fliegt weit über das Meer.",
+  "level": "B2"
+ },
+ {
+  "w": "Ameisenbär",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Ameisenbären",
+  "def": "Ein Tier mit langer Nase. Es frisst Ameisen.",
+  "ex": "Der Ameisenbär sucht Ameisen.",
+  "level": "B2"
+ },
+ {
+  "w": "Faultier",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Faultiere",
+  "def": "Ein langsames Tier im Baum. Es schläft sehr viel.",
+  "ex": "Das Faultier hängt im Baum.",
+  "level": "B2"
+ },
+ {
+  "w": "Gürteltier",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Gürteltiere",
+  "def": "Ein Tier mit harter Schale auf dem Rücken.",
+  "ex": "Das Gürteltier läuft in der Nacht.",
+  "level": "B2"
+ },
+ {
+  "w": "Schnabeltier",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Schnabeltiere",
+  "def": "Ein Tier aus Australien. Es hat einen Schnabel wie eine Ente.",
+  "ex": "Das Schnabeltier schwimmt im Fluss.",
+  "level": "B2"
+ },
+ {
+  "w": "Otter",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Otter",
+  "def": "Ein Tier im Wasser mit weichem Fell. Es schwimmt sehr gut.",
+  "ex": "Der Otter schwimmt im Fluss.",
+  "level": "B2"
+ },
+ {
+  "w": "Biber",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Biber",
+  "def": "Ein Tier am Fluss. Es baut Häuser aus Holz im Wasser.",
+  "ex": "Der Biber baut ein Haus am Fluss.",
+  "level": "B1"
+ },
+ {
+  "w": "Marder",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Marder",
+  "def": "Ein kleines wildes Tier mit langem Körper.",
+  "ex": "Der Marder läuft in der Nacht.",
+  "level": "B2"
+ },
+ {
+  "w": "Dachs",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Dachse",
+  "def": "Ein wildes Tier im Wald. Es hat schwarze und weiße Streifen im Gesicht.",
+  "ex": "Der Dachs schläft am Tag.",
+  "level": "B2"
+ },
+ {
+  "w": "Luchs",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Luchse",
+  "def": "Eine wilde Katze mit kurzen Ohren und Flecken.",
+  "ex": "Der Luchs lebt im Wald.",
+  "level": "B2"
+ },
+ {
+  "w": "Jaguar",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Jaguare",
+  "def": "Eine große wilde Katze mit Flecken in Amerika.",
+  "ex": "Der Jaguar jagt in der Nacht.",
+  "level": "B2"
+ },
+ {
+  "w": "Puma",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Pumas",
+  "def": "Eine große wilde Katze in Amerika.",
+  "ex": "Der Puma läuft durch die Berge.",
+  "level": "B2"
+ },
+ {
+  "w": "scrollen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er scrollt · Präteritum: er scrollte · Perfekt: hat gescrollt",
+  "def": "Du bewegst den Text oder die Bilder auf dem Handy nach oben oder unten.",
+  "ex": "Ich scrolle durch die Nachrichten.",
+  "level": "A2"
+ },
+ {
+  "w": "zoomen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er zoomt · Präteritum: er zoomte · Perfekt: hat gezoomt",
+  "def": "Du machst ein Bild auf dem Bildschirm größer oder kleiner.",
+  "ex": "Zoom bitte in die Karte.",
+  "level": "A2"
+ },
+ {
+  "w": "scannen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er scannt · Präteritum: er scannte · Perfekt: hat gescannt",
+  "def": "Ein Gerät macht ein Foto von einem Papier. Dann ist das Papier im Computer.",
+  "ex": "Ich scanne meinen Ausweis.",
+  "level": "A2"
+ },
+ {
+  "w": "faxen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er faxt · Präteritum: er faxte · Perfekt: hat gefaxt",
+  "def": "Du sendest ein Papier über das Telefon an ein anderes Gerät.",
+  "ex": "Die Firma faxt den Vertrag.",
+  "level": "B1"
+ },
+ {
+  "w": "simsen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er simst · Präteritum: er simste · Perfekt: hat gesimst",
+  "def": "Du schreibst eine kurze Nachricht mit dem Handy.",
+  "ex": "Sie simst ihrer Freundin.",
+  "level": "B1"
+ },
+ {
+  "w": "chatten",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er chattet · Präteritum: er chattete · Perfekt: hat gechattet",
+  "def": "Du schreibst Nachrichten mit anderen Menschen im Internet.",
+  "ex": "Wir chatten jeden Abend.",
+  "level": "A2"
+ },
+ {
+  "w": "posten",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er postet · Präteritum: er postete · Perfekt: hat gepostet",
+  "def": "Du stellst einen Text oder ein Foto ins Internet.",
+  "ex": "Er postet ein Foto vom Urlaub.",
+  "level": "A2"
+ },
+ {
+  "w": "teilen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er teilt · Präteritum: er teilte · Perfekt: hat geteilt",
+  "def": "Du gibst einen Teil an andere Menschen. Oder du zeigst etwas im Internet.",
+  "ex": "Wir teilen die Pizza.",
+  "level": "A1"
+ },
+ {
+  "w": "liken",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er likt · Präteritum: er likte · Perfekt: hat gelikt",
+  "def": "Du zeigst im Internet: Das gefällt mir.",
+  "ex": "Viele liken das Video.",
+  "level": "A2"
+ },
+ {
+  "w": "folgen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er folgt · Präteritum: er folgte · Perfekt: ist gefolgt · + Dativ",
+  "def": "Du gehst hinter einer Person. Im Internet siehst du ihre neuen Beiträge.",
+  "ex": "Der Hund folgt dem Mann.",
+  "level": "A2"
+ },
+ {
+  "w": "abonnieren",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er abonniert · Präteritum: er abonnierte · Perfekt: hat abonniert",
+  "def": "Du bekommst etwas regelmäßig, zum Beispiel eine Zeitung oder Videos.",
+  "ex": "Ich abonniere den Kanal.",
+  "level": "B1"
+ },
+ {
+  "w": "streamen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er streamt · Präteritum: er streamte · Perfekt: hat gestreamt",
+  "def": "Du siehst einen Film oder hörst Musik direkt aus dem Internet.",
+  "ex": "Wir streamen einen Film.",
+  "level": "A2"
+ },
+ {
+  "w": "pausieren",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er pausiert · Präteritum: er pausierte · Perfekt: hat pausiert",
+  "def": "Du stoppst etwas für eine kurze Zeit.",
+  "ex": "Ich pausiere das Video.",
+  "level": "A2"
+ },
+ {
+  "w": "spulen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er spult · Präteritum: er spulte · Perfekt: hat gespult",
+  "def": "Du bewegst einen Film schnell vor oder zurück.",
+  "ex": "Spul bitte ein Stück weiter.",
+  "level": "B1"
+ },
+ {
+  "w": "vorspulen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er spult vor · Präteritum: er spulte vor · Perfekt: hat vorgespult",
+  "def": "Du bewegst einen Film schnell nach vorne.",
+  "ex": "Er spult die Werbung vor.",
+  "level": "B1"
+ },
+ {
+  "w": "zurückspulen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er spult zurück · Präteritum: er spulte zurück · Perfekt: hat zurückgespult",
+  "def": "Du bewegst einen Film schnell nach hinten.",
+  "ex": "Spul bitte zurück, ich habe es nicht gesehen.",
+  "level": "B1"
+ },
+ {
+  "w": "bearbeiten",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er bearbeitet · Präteritum: er bearbeitete · Perfekt: hat bearbeitet",
+  "def": "Du arbeitest an etwas und machst es besser oder fertig.",
+  "ex": "Sie bearbeitet das Foto.",
+  "level": "B1"
+ },
+ {
+  "w": "rendern",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er rendert · Präteritum: er renderte · Perfekt: hat gerendert",
+  "def": "Der Computer macht aus Daten ein fertiges Video oder Bild.",
+  "ex": "Der Computer rendert das Video.",
+  "level": "B2"
+ },
+ {
+  "w": "programmieren",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er programmiert · Präteritum: er programmierte · Perfekt: hat programmiert",
+  "def": "Du schreibst Anweisungen für einen Computer.",
+  "ex": "Er programmiert eine App.",
+  "level": "B1"
+ },
+ {
+  "w": "codieren",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er codiert · Präteritum: er codierte · Perfekt: hat codiert",
+  "def": "Du schreibst Informationen in eine geheime oder spezielle Form.",
+  "ex": "Die Firma codiert die Daten.",
+  "level": "B2"
+ },
+ {
+  "w": "debuggen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er debuggt · Präteritum: er debuggte · Perfekt: hat gedebuggt",
+  "def": "Du suchst Fehler in einem Computerprogramm und reparierst sie.",
+  "ex": "Sie debuggt das Programm.",
+  "level": "B2"
+ },
+ {
+  "w": "updaten",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er updatet · Präteritum: er updatete · Perfekt: hat geupdatet",
+  "def": "Du machst ein Programm neu und besser.",
+  "ex": "Ich update mein Handy.",
+  "level": "A2"
+ },
+ {
+  "w": "neustarten",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er startet neu · Präteritum: er startete neu · Perfekt: ist neugestartet",
+  "def": "Der Computer geht aus und startet dann wieder.",
+  "ex": "Der Computer startet neu.",
+  "level": "B1"
+ },
+ {
+  "w": "herunterfahren",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er fährt herunter · Präteritum: er fuhr herunter · Perfekt: ist heruntergefahren",
+  "def": "Der Computer geht langsam aus.",
+  "ex": "Fahr den Computer bitte herunter.",
+  "level": "B1"
+ },
+ {
+  "w": "hochfahren",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er fährt hoch · Präteritum: er fuhr hoch · Perfekt: ist hochgefahren",
+  "def": "Der Computer startet und ist bald bereit.",
+  "ex": "Der Computer fährt hoch.",
+  "level": "B1"
+ },
+ {
+  "w": "registrieren",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er registriert · Präteritum: er registrierte · Perfekt: hat registriert",
+  "def": "Du meldest dich offiziell an und gibst deine Daten.",
+  "ex": "Ich registriere mich auf der Website.",
+  "level": "B1"
+ },
+ {
+  "w": "einloggen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er loggt ein · Präteritum: er loggte ein · Perfekt: hat eingeloggt",
+  "def": "Du gehst mit deinem Namen und Passwort in ein Programm.",
+  "ex": "Log dich bitte ein.",
+  "level": "A2"
+ },
+ {
+  "w": "ausloggen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er loggt aus · Präteritum: er loggte aus · Perfekt: hat ausgeloggt",
+  "def": "Du gehst aus einem Programm heraus.",
+  "ex": "Ich logge mich jetzt aus.",
+  "level": "A2"
+ },
+ {
+  "w": "umbuchen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er bucht um · Präteritum: er buchte um · Perfekt: hat umgebucht",
+  "def": "Du änderst eine Buchung, zum Beispiel einen Flug.",
+  "ex": "Wir buchen den Flug um.",
+  "level": "B1"
+ },
+ {
+  "w": "einchecken",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er checkt ein · Präteritum: er checkte ein · Perfekt: hat eingecheckt",
+  "def": "Du meldest dich im Hotel oder am Flughafen an.",
+  "ex": "Wir checken um 15 Uhr ein.",
+  "level": "A2"
+ },
+ {
+  "w": "auschecken",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er checkt aus · Präteritum: er checkte aus · Perfekt: hat ausgecheckt",
+  "def": "Du verlässt das Hotel und gibst den Schlüssel zurück.",
+  "ex": "Wir checken morgen aus.",
+  "level": "A2"
+ },
+ {
+  "w": "landen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er landet · Präteritum: er landete · Perfekt: ist gelandet",
+  "def": "Das Flugzeug kommt auf dem Boden an.",
+  "ex": "Das Flugzeug landet in Rom.",
+  "level": "A2"
+ },
+ {
+  "w": "umsteigen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er steigt um · Präteritum: er stieg um · Perfekt: ist umgestiegen",
+  "def": "Du wechselst von einem Zug oder Bus in einen anderen.",
+  "ex": "In Bozen steige ich um.",
+  "level": "A2"
+ },
+ {
+  "w": "übernachten",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er übernachtet · Präteritum: er übernachtete · Perfekt: hat übernachtet",
+  "def": "Du schläfst eine Nacht an einem anderen Ort.",
+  "ex": "Wir übernachten im Hotel.",
+  "level": "A2"
+ },
+ {
+  "w": "zelten",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er zeltet · Präteritum: er zeltete · Perfekt: hat gezeltet",
+  "def": "Du schläfst draußen in einem Zelt.",
+  "ex": "Die Kinder zelten im Garten.",
+  "level": "A2"
+ },
+ {
+  "w": "wandern",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er wandert · Präteritum: er wanderte · Perfekt: ist gewandert",
+  "def": "Du gehst lange zu Fuß in der Natur.",
+  "ex": "Am Sonntag wandern wir in den Bergen.",
+  "level": "A2"
+ },
+ {
+  "w": "segeln",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er segelt · Präteritum: er segelte · Perfekt: ist gesegelt",
+  "def": "Du fährst mit einem Boot und der Wind bewegt es.",
+  "ex": "Wir segeln auf dem See.",
+  "level": "B1"
+ },
+ {
+  "w": "rudern",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er rudert · Präteritum: er ruderte · Perfekt: hat gerudert",
+  "def": "Du bewegst ein Boot mit langen Stöcken im Wasser.",
+  "ex": "Er rudert über den Fluss.",
+  "level": "B1"
+ },
+ {
+  "w": "paddeln",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er paddelt · Präteritum: er paddelte · Perfekt: hat gepaddelt",
+  "def": "Du bewegst ein kleines Boot mit einem Paddel.",
+  "ex": "Sie paddelt im Kanu.",
+  "level": "B1"
+ },
+ {
+  "w": "surfen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er surft · Präteritum: er surfte · Perfekt: hat gesurft",
+  "def": "Du stehst auf einem Brett auf den Wellen im Meer.",
+  "ex": "Im Sommer surfe ich in Spanien.",
+  "level": "A2"
+ },
+ {
+  "w": "skifahren",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er fährt Ski · Präteritum: er fuhr Ski · Perfekt: ist skigefahren",
+  "def": "Du fährst mit Skiern über den Schnee.",
+  "ex": "Im Winter fahren wir Ski.",
+  "level": "A1"
+ },
+ {
+  "w": "snowboarden",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er snowboardet · Präteritum: er snowboardete · Perfekt: ist gesnowboardet",
+  "def": "Du fährst mit einem Brett über den Schnee.",
+  "ex": "Er snowboardet sehr gut.",
+  "level": "B1"
+ },
+ {
+  "w": "eislaufen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er läuft Eis · Präteritum: er lief Eis · Perfekt: ist eisgelaufen",
+  "def": "Du läufst mit speziellen Schuhen auf Eis.",
+  "ex": "Die Kinder laufen Eis.",
+  "level": "A2"
+ },
+ {
+  "w": "rodeln",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er rodelt · Präteritum: er rodelte · Perfekt: ist gerodelt",
+  "def": "Du fährst mit einem Schlitten einen Berg hinunter.",
+  "ex": "Wir rodeln im Schnee.",
+  "level": "B1"
+ },
+ {
+  "w": "angeln",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er angelt · Präteritum: er angelte · Perfekt: hat geangelt",
+  "def": "Du fängst Fische mit einer Angel.",
+  "ex": "Mein Vater angelt am See.",
+  "level": "B1"
+ },
+ {
+  "w": "jagen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er jagt · Präteritum: er jagte · Perfekt: hat gejagt",
+  "def": "Du suchst und fängst oder tötest wilde Tiere.",
+  "ex": "Die Katze jagt eine Maus.",
+  "level": "B1"
+ },
+ {
+  "w": "reiten",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er reitet · Präteritum: er ritt · Perfekt: ist geritten",
+  "def": "Du sitzt auf einem Pferd und es läuft.",
+  "ex": "Sie reitet jeden Samstag.",
+  "level": "A2"
+ },
+ {
+  "w": "füttern",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er füttert · Präteritum: er fütterte · Perfekt: hat gefüttert",
+  "def": "Du gibst einem Tier oder einem Baby Essen.",
+  "ex": "Ich füttere die Katze.",
+  "level": "A2"
+ },
+ {
+  "w": "melken",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er melkt · Präteritum: er molk · Perfekt: hat gemolken",
+  "def": "Du nimmst die Milch von einer Kuh.",
+  "ex": "Der Bauer melkt die Kuh.",
+  "level": "B1"
+ },
+ {
+  "w": "pflanzen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er pflanzt · Präteritum: er pflanzte · Perfekt: hat gepflanzt",
+  "def": "Du setzt eine Pflanze in die Erde.",
+  "ex": "Wir pflanzen Tomaten.",
+  "level": "A2"
+ },
+ {
+  "w": "ernten",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er erntet · Präteritum: er erntete · Perfekt: hat geerntet",
+  "def": "Du nimmst reifes Obst oder Gemüse vom Feld.",
+  "ex": "Im Herbst ernten wir Äpfel.",
+  "level": "B1"
+ },
+ {
+  "w": "gießen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er gießt · Präteritum: er goss · Perfekt: hat gegossen",
+  "def": "Du gibst Wasser auf Pflanzen.",
+  "ex": "Gieß bitte die Blumen.",
+  "level": "A2"
+ },
+ {
+  "w": "düngen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er düngt · Präteritum: er düngte · Perfekt: hat gedüngt",
+  "def": "Du gibst der Erde Stoffe, damit Pflanzen besser wachsen.",
+  "ex": "Der Bauer düngt das Feld.",
+  "level": "B1"
+ },
+ {
+  "w": "mähen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er mäht · Präteritum: er mähte · Perfekt: hat gemäht",
+  "def": "Du schneidest Gras kurz.",
+  "ex": "Er mäht den Rasen.",
+  "level": "B1"
+ },
+ {
+  "w": "säen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er sät · Präteritum: er säte · Perfekt: hat gesät",
+  "def": "Du legst Samen in die Erde.",
+  "ex": "Im Frühling säen wir Salat.",
+  "level": "B1"
+ },
+ {
+  "w": "jäten",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er jätet · Präteritum: er jätete · Perfekt: hat gejätet",
+  "def": "Du nimmst unerwünschte Pflanzen aus dem Garten.",
+  "ex": "Sie jätet im Garten.",
+  "level": "B2"
+ },
+ {
+  "w": "hacken",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er hackt · Präteritum: er hackte · Perfekt: hat gehackt",
+  "def": "Du schlägst mit einer Axt oder arbeitest mit einer Hacke im Garten.",
+  "ex": "Er hackt Holz.",
+  "level": "B1"
+ },
+ {
+  "w": "graben",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er gräbt · Präteritum: er grub · Perfekt: hat gegraben",
+  "def": "Du machst ein Loch in der Erde.",
+  "ex": "Der Hund gräbt ein Loch.",
+  "level": "B1"
+ },
+ {
+  "w": "schaufeln",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er schaufelt · Präteritum: er schaufelte · Perfekt: hat geschaufelt",
+  "def": "Du bewegst Erde oder Schnee mit einer Schaufel.",
+  "ex": "Wir schaufeln den Schnee weg.",
+  "level": "B1"
+ },
+ {
+  "w": "harken",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er harkt · Präteritum: er harkte · Perfekt: hat geharkt",
+  "def": "Du sammelst Blätter mit einer Harke im Garten.",
+  "ex": "Sie harkt die Blätter zusammen.",
+  "level": "B2"
+ },
+ {
+  "w": "fegen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er fegt · Präteritum: er fegte · Perfekt: hat gefegt",
+  "def": "Du machst den Boden mit einem Besen sauber.",
+  "ex": "Ich fege die Küche.",
+  "level": "B1"
+ },
+ {
+  "w": "staubsaugen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er saugt Staub · Präteritum: er saugte Staub · Perfekt: hat staubgesaugt",
+  "def": "Du machst den Boden mit einem Staubsauger sauber.",
+  "ex": "Am Samstag sauge ich Staub.",
+  "level": "A2"
+ },
+ {
+  "w": "sticken",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er stickt · Präteritum: er stickte · Perfekt: hat gestickt",
+  "def": "Du machst ein Muster mit Faden auf Stoff.",
+  "ex": "Oma stickt ein Bild.",
+  "level": "B2"
+ },
+ {
+  "w": "lackieren",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er lackiert · Präteritum: er lackierte · Perfekt: hat lackiert",
+  "def": "Du malst Farbe auf Holz, Metall oder Nägel.",
+  "ex": "Sie lackiert ihre Nägel.",
+  "level": "B1"
+ },
+ {
+  "w": "streichen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er streicht · Präteritum: er strich · Perfekt: hat gestrichen",
+  "def": "Du malst Farbe auf eine Wand oder ein Möbelstück.",
+  "ex": "Wir streichen das Zimmer weiß.",
+  "level": "B1"
+ },
+ {
+  "w": "tapezieren",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er tapeziert · Präteritum: er tapezierte · Perfekt: hat tapeziert",
+  "def": "Du klebst Papier an die Wände eines Zimmers.",
+  "ex": "Sie tapezieren das Wohnzimmer.",
+  "level": "B2"
+ },
+ {
+  "w": "fliesen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er fliest · Präteritum: er flieste · Perfekt: hat gefliest",
+  "def": "Du klebst Fliesen an Wand oder Boden.",
+  "ex": "Er fliest das Bad.",
+  "level": "B2"
+ },
+ {
+  "w": "verputzen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er verputzt · Präteritum: er verputzte · Perfekt: hat verputzt",
+  "def": "Du machst eine Wand mit Putz glatt.",
+  "ex": "Die Arbeiter verputzen die Wand.",
+  "level": "B2"
+ },
+ {
+  "w": "mauern",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er mauert · Präteritum: er mauerte · Perfekt: hat gemauert",
+  "def": "Du baust eine Wand aus Steinen.",
+  "ex": "Er mauert eine Gartenwand.",
+  "level": "B2"
+ },
+ {
+  "w": "betonieren",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er betoniert · Präteritum: er betonierte · Perfekt: hat betoniert",
+  "def": "Du baust etwas aus Beton.",
+  "ex": "Sie betonieren den Boden.",
+  "level": "B2"
+ },
+ {
+  "w": "schweißen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er schweißt · Präteritum: er schweißte · Perfekt: hat geschweißt",
+  "def": "Du verbindest Metallteile mit großer Hitze.",
+  "ex": "Er schweißt zwei Rohre zusammen.",
+  "level": "B2"
+ },
+ {
+  "w": "löten",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er lötet · Präteritum: er lötete · Perfekt: hat gelötet",
+  "def": "Du verbindest Metallteile mit heißem, flüssigem Metall.",
+  "ex": "Sie lötet die Kabel.",
+  "level": "B2"
+ },
+ {
+  "w": "bohren",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er bohrt · Präteritum: er bohrte · Perfekt: hat gebohrt",
+  "def": "Du machst ein Loch mit einer Bohrmaschine.",
+  "ex": "Bohr bitte ein Loch in die Wand.",
+  "level": "B1"
+ },
+ {
+  "w": "sägen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er sägt · Präteritum: er sägte · Perfekt: hat gesägt",
+  "def": "Du schneidest Holz mit einer Säge.",
+  "ex": "Er sägt das Brett in zwei Teile.",
+  "level": "B1"
+ },
+ {
+  "w": "feilen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er feilt · Präteritum: er feilte · Perfekt: hat gefeilt",
+  "def": "Du machst Metall oder Nägel mit einer Feile glatt.",
+  "ex": "Sie feilt ihre Nägel.",
+  "level": "B2"
+ },
+ {
+  "w": "schleifen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er schleift · Präteritum: er schliff · Perfekt: hat geschliffen",
+  "def": "Du machst Holz oder Metall glatt und scharf.",
+  "ex": "Er schleift das Messer.",
+  "level": "B2"
+ },
+ {
+  "w": "polieren",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er poliert · Präteritum: er polierte · Perfekt: hat poliert",
+  "def": "Du machst etwas glatt und glänzend.",
+  "ex": "Ich poliere meine Schuhe.",
+  "level": "B1"
+ },
+ {
+  "w": "flüstern",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er flüstert · Präteritum: er flüsterte · Perfekt: hat geflüstert",
+  "def": "Du sprichst sehr leise.",
+  "ex": "Sie flüstert mir ein Geheimnis.",
+  "level": "B1"
+ },
+ {
+  "w": "murmeln",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er murmelt · Präteritum: er murmelte · Perfekt: hat gemurmelt",
+  "def": "Du sprichst leise und undeutlich.",
+  "ex": "Er murmelt etwas vor sich hin.",
+  "level": "B2"
+ },
+ {
+  "w": "stottern",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er stottert · Präteritum: er stotterte · Perfekt: hat gestottert",
+  "def": "Du wiederholst Laute beim Sprechen und sprichst nicht flüssig.",
+  "ex": "Der Junge stottert manchmal.",
+  "level": "B2"
+ },
+ {
+  "w": "lispeln",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er lispelt · Präteritum: er lispelte · Perfekt: hat gelispelt",
+  "def": "Du sprichst das S nicht klar.",
+  "ex": "Das Kind lispelt ein wenig.",
+  "level": "B2"
+ },
+ {
+  "w": "niesen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er niest · Präteritum: er nieste · Perfekt: hat geniest",
+  "def": "Luft kommt plötzlich und laut aus deiner Nase.",
+  "ex": "Ich niese wegen der Pollen.",
+  "level": "B1"
+ },
+ {
+  "w": "husten",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er hustet · Präteritum: er hustete · Perfekt: hat gehustet",
+  "def": "Luft kommt laut aus deinem Hals, oft wenn du krank bist.",
+  "ex": "Er hustet die ganze Nacht.",
+  "level": "A2"
+ },
+ {
+  "w": "gähnen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er gähnt · Präteritum: er gähnte · Perfekt: hat gegähnt",
+  "def": "Du öffnest den Mund weit, wenn du müde bist.",
+  "ex": "Sie gähnt am Morgen.",
+  "level": "B1"
+ },
+ {
+  "w": "seufzen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er seufzt · Präteritum: er seufzte · Perfekt: hat geseufzt",
+  "def": "Du atmest laut aus, wenn du traurig oder müde bist.",
+  "ex": "Er seufzt tief.",
+  "level": "B2"
+ },
+ {
+  "w": "schluchzen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er schluchzt · Präteritum: er schluchzte · Perfekt: hat geschluchzt",
+  "def": "Du weinst laut und atmest schwer.",
+  "ex": "Das Mädchen schluchzt.",
+  "level": "B2"
+ },
+ {
+  "w": "kichern",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er kichert · Präteritum: er kicherte · Perfekt: hat gekichert",
+  "def": "Du lachst leise und hell.",
+  "ex": "Die Kinder kichern im Unterricht.",
+  "level": "B2"
+ },
+ {
+  "w": "grinsen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er grinst · Präteritum: er grinste · Perfekt: hat gegrinst",
+  "def": "Du lächelst breit und zeigst die Zähne.",
+  "ex": "Er grinst mich an.",
+  "level": "B1"
+ },
+ {
+  "w": "blinzeln",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er blinzelt · Präteritum: er blinzelte · Perfekt: hat geblinzelt",
+  "def": "Du schließt und öffnest die Augen schnell.",
+  "ex": "Die Sonne scheint, ich blinzle.",
+  "level": "B2"
+ },
+ {
+  "w": "zwinkern",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er zwinkert · Präteritum: er zwinkerte · Perfekt: hat gezwinkert",
+  "def": "Du schließt kurz ein Auge, oft als Zeichen.",
+  "ex": "Sie zwinkert mir zu.",
+  "level": "B2"
+ },
+ {
+  "w": "nicken",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er nickt · Präteritum: er nickte · Perfekt: hat genickt",
+  "def": "Du bewegst den Kopf nach unten und oben. Das bedeutet oft Ja.",
+  "ex": "Er nickt freundlich.",
+  "level": "B1"
+ },
+ {
+  "w": "schütteln",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er schüttelt · Präteritum: er schüttelte · Perfekt: hat geschüttelt",
+  "def": "Du bewegst etwas schnell hin und her.",
+  "ex": "Schüttel die Flasche gut.",
+  "level": "B1"
+ },
+ {
+  "w": "winken",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er winkt · Präteritum: er winkte · Perfekt: hat gewinkt",
+  "def": "Du bewegst die Hand zum Gruß.",
+  "ex": "Die Kinder winken dem Zug.",
+  "level": "A2"
+ },
+ {
+  "w": "klatschen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er klatscht · Präteritum: er klatschte · Perfekt: hat geklatscht",
+  "def": "Du schlägst die Hände zusammen, oft nach Musik oder Theater.",
+  "ex": "Alle klatschen laut.",
+  "level": "A2"
+ },
+ {
+  "w": "schnipsen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er schnipst · Präteritum: er schnipste · Perfekt: hat geschnipst",
+  "def": "Du machst ein Geräusch mit Daumen und Finger.",
+  "ex": "Er schnipst im Takt.",
+  "level": "B2"
+ },
+ {
+  "w": "pfeifen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er pfeift · Präteritum: er pfiff · Perfekt: hat gepfiffen",
+  "def": "Du machst einen Ton mit den Lippen oder einer Pfeife.",
+  "ex": "Der Vogel pfeift.",
+  "level": "B1"
+ },
+ {
+  "w": "summen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er summt · Präteritum: er summte · Perfekt: hat gesummt",
+  "def": "Du machst einen leisen, langen Ton mit geschlossenem Mund.",
+  "ex": "Sie summt ein Lied.",
+  "level": "B2"
+ },
+ {
+  "w": "brummen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er brummt · Präteritum: er brummte · Perfekt: hat gebrummt",
+  "def": "Du machst einen tiefen, langen Ton. Auch ein Motor kann das.",
+  "ex": "Der Bär brummt.",
+  "level": "B2"
+ },
+ {
+  "w": "knurren",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er knurrt · Präteritum: er knurrte · Perfekt: hat geknurrt",
+  "def": "Ein Hund macht einen tiefen, bösen Ton.",
+  "ex": "Der Hund knurrt den Fremden an.",
+  "level": "B2"
+ },
+ {
+  "w": "bellen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er bellt · Präteritum: er bellte · Perfekt: hat gebellt",
+  "def": "Ein Hund macht laute Töne.",
+  "ex": "Der Hund bellt im Garten.",
+  "level": "A2"
+ },
+ {
+  "w": "digital",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Mit Zahlen und Computern. Nicht auf Papier.",
+  "ex": "Ich lese eine digitale Zeitung.",
+  "level": "B1"
+ },
+ {
+  "w": "analog",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Nicht digital. Mit alter Technik oder auf Papier.",
+  "ex": "Das ist ein analoges Radio.",
+  "level": "B2"
+ },
+ {
+  "w": "virtuell",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Nur im Computer. Nicht wirklich da.",
+  "ex": "Wir machen ein virtuelles Treffen.",
+  "level": "B1"
+ },
+ {
+  "w": "online",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Mit Internet verbunden.",
+  "ex": "Bist du gerade online?",
+  "level": "A2"
+ },
+ {
+  "w": "offline",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Ohne Internet. Nicht verbunden.",
+  "ex": "Mein Handy ist offline.",
+  "level": "A2"
+ },
+ {
+  "w": "kabellos",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Ohne Kabel.",
+  "ex": "Ich habe kabellose Kopfhörer.",
+  "level": "B1"
+ },
+ {
+  "w": "drahtlos",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Ohne Kabel. Die Daten gehen durch die Luft.",
+  "ex": "Das Internet ist drahtlos.",
+  "level": "B1"
+ },
+ {
+  "w": "tragbar",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Man kann es leicht mitnehmen.",
+  "ex": "Der Computer ist tragbar.",
+  "level": "B1"
+ },
+ {
+  "w": "faltbar",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Man kann es klein zusammenmachen.",
+  "ex": "Das ist ein faltbarer Stuhl.",
+  "level": "B1"
+ },
+ {
+  "w": "verstellbar",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Man kann die Höhe oder Position ändern.",
+  "ex": "Der Stuhl ist verstellbar.",
+  "level": "B1"
+ },
+ {
+  "w": "wasserdicht",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Wasser kommt nicht hinein.",
+  "ex": "Die Jacke ist wasserdicht.",
+  "level": "B1"
+ },
+ {
+  "w": "stoßfest",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Es geht bei einem Stoß nicht kaputt.",
+  "ex": "Die Hülle ist stoßfest.",
+  "level": "B2"
+ },
+ {
+  "w": "bruchsicher",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Es bricht nicht leicht.",
+  "ex": "Das Glas ist bruchsicher.",
+  "level": "B2"
+ },
+ {
+  "w": "feuerfest",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Feuer kann es nicht leicht verbrennen.",
+  "ex": "Die Tür ist feuerfest.",
+  "level": "B2"
+ },
+ {
+  "w": "hitzebeständig",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Große Hitze macht es nicht kaputt.",
+  "ex": "Die Pfanne ist hitzebeständig.",
+  "level": "B2"
+ },
+ {
+  "w": "frostsicher",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Kälte und Frost machen es nicht kaputt.",
+  "ex": "Die Pflanze ist frostsicher.",
+  "level": "B2"
+ },
+ {
+  "w": "rutschfest",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Man rutscht darauf nicht.",
+  "ex": "Die Schuhe sind rutschfest.",
+  "level": "B1"
+ },
+ {
+  "w": "kratzfest",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Kratzer machen es nicht kaputt.",
+  "ex": "Das Glas ist kratzfest.",
+  "level": "B2"
+ },
+ {
+  "w": "rostfrei",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Es bekommt keinen Rost.",
+  "ex": "Der Stahl ist rostfrei.",
+  "level": "B2"
+ },
+ {
+  "w": "magnetisch",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Es zieht Metall an.",
+  "ex": "Der Kompass ist magnetisch.",
+  "level": "B1"
+ },
+ {
+  "w": "elektrisch",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Mit Strom. Es arbeitet mit Elektrizität.",
+  "ex": "Das ist ein elektrisches Auto.",
+  "level": "A2"
+ },
+ {
+  "w": "elektronisch",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Mit Elektronik und kleinen Teilen im Gerät.",
+  "ex": "Ich zahle elektronisch.",
+  "level": "B1"
+ },
+ {
+  "w": "mechanisch",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Mit beweglichen Teilen. Ohne Computer.",
+  "ex": "Die Uhr ist mechanisch.",
+  "level": "B1"
+ },
+ {
+  "w": "automatisch",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Es arbeitet allein. Man muss nichts machen.",
+  "ex": "Die Tür geht automatisch auf.",
+  "level": "A2"
+ },
+ {
+  "w": "manuell",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Mit der Hand. Nicht automatisch.",
+  "ex": "Ich öffne das Fenster manuell.",
+  "level": "B1"
+ },
+ {
+  "w": "solarbetrieben",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Es arbeitet mit Energie von der Sonne.",
+  "ex": "Die Lampe ist solarbetrieben.",
+  "level": "B2"
+ },
+ {
+  "w": "wiederaufladbar",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Man kann die Batterie wieder laden.",
+  "ex": "Die Batterien sind wiederaufladbar.",
+  "level": "B1"
+ },
+ {
+  "w": "energiesparend",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: energiesparender · Superlativ: am energiesparendsten",
+  "def": "Es braucht wenig Energie.",
+  "ex": "Die Lampe ist energiesparend.",
+  "level": "B1"
+ },
+ {
+  "w": "umweltfreundlich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: umweltfreundlicher · Superlativ: am umweltfreundlichsten",
+  "def": "Gut für die Natur. Es schadet der Umwelt nicht.",
+  "ex": "Das Fahrrad ist umweltfreundlich.",
+  "level": "B1"
+ },
+ {
+  "w": "nachhaltig",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: nachhaltiger · Superlativ: am nachhaltigsten",
+  "def": "Gut für die Zukunft. Es schont die Natur.",
+  "ex": "Wir leben nachhaltig.",
+  "level": "B2"
+ },
+ {
+  "w": "biologisch",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Aus der Natur. Ohne Chemie beim Wachsen.",
+  "ex": "Ich kaufe biologisches Gemüse.",
+  "level": "B1"
+ },
+ {
+  "w": "organisch",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Von Pflanzen oder Tieren. Aus der Natur.",
+  "ex": "Das ist organischer Abfall.",
+  "level": "B2"
+ },
+ {
+  "w": "glutenfrei",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Ohne Gluten. Gut für manche kranke Menschen.",
+  "ex": "Das Brot ist glutenfrei.",
+  "level": "B1"
+ },
+ {
+  "w": "laktosefrei",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Ohne Milchzucker.",
+  "ex": "Die Milch ist laktosefrei.",
+  "level": "B1"
+ },
+ {
+  "w": "zuckerfrei",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Ohne Zucker.",
+  "ex": "Der Tee ist zuckerfrei.",
+  "level": "A2"
+ },
+ {
+  "w": "fettarm",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: fettärmer · Superlativ: am fettärmsten",
+  "def": "Mit wenig Fett.",
+  "ex": "Der Joghurt ist fettarm.",
+  "level": "B1"
+ },
+ {
+  "w": "kalorienarm",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: kalorienärmer · Superlativ: am kalorienärmsten",
+  "def": "Mit wenigen Kalorien.",
+  "ex": "Die Suppe ist kalorienarm.",
+  "level": "B1"
+ },
+ {
+  "w": "proteinreich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: proteinreicher · Superlativ: am proteinreichsten",
+  "def": "Mit viel Protein. Gut für die Muskeln.",
+  "ex": "Eier sind proteinreich.",
+  "level": "B1"
+ },
+ {
+  "w": "ballaststoffreich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: ballaststoffreicher · Superlativ: am ballaststoffreichsten",
+  "def": "Mit vielen Ballaststoffen. Gut für den Bauch.",
+  "ex": "Hafer ist ballaststoffreich.",
+  "level": "B2"
+ },
+ {
+  "w": "vitaminreich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: vitaminreicher · Superlativ: am vitaminreichsten",
+  "def": "Mit vielen Vitaminen.",
+  "ex": "Orangen sind vitaminreich.",
+  "level": "B1"
+ },
+ {
+  "w": "mineralreich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: mineralreicher · Superlativ: am mineralreichsten",
+  "def": "Mit vielen Mineralien.",
+  "ex": "Das Wasser ist mineralreich.",
+  "level": "B2"
+ },
+ {
+  "w": "ausgewogen",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: ausgewogener · Superlativ: am ausgewogensten",
+  "def": "Gut gemischt. Von allem genug.",
+  "ex": "Ich esse ausgewogen.",
+  "level": "B1"
+ },
+ {
+  "w": "nahrhaft",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: nahrhafter · Superlativ: am nahrhaftesten",
+  "def": "Es gibt dem Körper viel Kraft.",
+  "ex": "Die Suppe ist nahrhaft.",
+  "level": "B1"
+ },
+ {
+  "w": "bekömmlich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: bekömmlicher · Superlativ: am bekömmlichsten",
+  "def": "Gut für den Magen. Leicht zu essen.",
+  "ex": "Der Tee ist bekömmlich.",
+  "level": "B2"
+ },
+ {
+  "w": "verdaulich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: verdaulicher · Superlativ: am verdaulichsten",
+  "def": "Der Magen kann es leicht verarbeiten.",
+  "ex": "Reis ist leicht verdaulich.",
+  "level": "B2"
+ },
+ {
+  "w": "unverträglich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Der Körper kann es nicht gut vertragen.",
+  "ex": "Milch ist für ihn unverträglich.",
+  "level": "B2"
+ },
+ {
+  "w": "allergisch",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Man hat eine Allergie gegen etwas.",
+  "ex": "Ich bin allergisch gegen Nüsse.",
+  "level": "A2"
+ },
+ {
+  "w": "ansteckend",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Die Krankheit geht von Mensch zu Mensch.",
+  "ex": "Die Grippe ist ansteckend.",
+  "level": "B1"
+ },
+ {
+  "w": "infektiös",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Es kann eine Infektion machen.",
+  "ex": "Das ist eine infektiöse Krankheit.",
+  "level": "B2"
+ },
+ {
+  "w": "chronisch",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Es dauert sehr lange. Es geht nicht schnell weg.",
+  "ex": "Er hat chronische Schmerzen.",
+  "level": "B1"
+ },
+ {
+  "w": "akut",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: akuter · Superlativ: am akutesten",
+  "def": "Plötzlich und stark. Es braucht schnelle Hilfe.",
+  "ex": "Sie hat akute Schmerzen.",
+  "level": "B1"
+ },
+ {
+  "w": "heilbar",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Man kann die Krankheit heilen.",
+  "ex": "Die Krankheit ist heilbar.",
+  "level": "B1"
+ },
+ {
+  "w": "unheilbar",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Man kann die Krankheit nicht heilen.",
+  "ex": "Die Krankheit ist unheilbar.",
+  "level": "B2"
+ },
+ {
+  "w": "tödlich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Es kann den Tod bringen.",
+  "ex": "Das Gift ist tödlich.",
+  "level": "B1"
+ },
+ {
+  "w": "lebensgefährlich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: lebensgefährlicher · Superlativ: am lebensgefährlichsten",
+  "def": "Sehr gefährlich für das Leben.",
+  "ex": "Der Unfall war lebensgefährlich.",
+  "level": "B1"
+ },
+ {
+  "w": "harmlos",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: harmloser · Superlativ: am harmlosesten",
+  "def": "Nicht gefährlich.",
+  "ex": "Der Hund ist harmlos.",
+  "level": "B1"
+ },
+ {
+  "w": "ungefährlich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: ungefährlicher · Superlativ: am ungefährlichsten",
+  "def": "Ohne Gefahr.",
+  "ex": "Das Spiel ist ungefährlich.",
+  "level": "B1"
+ },
+ {
+  "w": "riskant",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: riskanter · Superlativ: am riskantesten",
+  "def": "Mit Risiko. Es kann schlecht enden.",
+  "ex": "Das ist ein riskanter Plan.",
+  "level": "B1"
+ },
+ {
+  "w": "bedrohlich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: bedrohlicher · Superlativ: am bedrohlichsten",
+  "def": "Es macht Angst. Es ist eine Gefahr.",
+  "ex": "Die Wolken sehen bedrohlich aus.",
+  "level": "B2"
+ },
+ {
+  "w": "alarmierend",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: alarmierender · Superlativ: am alarmierendsten",
+  "def": "Sehr besorgniserregend. Man muss schnell handeln.",
+  "ex": "Die Zahlen sind alarmierend.",
+  "level": "B2"
+ },
+ {
+  "w": "beunruhigend",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: beunruhigender · Superlativ: am beunruhigendsten",
+  "def": "Es macht Sorgen.",
+  "ex": "Die Nachricht ist beunruhigend.",
+  "level": "B2"
+ },
+ {
+  "w": "beruhigend",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: beruhigender · Superlativ: am beruhigendsten",
+  "def": "Es macht ruhig.",
+  "ex": "Die Musik ist beruhigend.",
+  "level": "B1"
+ },
+ {
+  "w": "tröstlich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: tröstlicher · Superlativ: am tröstlichsten",
+  "def": "Es tröstet. Es hilft bei Traurigkeit.",
+  "ex": "Ihre Worte waren tröstlich.",
+  "level": "B2"
+ },
+ {
+  "w": "ermutigend",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: ermutigender · Superlativ: am ermutigendsten",
+  "def": "Es gibt Mut.",
+  "ex": "Der Lehrer sagt ermutigende Worte.",
+  "level": "B1"
+ },
+ {
+  "w": "motivierend",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: motivierender · Superlativ: am motivierendsten",
+  "def": "Es gibt Lust und Kraft zum Arbeiten.",
+  "ex": "Das Buch ist motivierend.",
+  "level": "B1"
+ },
+ {
+  "w": "inspirierend",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: inspirierender · Superlativ: am inspirierendsten",
+  "def": "Es gibt neue Ideen.",
+  "ex": "Der Film war inspirierend.",
+  "level": "B1"
+ },
+ {
+  "w": "faszinierend",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: faszinierender · Superlativ: am faszinierendsten",
+  "def": "Sehr interessant. Man schaut gern hin.",
+  "ex": "Die Geschichte ist faszinierend.",
+  "level": "B1"
+ },
+ {
+  "w": "beeindruckend",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: beeindruckender · Superlativ: am beeindruckendsten",
+  "def": "Sehr groß oder gut. Man staunt.",
+  "ex": "Das Gebäude ist beeindruckend.",
+  "level": "B1"
+ },
+ {
+  "w": "überwältigend",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: überwältigender · Superlativ: am überwältigendsten",
+  "def": "Sehr stark. Fast zu viel für die Gefühle.",
+  "ex": "Die Freude war überwältigend.",
+  "level": "B2"
+ },
+ {
+  "w": "atemberaubend",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: atemberaubender · Superlativ: am atemberaubendsten",
+  "def": "So schön, dass man staunt.",
+  "ex": "Die Aussicht ist atemberaubend.",
+  "level": "B2"
+ },
+ {
+  "w": "spektakulär",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: spektakulärer · Superlativ: am spektakulärsten",
+  "def": "Sehr groß und aufregend.",
+  "ex": "Die Show war spektakulär.",
+  "level": "B1"
+ },
+ {
+  "w": "außergewöhnlich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: außergewöhnlicher · Superlativ: am außergewöhnlichsten",
+  "def": "Nicht normal. Sehr besonders.",
+  "ex": "Sie hat ein außergewöhnliches Talent.",
+  "level": "B1"
+ },
+ {
+  "w": "einzigartig",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Es gibt es nur einmal. Ganz besonders.",
+  "ex": "Jeder Mensch ist einzigartig.",
+  "level": "B1"
+ },
+ {
+  "w": "unvergleichlich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "So gut, man kann es nicht vergleichen.",
+  "ex": "Die Landschaft ist unvergleichlich.",
+  "level": "B2"
+ },
+ {
+  "w": "unersetzlich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Nichts anderes kann es ersetzen.",
+  "ex": "Gesundheit ist unersetzlich.",
+  "level": "B2"
+ },
+ {
+  "w": "unverzichtbar",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Man braucht es unbedingt.",
+  "ex": "Wasser ist unverzichtbar.",
+  "level": "B2"
+ },
+ {
+  "w": "wesentlich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: wesentlicher · Superlativ: am wesentlichsten",
+  "def": "Sehr wichtig. Es gehört zum Kern.",
+  "ex": "Das ist ein wesentlicher Punkt.",
+  "level": "B1"
+ },
+ {
+  "w": "grundlegend",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: grundlegender · Superlativ: am grundlegendsten",
+  "def": "Als Basis. Sehr wichtig am Anfang.",
+  "ex": "Das ist eine grundlegende Frage.",
+  "level": "B1"
+ },
+ {
+  "w": "fundamental",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: fundamentaler · Superlativ: am fundamentalsten",
+  "def": "Sehr wichtig und tief. Als Fundament.",
+  "ex": "Es gibt einen fundamentalen Unterschied.",
+  "level": "B2"
+ },
+ {
+  "w": "zentral",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: zentraler · Superlativ: am zentralsten",
+  "def": "In der Mitte. Sehr wichtig.",
+  "ex": "Das Hotel liegt zentral.",
+  "level": "B1"
+ },
+ {
+  "w": "peripher",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Am Rand. Nicht im Zentrum.",
+  "ex": "Das ist ein peripheres Problem.",
+  "level": "B2"
+ },
+ {
+  "w": "marginal",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: marginaler · Superlativ: am marginalsten",
+  "def": "Sehr klein und unwichtig.",
+  "ex": "Der Unterschied ist marginal.",
+  "level": "B2"
+ },
+ {
+  "w": "nebensächlich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: nebensächlicher · Superlativ: am nebensächlichsten",
+  "def": "Nicht wichtig. Nur eine Nebensache.",
+  "ex": "Das ist nebensächlich.",
+  "level": "B2"
+ },
+ {
+  "w": "unerheblich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: unerheblicher · Superlativ: am unerheblichsten",
+  "def": "Ohne Bedeutung. Nicht wichtig.",
+  "ex": "Der Fehler ist unerheblich.",
+  "level": "B2"
+ },
+ {
+  "w": "bedeutungslos",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: bedeutungsloser · Superlativ: am bedeutungslosesten",
+  "def": "Ohne Bedeutung.",
+  "ex": "Das Detail ist bedeutungslos.",
+  "level": "B2"
+ },
+ {
+  "w": "bedeutungsvoll",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: bedeutungsvoller · Superlativ: am bedeutungsvollsten",
+  "def": "Mit viel Bedeutung. Wichtig.",
+  "ex": "Es war ein bedeutungsvoller Tag.",
+  "level": "B2"
+ },
+ {
+  "w": "aussagekräftig",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: aussagekräftiger · Superlativ: am aussagekräftigsten",
+  "def": "Es sagt viel aus. Die Aussage ist stark.",
+  "ex": "Die Zahlen sind aussagekräftig.",
+  "level": "B2"
+ },
+ {
+  "w": "vielsagend",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: vielsagender · Superlativ: am vielsagendsten",
+  "def": "Es sagt viel, auch ohne Worte.",
+  "ex": "Sie gab mir einen vielsagenden Blick.",
+  "level": "B2"
+ },
+ {
+  "w": "mehrdeutig",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Es hat mehr als eine Bedeutung.",
+  "ex": "Das Wort ist mehrdeutig.",
+  "level": "B2"
+ },
+ {
+  "w": "eindeutig",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Klar. Nur eine Bedeutung ist möglich.",
+  "ex": "Die Antwort ist eindeutig.",
+  "level": "B1"
+ },
+ {
+  "w": "zweideutig",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Es hat zwei Bedeutungen.",
+  "ex": "Der Satz ist zweideutig.",
+  "level": "B2"
+ },
+ {
+  "w": "vage",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: vager · Superlativ: am vagsten",
+  "def": "Nicht klar. Ohne genaue Details.",
+  "ex": "Seine Antwort war vage.",
+  "level": "B2"
+ },
+ {
+  "w": "präzise",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: präziser · Superlativ: am präzisesten",
+  "def": "Sehr genau.",
+  "ex": "Die Uhr ist präzise.",
+  "level": "B1"
+ },
+ {
+  "w": "exakt",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: exakter · Superlativ: am exaktesten",
+  "def": "Genau richtig. Ohne Fehler.",
+  "ex": "Die Zahl ist exakt.",
+  "level": "B1"
+ },
+ {
+  "w": "annähernd",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Fast genau. Ungefähr.",
+  "ex": "Es waren annähernd hundert Leute da.",
+  "level": "B2"
+ },
+ {
+  "w": "relativ",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Im Vergleich. Nicht absolut.",
+  "ex": "Das ist relativ einfach.",
+  "level": "B1"
+ },
+ {
+  "w": "absolut",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Ganz und gar. Ohne Ausnahme.",
+  "ex": "Ich bin absolut sicher.",
+  "level": "B1"
+ },
+ {
+  "w": "objektiv",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: objektiver · Superlativ: am objektivsten",
+  "def": "Nach Fakten. Ohne eigene Meinung.",
+  "ex": "Der Bericht ist objektiv.",
+  "level": "B2"
+ },
+ {
+  "w": "subjektiv",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: subjektiver · Superlativ: am subjektivsten",
+  "def": "Nach der eigenen Meinung oder dem Gefühl.",
+  "ex": "Das ist meine subjektive Meinung.",
+  "level": "B2"
+ },
+ {
+  "w": "neutral",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: neutraler · Superlativ: am neutralsten",
+  "def": "Auf keiner Seite. Ohne Partei.",
+  "ex": "Die Schweiz ist neutral.",
+  "level": "B1"
  }
 ];
