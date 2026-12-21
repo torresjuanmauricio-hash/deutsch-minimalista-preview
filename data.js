@@ -1,4 +1,4 @@
-/* Deutsch Minimalista v9 — 2400 Wörter, eigene Definitionen in einfachem Deutsch. */
+/* Deutsch Minimalista v10 — 2700 Wörter, eigene Definitionen in einfachem Deutsch. */
 window.WORDS = [
  {
   "art": "der",
@@ -23999,5 +23999,3005 @@ window.WORDS = [
   "def": "Auf keiner Seite. Ohne Partei.",
   "ex": "Die Schweiz ist neutral.",
   "level": "B1"
+ },
+ {
+  "w": "parteiisch",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: parteiischer · Superlativ: am parteiischsten",
+  "def": "Eine Person ist nicht neutral. Sie hilft nur einer Seite.",
+  "ex": "Der Richter darf nicht parteiisch sein.",
+  "level": "B2"
+ },
+ {
+  "w": "unparteiisch",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: unparteiischer · Superlativ: am unparteiischsten",
+  "def": "Eine Person ist neutral. Sie hilft keiner Seite mehr als der anderen.",
+  "ex": "Ein guter Schiedsrichter ist unparteiisch.",
+  "level": "B2"
+ },
+ {
+  "w": "unfair",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: unfairer · Superlativ: am unfairsten",
+  "def": "Etwas ist nicht gerecht. Eine Person hat einen Nachteil ohne guten Grund.",
+  "ex": "Das ist unfair, er darf zweimal spielen.",
+  "level": "B2"
+ },
+ {
+  "w": "unehrlich",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: unehrlicher · Superlativ: am unehrlichsten",
+  "def": "Eine Person sagt nicht die Wahrheit. Sie lügt oder versteckt etwas.",
+  "ex": "Er war unehrlich und hat das Geld genommen.",
+  "level": "B2"
+ },
+ {
+  "w": "aufrichtig",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: aufrichtiger · Superlativ: am aufrichtigsten",
+  "def": "Eine Person sagt ehrlich, was sie denkt und fühlt.",
+  "ex": "Sie ist aufrichtig und sagt immer die Wahrheit.",
+  "level": "B2"
+ },
+ {
+  "w": "heuchlerisch",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: heuchlerischer · Superlativ: am heuchlerischsten",
+  "def": "Eine Person tut so, als wäre sie gut. In Wahrheit denkt sie anders.",
+  "ex": "Es ist heuchlerisch, Hilfe zu versprechen und nichts zu tun.",
+  "level": "B2"
+ },
+ {
+  "w": "authentisch",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: authentischer · Superlativ: am authentischsten",
+  "def": "Etwas ist echt und natürlich. Eine Person zeigt sich, wie sie wirklich ist.",
+  "ex": "Sie wirkt authentisch und spricht offen.",
+  "level": "B2"
+ },
+ {
+  "w": "synthetisch",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Etwas ist nicht natürlich. Menschen machen es in einer Fabrik.",
+  "ex": "Der Stoff ist synthetisch, nicht aus Wolle.",
+  "level": "B2"
+ },
+ {
+  "w": "unecht",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "Komparativ: unechter · Superlativ: am unechtesten",
+  "def": "Etwas ist nicht echt. Es sieht nur so aus wie das Original.",
+  "ex": "Die Blumen sind unecht, sie sind aus Plastik.",
+  "level": "B2"
+ },
+ {
+  "w": "gefälscht",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Etwas ist falsch gemacht. Es soll wie ein echtes Dokument oder Geld aussehen.",
+  "ex": "Der Pass war gefälscht.",
+  "level": "B2"
+ },
+ {
+  "w": "original",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Etwas ist das erste und echte Stück. Es ist keine Kopie.",
+  "ex": "Das Bild ist original, kein Druck.",
+  "level": "B2"
+ },
+ {
+  "w": "kopiert",
+  "art": "",
+  "pos": "Adjektiv",
+  "gen": "",
+  "extra": "nicht steigerbar",
+  "def": "Etwas ist eine Kopie. Jemand hat es von einem Original gemacht.",
+  "ex": "Der Text ist kopiert, nicht selbst geschrieben.",
+  "level": "B2"
+ },
+ {
+  "w": "miauen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er miaut · Präteritum: er miaute · Perfekt: hat gemiaut",
+  "def": "Eine Katze macht ein Geräusch. Sie sagt: Miau.",
+  "ex": "Die Katze miaut vor der Tür.",
+  "level": "A2"
+ },
+ {
+  "w": "wiehern",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er wiehert · Präteritum: er wieherte · Perfekt: hat gewiehert",
+  "def": "Ein Pferd macht ein lautes Geräusch.",
+  "ex": "Das Pferd wiehert auf der Wiese.",
+  "level": "A2"
+ },
+ {
+  "w": "krähen",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er kräht · Präteritum: er krähte · Perfekt: hat gekräht",
+  "def": "Ein Hahn macht am Morgen ein lautes Geräusch.",
+  "ex": "Der Hahn kräht um fünf Uhr.",
+  "level": "A2"
+ },
+ {
+  "w": "zwitschern",
+  "art": "",
+  "pos": "Verb",
+  "gen": "",
+  "extra": "Präsens: er zwitschert · Präteritum: er zwitscherte · Perfekt: hat gezwitschert",
+  "def": "Kleine Vögel singen leise und schnell.",
+  "ex": "Die Vögel zwitschern im Baum.",
+  "level": "A2"
+ },
+ {
+  "w": "Hyäne",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Hyänen",
+  "def": "Ein wildes Tier in Afrika. Es frisst Fleisch und lacht fast wie ein Mensch.",
+  "ex": "Die Hyäne läuft durch die Savanne.",
+  "level": "B1"
+ },
+ {
+  "w": "Schakal",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Schakale",
+  "def": "Ein wildes Tier, ähnlich wie ein kleiner Wolf.",
+  "ex": "Der Schakal jagt in der Nacht.",
+  "level": "B2"
+ },
+ {
+  "w": "weiterhin",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Etwas geht weiter wie bisher. Es hört nicht auf.",
+  "ex": "Er arbeitet weiterhin in Meran.",
+  "level": "B1"
+ },
+ {
+  "w": "ansonsten",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Wenn nicht, dann passiert etwas anderes. Man sagt es oft als Warnung.",
+  "ex": "Beeil dich, ansonsten verpassen wir den Zug.",
+  "level": "B1"
+ },
+ {
+  "w": "stattdessen",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Man macht nicht das eine, sondern etwas anderes.",
+  "ex": "Er trinkt keinen Kaffee, stattdessen trinkt er Tee.",
+  "level": "B1"
+ },
+ {
+  "w": "lieber",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Man möchte eine Sache mehr als eine andere.",
+  "ex": "Ich fahre lieber mit dem Rad als mit dem Bus.",
+  "level": "B1"
+ },
+ {
+  "w": "eher",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Etwas ist mehr so als anders. Oder etwas passiert früher.",
+  "ex": "Das ist eher ein Problem für morgen.",
+  "level": "B1"
+ },
+ {
+  "w": "wohl",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Man glaubt, dass etwas wahr ist. Man ist aber nicht ganz sicher.",
+  "ex": "Er ist wohl noch im Büro.",
+  "level": "B1"
+ },
+ {
+  "w": "bestimmt",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Man ist sicher, dass etwas passiert oder wahr ist.",
+  "ex": "Sie kommt bestimmt zur Feier.",
+  "level": "B1"
+ },
+ {
+  "w": "selbstverständlich",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Etwas ist klar und normal. Man muss es nicht erklären.",
+  "ex": "Selbstverständlich helfe ich dir.",
+  "level": "B1"
+ },
+ {
+  "w": "leider",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Man findet etwas schade. Man wünscht, es wäre anders.",
+  "ex": "Leider regnet es heute.",
+  "level": "B1"
+ },
+ {
+  "w": "glücklicherweise",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Etwas Gutes passiert. Man hat Glück dabei.",
+  "ex": "Glücklicherweise war der Zug pünktlich.",
+  "level": "B1"
+ },
+ {
+  "w": "hoffentlich",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Man wünscht sich, dass etwas Gutes passiert.",
+  "ex": "Hoffentlich scheint morgen die Sonne.",
+  "level": "B1"
+ },
+ {
+  "w": "sicherlich",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Man ist fast sicher, dass etwas wahr ist.",
+  "ex": "Er ist sicherlich schon zu Hause.",
+  "level": "B1"
+ },
+ {
+  "w": "zweifellos",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Es gibt keinen Zweifel. Etwas ist ganz sicher wahr.",
+  "ex": "Das ist zweifellos die beste Lösung.",
+  "level": "B1"
+ },
+ {
+  "w": "unzweifelhaft",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Es gibt keinen Zweifel. Etwas ist ganz sicher so.",
+  "ex": "Sie ist unzweifelhaft eine gute Lehrerin.",
+  "level": "B1"
+ },
+ {
+  "w": "offensichtlich",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Man kann etwas klar sehen oder verstehen.",
+  "ex": "Er ist offensichtlich müde.",
+  "level": "B1"
+ },
+ {
+  "w": "offenbar",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Es sieht so aus, als wäre etwas wahr.",
+  "ex": "Offenbar hat sie den Bus verpasst.",
+  "level": "B1"
+ },
+ {
+  "w": "anscheinend",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Es sieht so aus, aber man weiß es nicht sicher.",
+  "ex": "Anscheinend ist niemand zu Hause.",
+  "level": "B1"
+ },
+ {
+  "w": "scheinbar",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Etwas sieht so aus, ist aber in Wahrheit anders.",
+  "ex": "Er ist scheinbar ruhig, aber innerlich nervös.",
+  "level": "B1"
+ },
+ {
+  "w": "vermeintlich",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Man glaubt etwas, aber es ist vielleicht falsch.",
+  "ex": "Der vermeintliche Dieb war unschuldig.",
+  "level": "B1"
+ },
+ {
+  "w": "angeblich",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Jemand sagt etwas, aber man weiß nicht, ob es stimmt.",
+  "ex": "Angeblich kommt er aus Berlin.",
+  "level": "B1"
+ },
+ {
+  "w": "mutmaßlich",
+  "art": "",
+  "pos": "Adverb",
+  "gen": "",
+  "extra": "",
+  "def": "Man vermutet etwas. Man weiß es noch nicht sicher.",
+  "ex": "Der mutmaßliche Täter ist noch frei.",
+  "level": "B1"
+ },
+ {
+  "w": "Klatsch",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural",
+  "def": "Leute reden über andere Leute. Oft ist es nicht wichtig und nicht immer wahr.",
+  "ex": "Im Dorf gibt es viel Klatsch.",
+  "level": "B2"
+ },
+ {
+  "w": "Tratsch",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural",
+  "def": "Leute reden lange über andere Leute und kleine Dinge.",
+  "ex": "Beim Kaffee gibt es immer Tratsch.",
+  "level": "B2"
+ },
+ {
+  "w": "Skandal",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Skandale",
+  "def": "Etwas Schlimmes wird bekannt. Viele Leute sind schockiert und reden darüber.",
+  "ex": "Der Skandal stand in allen Zeitungen.",
+  "level": "B2"
+ },
+ {
+  "w": "Affäre",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Affären",
+  "def": "Ein geheimer oder schlechter Fall, oft mit Liebe oder Politik.",
+  "ex": "Die Affäre machte den Politiker bekannt.",
+  "level": "B2"
+ },
+ {
+  "w": "Intrige",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Intrigen",
+  "def": "Ein geheimer Plan gegen eine Person. Man will ihr schaden.",
+  "ex": "Die Intrige im Büro war sehr gemein.",
+  "level": "B2"
+ },
+ {
+  "w": "Komplott",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Komplotte",
+  "def": "Ein geheimer Plan von mehreren Leuten gegen jemanden.",
+  "ex": "Die Polizei entdeckte das Komplott.",
+  "level": "B2"
+ },
+ {
+  "w": "Verschwörung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Verschwörungen",
+  "def": "Mehrere Leute planen heimlich etwas Böses zusammen.",
+  "ex": "Die Verschwörung wurde früh entdeckt.",
+  "level": "B2"
+ },
+ {
+  "w": "Putsch",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Putsche",
+  "def": "Eine Gruppe nimmt schnell und mit Gewalt die Macht in einem Land.",
+  "ex": "Nach dem Putsch gab es eine neue Regierung.",
+  "level": "B2"
+ },
+ {
+  "w": "Aufstand",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Aufstände",
+  "def": "Viele Leute kämpfen gegen die Regierung oder gegen Unrecht.",
+  "ex": "Der Aufstand dauerte viele Tage.",
+  "level": "B2"
+ },
+ {
+  "w": "Protest",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Proteste",
+  "def": "Leute zeigen öffentlich: Wir sind gegen etwas.",
+  "ex": "Der Protest war friedlich.",
+  "level": "B1"
+ },
+ {
+  "w": "Demonstration",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Demonstrationen",
+  "def": "Viele Leute gehen auf die Straße. Sie zeigen ihre Meinung zu einem Thema.",
+  "ex": "Die Demonstration war am Samstag in der Stadt.",
+  "level": "B1"
+ },
+ {
+  "w": "Streik",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Streiks",
+  "def": "Arbeiter arbeiten nicht. Sie wollen bessere Bedingungen oder mehr Geld.",
+  "ex": "Wegen des Streiks fahren keine Züge.",
+  "level": "B1"
+ },
+ {
+  "w": "Boykott",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Boykotte",
+  "def": "Leute kaufen oder benutzen etwas nicht mehr. Sie wollen damit Druck machen.",
+  "ex": "Der Boykott schadete der Firma.",
+  "level": "B2"
+ },
+ {
+  "w": "Blockade",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Blockaden",
+  "def": "Etwas versperrt den Weg. Niemand oder nichts kann durch.",
+  "ex": "Die Blockade stoppte den Verkehr.",
+  "level": "B2"
+ },
+ {
+  "w": "Embargo",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Embargos",
+  "def": "Ein Land verbietet den Handel mit einem anderen Land.",
+  "ex": "Das Embargo machte viele Waren teuer.",
+  "level": "B2"
+ },
+ {
+  "w": "Sanktion",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Sanktionen",
+  "def": "Eine Strafe gegen ein Land oder eine Person, oft im Handel.",
+  "ex": "Die Sanktionen trafen die Wirtschaft hart.",
+  "level": "B2"
+ },
+ {
+  "w": "Ultimatum",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Ultimaten",
+  "def": "Eine letzte Forderung mit einer Frist. Danach passiert etwas Schlimmes.",
+  "ex": "Sie gaben ihm ein Ultimatum bis Freitag.",
+  "level": "B2"
+ },
+ {
+  "w": "Kompromiss",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Kompromisse",
+  "def": "Beide Seiten geben etwas nach. So finden sie eine gemeinsame Lösung.",
+  "ex": "Wir fanden einen guten Kompromiss.",
+  "level": "B2"
+ },
+ {
+  "w": "Konsens",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Konsense",
+  "def": "Alle sind sich einig. Es gibt eine gemeinsame Meinung.",
+  "ex": "In der Gruppe gab es einen Konsens.",
+  "level": "B2"
+ },
+ {
+  "w": "Dissens",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Dissense",
+  "def": "Leute sind sich nicht einig. Sie haben verschiedene Meinungen.",
+  "ex": "Es gab Dissens in der Frage.",
+  "level": "B2"
+ },
+ {
+  "w": "Gegenargument",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Gegenargumente",
+  "def": "Ein Grund gegen eine Meinung oder einen Plan.",
+  "ex": "Sie hatte ein starkes Gegenargument.",
+  "level": "B2"
+ },
+ {
+  "w": "Gegenbeweis",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Gegenbeweise",
+  "def": "Ein Beweis, der zeigt: Etwas ist nicht wahr.",
+  "ex": "Der Gegenbeweis half dem Angeklagten.",
+  "level": "B2"
+ },
+ {
+  "w": "Indiz",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Indizien",
+  "def": "Ein Zeichen oder Hinweis. Es hilft, die Wahrheit zu finden.",
+  "ex": "Die Polizei fand ein wichtiges Indiz.",
+  "level": "B2"
+ },
+ {
+  "w": "Zeugin",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Zeuginnen",
+  "def": "Eine Frau hat etwas gesehen. Sie erzählt es vor Gericht oder bei der Polizei.",
+  "ex": "Die Zeugin sprach lange mit der Polizei.",
+  "level": "B2"
+ },
+ {
+  "w": "Aussage",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Aussagen",
+  "def": "Das, was eine Person sagt, zum Beispiel vor Gericht.",
+  "ex": "Seine Aussage war sehr klar.",
+  "level": "B2"
+ },
+ {
+  "w": "Geständnis",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Geständnisse",
+  "def": "Eine Person sagt: Ja, ich habe es getan.",
+  "ex": "Nach dem Geständnis war der Fall klar.",
+  "level": "B2"
+ },
+ {
+  "w": "Leugnung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Leugnungen",
+  "def": "Eine Person sagt: Nein, das stimmt nicht. Ich war es nicht.",
+  "ex": "Seine Leugnung half ihm nicht.",
+  "level": "B2"
+ },
+ {
+  "w": "Widerruf",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Widerrufe",
+  "def": "Man nimmt eine Aussage oder Entscheidung zurück.",
+  "ex": "Der Widerruf kam zu spät.",
+  "level": "B2"
+ },
+ {
+  "w": "Einspruch",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Einsprüche",
+  "def": "Man sagt offiziell: Ich bin dagegen. Man will eine Entscheidung ändern.",
+  "ex": "Er legte Einspruch gegen die Strafe ein.",
+  "level": "B2"
+ },
+ {
+  "w": "Berufung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Berufungen",
+  "def": "Man geht zu einem höheren Gericht. Man will ein neues Urteil.",
+  "ex": "Sie ging in Berufung.",
+  "level": "B2"
+ },
+ {
+  "w": "Revision",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Revisionen",
+  "def": "Ein Gericht prüft ein Urteil noch einmal. Oder man prüft etwas genau.",
+  "ex": "Die Revision dauerte lange.",
+  "level": "B2"
+ },
+ {
+  "w": "Klage",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Klagen",
+  "def": "Man geht vor Gericht gegen eine Person oder Firma.",
+  "ex": "Er reichte eine Klage ein.",
+  "level": "B1"
+ },
+ {
+  "w": "Anklage",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Anklagen",
+  "def": "Der Staat sagt vor Gericht: Diese Person hat ein Verbrechen getan.",
+  "ex": "Die Anklage war sehr schwer.",
+  "level": "B2"
+ },
+ {
+  "w": "Verteidigung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Verteidigungen",
+  "def": "Man schützt eine Person vor Gericht oder gegen einen Angriff.",
+  "ex": "Die Verteidigung sprach lange.",
+  "level": "B2"
+ },
+ {
+  "w": "Urteil",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Urteile",
+  "def": "Die Entscheidung eines Gerichts am Ende eines Prozesses.",
+  "ex": "Das Urteil war gerecht.",
+  "level": "B1"
+ },
+ {
+  "w": "Freispruch",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Freisprüche",
+  "def": "Das Gericht sagt: Die Person ist nicht schuldig. Sie ist frei.",
+  "ex": "Er bekam einen Freispruch.",
+  "level": "B2"
+ },
+ {
+  "w": "Verurteilung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Verurteilungen",
+  "def": "Das Gericht sagt: Die Person ist schuldig. Sie bekommt eine Strafe.",
+  "ex": "Die Verurteilung war hart.",
+  "level": "B2"
+ },
+ {
+  "w": "Bußgeld",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Bußgelder",
+  "def": "Geld als Strafe, zum Beispiel für zu schnelles Fahren.",
+  "ex": "Er musste ein Bußgeld zahlen.",
+  "level": "B2"
+ },
+ {
+  "w": "Kaution",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Kautionen",
+  "def": "Geld, das man als Sicherheit gibt. Später bekommt man es oft zurück.",
+  "ex": "Sie zahlte eine Kaution für die Wohnung.",
+  "level": "B2"
+ },
+ {
+  "w": "Bewährung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Bewährungen",
+  "def": "Eine Strafe, aber man muss nicht ins Gefängnis, wenn man sich gut benimmt.",
+  "ex": "Er bekam zwei Jahre auf Bewährung.",
+  "level": "B2"
+ },
+ {
+  "w": "Haft",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "meist ohne Plural",
+  "def": "Man muss im Gefängnis bleiben. Man ist nicht frei.",
+  "ex": "Er saß in Haft.",
+  "level": "B2"
+ },
+ {
+  "w": "Gefängnis",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Gefängnisse",
+  "def": "Ein Haus, in dem Verbrecher als Strafe bleiben müssen.",
+  "ex": "Er war drei Jahre im Gefängnis.",
+  "level": "B1"
+ },
+ {
+  "w": "Wärter",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Wärter",
+  "def": "Ein Mann passt auf Gefangene oder Tiere auf.",
+  "ex": "Der Wärter schloss die Tür.",
+  "level": "B2"
+ },
+ {
+  "w": "Aufseher",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Aufseher",
+  "def": "Eine Person passt auf andere Leute oder einen Ort auf.",
+  "ex": "Der Aufseher kontrollierte den Eingang.",
+  "level": "B2"
+ },
+ {
+  "w": "Insasse",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Insassen",
+  "def": "Eine Person lebt in einem Gefängnis oder Heim.",
+  "ex": "Der Insasse durfte Besuch bekommen.",
+  "level": "B2"
+ },
+ {
+  "w": "Häftling",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Häftlinge",
+  "def": "Eine Person ist als Strafe im Gefängnis.",
+  "ex": "Der Häftling arbeitete in der Küche.",
+  "level": "B2"
+ },
+ {
+  "w": "Flucht",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Fluchten",
+  "def": "Man läuft schnell weg von einer Gefahr oder aus dem Gefängnis.",
+  "ex": "Die Flucht gelang in der Nacht.",
+  "level": "B1"
+ },
+ {
+  "w": "Ausbruch",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Ausbrüche",
+  "def": "Jemand bricht aus dem Gefängnis aus. Oder etwas beginnt plötzlich, zum Beispiel ein Vulkan.",
+  "ex": "Der Ausbruch des Vulkans war laut.",
+  "level": "B2"
+ },
+ {
+  "w": "Verfolgung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Verfolgungen",
+  "def": "Man läuft hinter einer Person her, um sie zu fangen. Oder man behandelt Leute schlecht wegen ihrer Meinung.",
+  "ex": "Die Verfolgung dauerte Stunden.",
+  "level": "B2"
+ },
+ {
+  "w": "Fahndung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Fahndungen",
+  "def": "Die Polizei sucht eine Person oder Sache in einem großen Gebiet.",
+  "ex": "Die Fahndung läuft noch.",
+  "level": "B2"
+ },
+ {
+  "w": "Festnahme",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Festnahmen",
+  "def": "Die Polizei nimmt eine Person fest und hält sie.",
+  "ex": "Die Festnahme war am Bahnhof.",
+  "level": "B2"
+ },
+ {
+  "w": "Verhaftung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Verhaftungen",
+  "def": "Die Polizei nimmt eine Person fest, weil sie ein Verbrechen getan haben soll.",
+  "ex": "Die Verhaftung kam überraschend.",
+  "level": "B2"
+ },
+ {
+  "w": "Durchsuchung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Durchsuchungen",
+  "def": "Die Polizei sucht in einer Wohnung oder Tasche nach Beweisen.",
+  "ex": "Die Durchsuchung dauerte zwei Stunden.",
+  "level": "B2"
+ },
+ {
+  "w": "Razzia",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Razzien",
+  "def": "Die Polizei kommt plötzlich und kontrolliert viele Leute an einem Ort.",
+  "ex": "Bei der Razzia fand man Drogen.",
+  "level": "B2"
+ },
+ {
+  "w": "Kontrolle",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Kontrollen",
+  "def": "Man prüft etwas genau, zum Beispiel Papiere oder Tickets.",
+  "ex": "Die Kontrolle am Flughafen war streng.",
+  "level": "B1"
+ },
+ {
+  "w": "Überwachung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Überwachungen",
+  "def": "Man beobachtet eine Person oder einen Ort genau, oft mit Kameras.",
+  "ex": "Die Überwachung läuft Tag und Nacht.",
+  "level": "B2"
+ },
+ {
+  "w": "Abhörung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Abhörungen",
+  "def": "Man hört heimlich Gespräche oder Telefonate mit.",
+  "ex": "Die Abhörung war verboten.",
+  "level": "B2"
+ },
+ {
+  "w": "Spionage",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "meist ohne Plural",
+  "def": "Man sammelt heimlich geheime Informationen über ein Land oder eine Firma.",
+  "ex": "Spionage ist ein schweres Verbrechen.",
+  "level": "B2"
+ },
+ {
+  "w": "Sabotage",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Sabotagen",
+  "def": "Man macht heimlich etwas kaputt, um einen Plan zu stoppen.",
+  "ex": "Die Sabotage stoppte die Maschine.",
+  "level": "B2"
+ },
+ {
+  "w": "Anschlag",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Anschläge",
+  "def": "Ein plötzlicher Angriff mit Gewalt, oft mit einer Bombe.",
+  "ex": "Der Anschlag verletzte viele Menschen.",
+  "level": "B2"
+ },
+ {
+  "w": "Attentat",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Attentate",
+  "def": "Ein Angriff auf eine wichtige Person, um sie zu töten.",
+  "ex": "Das Attentat schockierte das Land.",
+  "level": "B2"
+ },
+ {
+  "w": "Wirtschaft",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Wirtschaften",
+  "def": "Alle Firmen und Käufer in einem Land. Sie machen und verkaufen Dinge.",
+  "ex": "Die Wirtschaft wächst langsam.",
+  "level": "B1"
+ },
+ {
+  "w": "Finanzen",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "",
+  "extra": "nur Plural",
+  "def": "Das Geld von einer Person oder Firma. Man muss gut damit planen.",
+  "ex": "Seine Finanzen sind in Ordnung.",
+  "level": "B1"
+ },
+ {
+  "w": "Börse",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Börsen",
+  "def": "Ein Markt für Aktien. Dort kauft und verkauft man Teile von Firmen.",
+  "ex": "Die Börse steigt heute.",
+  "level": "B2"
+ },
+ {
+  "w": "Aktie",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Aktien",
+  "def": "Ein kleiner Teil von einer Firma. Man kann ihn kaufen und verkaufen.",
+  "ex": "Er kauft eine Aktie von der Firma.",
+  "level": "B2"
+ },
+ {
+  "w": "Anleihe",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Anleihen",
+  "def": "Man gibt einer Firma oder dem Staat Geld. Später bekommt man es mit Zinsen zurück.",
+  "ex": "Die Anleihe läuft fünf Jahre.",
+  "level": "B2"
+ },
+ {
+  "w": "Fonds",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Fonds",
+  "def": "Viele Leute geben Geld zusammen. Ein Experte legt es in Aktien an.",
+  "ex": "Der Fonds ist sicher.",
+  "level": "B2"
+ },
+ {
+  "w": "Depot",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Depots",
+  "def": "Ein Konto für Aktien. Dort liegen deine Wertpapiere.",
+  "ex": "Mein Depot ist bei der Bank.",
+  "level": "B2"
+ },
+ {
+  "w": "Dividende",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Dividenden",
+  "def": "Geld von einer Firma an die Aktionäre. Es kommt aus dem Gewinn.",
+  "ex": "Die Dividende ist hoch.",
+  "level": "B2"
+ },
+ {
+  "w": "Rendite",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Renditen",
+  "def": "Der Gewinn aus einer Anlage. Man zeigt ihn oft in Prozent.",
+  "ex": "Die Rendite ist drei Prozent.",
+  "level": "B2"
+ },
+ {
+  "w": "Zinsen",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "",
+  "extra": "nur Plural",
+  "def": "Extra Geld für geliehenes Geld. Die Bank bekommt oder gibt es.",
+  "ex": "Die Zinsen sind niedrig.",
+  "level": "B1"
+ },
+ {
+  "w": "Kredit",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Kredite",
+  "def": "Geld von der Bank für eine Zeit. Man zahlt es später mit Zinsen zurück.",
+  "ex": "Er nimmt einen Kredit für das Haus.",
+  "level": "B1"
+ },
+ {
+  "w": "Darlehen",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Darlehen",
+  "def": "Geld, das man leiht. Man zahlt es in Raten zurück.",
+  "ex": "Das Darlehen ist zinsfrei.",
+  "level": "B2"
+ },
+ {
+  "w": "Hypothek",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Hypotheken",
+  "def": "Ein Kredit für ein Haus. Das Haus ist die Sicherheit für die Bank.",
+  "ex": "Die Hypothek läuft zwanzig Jahre.",
+  "level": "B2"
+ },
+ {
+  "w": "Bürgschaft",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Bürgschaften",
+  "def": "Eine Person verspricht zu zahlen. Sie zahlt, wenn der andere nicht zahlt.",
+  "ex": "Die Eltern geben eine Bürgschaft.",
+  "level": "B2"
+ },
+ {
+  "w": "Pfand",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Pfänder",
+  "def": "Geld für eine Flasche oder Dose. Man bekommt es bei der Rückgabe zurück.",
+  "ex": "Auf der Flasche sind 25 Cent Pfand.",
+  "level": "A2"
+ },
+ {
+  "w": "Landeshaushalt",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Landeshaushalte · Land + Haushalt",
+  "def": "Das Geld von einem Bundesland. Es zeigt Einnahmen und Ausgaben.",
+  "ex": "Der Landeshaushalt ist groß.",
+  "level": "B2"
+ },
+ {
+  "w": "Anzahlung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Anzahlungen",
+  "def": "Der erste Teil vom Preis. Man zahlt ihn am Anfang.",
+  "ex": "Die Anzahlung ist 500 Euro.",
+  "level": "B1"
+ },
+ {
+  "w": "Ratenzahlung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Ratenzahlungen",
+  "def": "Man zahlt den Preis in Teilen. Jeden Monat zahlt man eine Rate.",
+  "ex": "Die Ratenzahlung dauert ein Jahr.",
+  "level": "B1"
+ },
+ {
+  "w": "Überweisung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Überweisungen",
+  "def": "Man schickt Geld von Konto zu Konto. Die Bank macht das elektronisch.",
+  "ex": "Die Überweisung dauert einen Tag.",
+  "level": "B1"
+ },
+ {
+  "w": "Lastschrift",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Lastschriften",
+  "def": "Eine Firma nimmt Geld von deinem Konto. Du hast es vorher erlaubt.",
+  "ex": "Die Miete geht per Lastschrift.",
+  "level": "B2"
+ },
+ {
+  "w": "Dauerauftrag",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Daueraufträge",
+  "def": "Die Bank zahlt jeden Monat gleich viel. Zum Beispiel für die Miete.",
+  "ex": "Der Dauerauftrag läuft ab Januar.",
+  "level": "B1"
+ },
+ {
+  "w": "Kontoauszug",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Kontoauszüge",
+  "def": "Eine Liste von deinem Konto. Sie zeigt alle Zahlungen.",
+  "ex": "Der Kontoauszug kommt per Post.",
+  "level": "B1"
+ },
+ {
+  "w": "Bilanz",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Bilanzen",
+  "def": "Eine Rechnung von einer Firma. Sie zeigt Vermögen und Schulden.",
+  "ex": "Die Bilanz ist positiv.",
+  "level": "B2"
+ },
+ {
+  "w": "Gewinn",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Gewinne",
+  "def": "Geld, das übrig bleibt. Die Firma hat mehr verdient als ausgegeben.",
+  "ex": "Der Gewinn steigt dieses Jahr.",
+  "level": "B1"
+ },
+ {
+  "w": "Verlust",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Verluste",
+  "def": "Geld, das fehlt. Die Firma hat mehr ausgegeben als verdient.",
+  "ex": "Der Verlust ist klein.",
+  "level": "B1"
+ },
+ {
+  "w": "Umsatz",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Umsätze",
+  "def": "Alles Geld aus Verkäufen. Vor den Kosten.",
+  "ex": "Der Umsatz ist eine Million Euro.",
+  "level": "B2"
+ },
+ {
+  "w": "Kosten",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "",
+  "extra": "nur Plural",
+  "def": "Geld, das man ausgibt. Zum Beispiel für Material und Arbeit.",
+  "ex": "Die Kosten sind hoch.",
+  "level": "A2"
+ },
+ {
+  "w": "Preisrabatt",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Preisrabatte",
+  "def": "Der Preis ist niedriger. Man spart Geld beim Kauf.",
+  "ex": "Es gibt zehn Prozent Preisrabatt.",
+  "level": "B1"
+ },
+ {
+  "w": "Skonto",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Skontos",
+  "def": "Ein kleiner Rabatt. Man bekommt ihn bei schneller Zahlung.",
+  "ex": "Bei Zahlung in zehn Tagen gibt es Skonto.",
+  "level": "B2"
+ },
+ {
+  "w": "Mehrwertsteuer",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Mehrwertsteuern",
+  "def": "Eine Steuer auf Waren und Dienste. Sie ist im Preis schon drin.",
+  "ex": "Die Mehrwertsteuer ist 19 Prozent.",
+  "level": "B2"
+ },
+ {
+  "w": "Einkommensteuer",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Einkommensteuern",
+  "def": "Eine Steuer auf dein Einkommen. Wer mehr verdient, zahlt mehr.",
+  "ex": "Die Einkommensteuer steigt.",
+  "level": "B2"
+ },
+ {
+  "w": "Lohnsteuer",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Lohnsteuern",
+  "def": "Eine Steuer auf den Lohn. Der Arbeitgeber zieht sie direkt ab.",
+  "ex": "Die Lohnsteuer steht auf dem Zettel.",
+  "level": "B2"
+ },
+ {
+  "w": "Gewerbesteuer",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Gewerbesteuern",
+  "def": "Eine Steuer für Firmen. Die Stadt bekommt das Geld.",
+  "ex": "Die Gewerbesteuer ist hoch.",
+  "level": "B2"
+ },
+ {
+  "w": "Grundsteuer",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Grundsteuern",
+  "def": "Eine Steuer für Land und Häuser. Der Besitzer zahlt sie jedes Jahr.",
+  "ex": "Die Grundsteuer steigt.",
+  "level": "B2"
+ },
+ {
+  "w": "Erbschaftsteuer",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Erbschaftsteuern",
+  "def": "Eine Steuer auf ein Erbe. Man zahlt sie an den Staat.",
+  "ex": "Die Erbschaftsteuer ist niedrig.",
+  "level": "B2"
+ },
+ {
+  "w": "Schenkungsteuer",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Schenkungsteuern",
+  "def": "Eine Steuer auf große Geschenke. Man zahlt sie an den Staat.",
+  "ex": "Für kleine Geschenke gibt es keine Schenkungsteuer.",
+  "level": "B2"
+ },
+ {
+  "w": "Zoll",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Zölle",
+  "def": "Geld für Waren aus anderen Ländern. Man zahlt es an der Grenze.",
+  "ex": "Der Zoll ist zehn Euro.",
+  "level": "B1"
+ },
+ {
+  "w": "Gebühr",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Gebühren",
+  "def": "Geld für eine Leistung. Zum Beispiel für einen Pass.",
+  "ex": "Die Gebühr ist 30 Euro.",
+  "level": "B1"
+ },
+ {
+  "w": "Beitrag",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Beiträge",
+  "def": "Geld, das man regelmäßig zahlt. Zum Beispiel für eine Versicherung.",
+  "ex": "Der Beitrag steigt im Januar.",
+  "level": "B1"
+ },
+ {
+  "w": "Prämie",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Prämien",
+  "def": "Geld für eine Versicherung. Oder extra Geld für gute Arbeit.",
+  "ex": "Die Prämie ist 50 Euro im Monat.",
+  "level": "B2"
+ },
+ {
+  "w": "Krankenversicherung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Krankenversicherungen",
+  "def": "Sie zahlt den Arzt und das Krankenhaus. Jeder in Deutschland braucht sie.",
+  "ex": "Meine Krankenversicherung ist günstig.",
+  "level": "B1"
+ },
+ {
+  "w": "Rentenversicherung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Rentenversicherungen",
+  "def": "Sie zahlt Geld im Alter. Man zahlt jeden Monat einen Beitrag.",
+  "ex": "Die Rentenversicherung ist Pflicht.",
+  "level": "B2"
+ },
+ {
+  "w": "Arbeitslosenversicherung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Arbeitslosenversicherungen",
+  "def": "Sie zahlt Geld ohne Arbeit. Man bekommt es für eine Zeit.",
+  "ex": "Die Arbeitslosenversicherung hilft ihm.",
+  "level": "B2"
+ },
+ {
+  "w": "Pflegeversicherung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Pflegeversicherungen",
+  "def": "Sie zahlt Hilfe im Alter. Zum Beispiel für Pflege zu Hause.",
+  "ex": "Die Pflegeversicherung ist wichtig.",
+  "level": "B2"
+ },
+ {
+  "w": "Unfallversicherung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Unfallversicherungen",
+  "def": "Sie zahlt nach einem Unfall. Zum Beispiel bei der Arbeit.",
+  "ex": "Die Unfallversicherung zahlt die Kosten.",
+  "level": "B2"
+ },
+ {
+  "w": "Haftpflichtversicherung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Haftpflichtversicherungen",
+  "def": "Sie zahlt Schäden an anderen. Wenn du etwas kaputt machst.",
+  "ex": "Die Haftpflichtversicherung ist billig.",
+  "level": "B2"
+ },
+ {
+  "w": "Hausratversicherung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Hausratversicherungen",
+  "def": "Sie zahlt Schäden in der Wohnung. Zum Beispiel nach Feuer oder Wasser.",
+  "ex": "Die Hausratversicherung schützt meine Möbel.",
+  "level": "B2"
+ },
+ {
+  "w": "Lebensversicherung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Lebensversicherungen",
+  "def": "Sie zahlt Geld nach dem Tod. Die Familie bekommt es.",
+  "ex": "Er hat eine Lebensversicherung.",
+  "level": "B2"
+ },
+ {
+  "w": "Rechtsschutzversicherung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Rechtsschutzversicherungen",
+  "def": "Sie zahlt den Anwalt und das Gericht. Bei einem Streit hilft sie.",
+  "ex": "Die Rechtsschutzversicherung ist teuer.",
+  "level": "B2"
+ },
+ {
+  "w": "Kfz-Versicherung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Kfz-Versicherungen",
+  "def": "Eine Versicherung für das Auto. Jedes Auto braucht sie.",
+  "ex": "Die Kfz-Versicherung steigt.",
+  "level": "B2"
+ },
+ {
+  "w": "Selbstbeteiligung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Selbstbeteiligungen",
+  "def": "Ein Teil vom Schaden. Du zahlst ihn selbst.",
+  "ex": "Die Selbstbeteiligung ist 300 Euro.",
+  "level": "B2"
+ },
+ {
+  "w": "Schadenersatz",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural",
+  "def": "Geld für einen Schaden. Der Verursacher zahlt es.",
+  "ex": "Er bekommt Schadenersatz.",
+  "level": "B2"
+ },
+ {
+  "w": "Schmerzensgeld",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Schmerzensgelder",
+  "def": "Geld für Schmerzen nach einem Unfall. Ein Gericht entscheidet oft.",
+  "ex": "Das Schmerzensgeld ist 2.000 Euro.",
+  "level": "B2"
+ },
+ {
+  "w": "Unterhalt",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural",
+  "def": "Geld für Kinder oder den Ex-Partner. Man zahlt es jeden Monat.",
+  "ex": "Er zahlt Unterhalt für seine Tochter.",
+  "level": "B2"
+ },
+ {
+  "w": "Kindergeld",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "meist ohne Plural",
+  "def": "Geld vom Staat für Kinder. Eltern bekommen es jeden Monat.",
+  "ex": "Das Kindergeld ist 250 Euro.",
+  "level": "B1"
+ },
+ {
+  "w": "Elterngeld",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "meist ohne Plural",
+  "def": "Geld vom Staat für Eltern. Nach der Geburt vom Baby.",
+  "ex": "Sie bekommt Elterngeld für ein Jahr.",
+  "level": "B2"
+ },
+ {
+  "w": "Wohngeld",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "meist ohne Plural",
+  "def": "Geld vom Staat für die Miete. Menschen mit wenig Einkommen bekommen es.",
+  "ex": "Er beantragt Wohngeld.",
+  "level": "B2"
+ },
+ {
+  "w": "Arbeitslosengeld",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "meist ohne Plural",
+  "def": "Geld vom Staat ohne Arbeit. Man bekommt es für eine Zeit.",
+  "ex": "Das Arbeitslosengeld ist zu wenig.",
+  "level": "B2"
+ },
+ {
+  "w": "Bürgergeld",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "meist ohne Plural",
+  "def": "Geld vom Staat zum Leben. Für Menschen ohne genug Einkommen.",
+  "ex": "Sie lebt vom Bürgergeld.",
+  "level": "B2"
+ },
+ {
+  "w": "Sozialhilfe",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "meist ohne Plural",
+  "def": "Hilfe vom Staat für arme Menschen. Sie bekommen Geld zum Leben.",
+  "ex": "Die Sozialhilfe hilft der Familie.",
+  "level": "B2"
+ },
+ {
+  "w": "Pension",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Pensionen",
+  "def": "Geld im Alter für Beamte. Auch ein kleines Hotel heißt so.",
+  "ex": "Seine Pension ist sicher.",
+  "level": "B2"
+ },
+ {
+  "w": "Betriebsrente",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Betriebsrenten",
+  "def": "Extra Geld im Alter von der Firma. Die Firma zahlt es später.",
+  "ex": "Die Betriebsrente ist klein.",
+  "level": "B2"
+ },
+ {
+  "w": "Riester-Rente",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Riester-Renten",
+  "def": "Eine private Rente mit Hilfe vom Staat. Man spart jeden Monat.",
+  "ex": "Die Riester-Rente ist bekannt.",
+  "level": "B2"
+ },
+ {
+  "w": "Rürup-Rente",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Rürup-Renten",
+  "def": "Eine private Rente für Selbstständige. Der Staat hilft bei der Steuer.",
+  "ex": "Die Rürup-Rente passt für ihn.",
+  "level": "B2"
+ },
+ {
+  "w": "Abfindung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Abfindungen",
+  "def": "Geld beim Verlust vom Job. Die Firma zahlt es einmal.",
+  "ex": "Die Abfindung ist hoch.",
+  "level": "B2"
+ },
+ {
+  "w": "Kündigungsschutz",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural",
+  "def": "Ein Gesetz schützt den Job. Die Firma darf nicht leicht kündigen.",
+  "ex": "Der Kündigungsschutz ist stark.",
+  "level": "B2"
+ },
+ {
+  "w": "Arbeitsvertrag",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Arbeitsverträge",
+  "def": "Ein Vertrag für die Arbeit. Er regelt Lohn und Stunden.",
+  "ex": "Sie unterschreibt den Arbeitsvertrag.",
+  "level": "B1"
+ },
+ {
+  "w": "Tarifvertrag",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Tarifverträge",
+  "def": "Ein Vertrag für viele Arbeiter. Gewerkschaft und Firmen machen ihn.",
+  "ex": "Der Tarifvertrag regelt den Lohn.",
+  "level": "B2"
+ },
+ {
+  "w": "Mindestlohn",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Mindestlöhne",
+  "def": "Der niedrigste Lohn pro Stunde. Weniger ist verboten.",
+  "ex": "Der Mindestlohn steigt.",
+  "level": "B1"
+ },
+ {
+  "w": "Überstunden",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "",
+  "extra": "nur Plural",
+  "def": "Extra Stunden bei der Arbeit. Mehr als im Vertrag steht.",
+  "ex": "Er macht viele Überstunden.",
+  "level": "B1"
+ },
+ {
+  "w": "Schichtarbeit",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "meist ohne Plural",
+  "def": "Arbeit zu verschiedenen Zeiten. Auch nachts und am Wochenende.",
+  "ex": "Schichtarbeit ist anstrengend.",
+  "level": "B2"
+ },
+ {
+  "w": "Teilzeit",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "meist ohne Plural",
+  "def": "Arbeit mit weniger Stunden. Zum Beispiel 20 Stunden pro Woche.",
+  "ex": "Sie arbeitet in Teilzeit.",
+  "level": "B1"
+ },
+ {
+  "w": "Vollzeit",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "meist ohne Plural",
+  "def": "Arbeit mit vielen Stunden. Meist 40 Stunden pro Woche.",
+  "ex": "Er arbeitet Vollzeit.",
+  "level": "B1"
+ },
+ {
+  "w": "Minijob",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Minijobs",
+  "def": "Ein kleiner Job mit wenig Lohn. Man zahlt fast keine Steuer.",
+  "ex": "Sie hat einen Minijob im Café.",
+  "level": "B1"
+ },
+ {
+  "w": "Midijob",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Midijobs",
+  "def": "Ein Job mit mittlerem Lohn. Man zahlt weniger Beiträge.",
+  "ex": "Der Midijob ist neu.",
+  "level": "B2"
+ },
+ {
+  "w": "Zeitarbeit",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "meist ohne Plural",
+  "def": "Arbeit für eine kurze Zeit. Eine Firma leiht dich an andere Firmen.",
+  "ex": "Zeitarbeit ist oft unsicher.",
+  "level": "B2"
+ },
+ {
+  "w": "Leiharbeit",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "meist ohne Plural",
+  "def": "Eine Firma leiht Arbeiter aus. Sie arbeiten in einer anderen Firma.",
+  "ex": "Leiharbeit ist umstritten.",
+  "level": "B2"
+ },
+ {
+  "w": "Homeoffice",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "meist ohne Plural",
+  "def": "Arbeit zu Hause am Computer. Nicht im Büro.",
+  "ex": "Heute mache ich Homeoffice.",
+  "level": "B1"
+ },
+ {
+  "w": "Kurzarbeit",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "meist ohne Plural",
+  "def": "Weniger Arbeit in einer Krise. Der Staat hilft beim Lohn.",
+  "ex": "Die Firma macht Kurzarbeit.",
+  "level": "B2"
+ },
+ {
+  "w": "Elternzeit",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Elternzeiten",
+  "def": "Zeit zu Hause nach der Geburt. Eltern müssen nicht arbeiten.",
+  "ex": "Sie nimmt ein Jahr Elternzeit.",
+  "level": "B1"
+ },
+ {
+  "w": "Mutterschutz",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural",
+  "def": "Schutz für Mütter vor und nach der Geburt. Sie dürfen nicht arbeiten.",
+  "ex": "Der Mutterschutz dauert Wochen.",
+  "level": "B2"
+ },
+ {
+  "w": "Abmahnung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Abmahnungen",
+  "def": "Eine ernste Warnung vom Chef. Bei Fehlern bei der Arbeit.",
+  "ex": "Er bekommt eine Abmahnung.",
+  "level": "B2"
+ },
+ {
+  "w": "Vorstellungsgespräch",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Vorstellungsgespräche",
+  "def": "Ein Gespräch für einen neuen Job. Die Firma fragt und du antwortest.",
+  "ex": "Das Vorstellungsgespräch ist morgen.",
+  "level": "B1"
+ },
+ {
+  "w": "Probezeit",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Probezeiten",
+  "def": "Die ersten Monate im Job. Beide Seiten können leicht kündigen.",
+  "ex": "Die Probezeit dauert sechs Monate.",
+  "level": "B1"
+ },
+ {
+  "w": "Beförderung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Beförderungen",
+  "def": "Man bekommt eine höhere Position. Oft mit mehr Lohn.",
+  "ex": "Die Beförderung freut ihn.",
+  "level": "B2"
+ },
+ {
+  "w": "Gehaltserhöhung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Gehaltserhöhungen",
+  "def": "Mehr Lohn als vorher. Der Chef gibt sie oft nach guter Arbeit.",
+  "ex": "Sie bekommt eine Gehaltserhöhung.",
+  "level": "B1"
+ },
+ {
+  "w": "Bonus",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Boni",
+  "def": "Extra Geld für gute Arbeit. Die Firma zahlt es am Jahresende.",
+  "ex": "Der Bonus ist 1.000 Euro.",
+  "level": "B1"
+ },
+ {
+  "w": "Provision",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Provisionen",
+  "def": "Extra Geld für einen Verkauf. Ein Teil vom Preis.",
+  "ex": "Die Provision ist fünf Prozent.",
+  "level": "B2"
+ },
+ {
+  "w": "Trinkgeld",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Trinkgelder",
+  "def": "Extra Geld für guten Service. Zum Beispiel im Restaurant.",
+  "ex": "Sie gibt zwei Euro Trinkgeld.",
+  "level": "A2"
+ },
+ {
+  "w": "Spesen",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "",
+  "extra": "nur Plural",
+  "def": "Geld für Kosten auf Reisen. Die Firma zahlt es zurück.",
+  "ex": "Die Spesen sind hoch.",
+  "level": "B2"
+ },
+ {
+  "w": "Reisekosten",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "",
+  "extra": "nur Plural",
+  "def": "Geld für eine Reise. Für Fahrt, Hotel und Essen.",
+  "ex": "Die Reisekosten zahlt die Firma.",
+  "level": "B1"
+ },
+ {
+  "w": "Fahrtkosten",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "",
+  "extra": "nur Plural",
+  "def": "Geld für die Fahrt zur Arbeit. Für Bus, Zug oder Auto.",
+  "ex": "Die Fahrtkosten sind gestiegen.",
+  "level": "B1"
+ },
+ {
+  "w": "Verpflegung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "meist ohne Plural",
+  "def": "Essen und Trinken. Zum Beispiel auf einer Reise.",
+  "ex": "Die Verpflegung ist im Preis drin.",
+  "level": "B2"
+ },
+ {
+  "w": "Unterkunft",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Unterkünfte",
+  "def": "Ein Ort zum Schlafen. Zum Beispiel ein Hotel oder eine Wohnung.",
+  "ex": "Die Unterkunft ist günstig.",
+  "level": "B1"
+ },
+ {
+  "w": "Sparkasse",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Sparkassen",
+  "def": "Eine Bank von der Stadt oder Region. Viele Menschen haben dort ein Konto.",
+  "ex": "Die Sparkasse ist um die Ecke.",
+  "level": "B1"
+ },
+ {
+  "w": "Volksbank",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Volksbanken",
+  "def": "Eine Bank von ihren Mitgliedern. Sie ist in vielen Städten.",
+  "ex": "Die Volksbank hat eine Filiale hier.",
+  "level": "B2"
+ },
+ {
+  "w": "Filiale",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Filialen",
+  "def": "Ein Geschäft von einer großen Firma. Es gibt viele in anderen Städten.",
+  "ex": "Die Filiale schließt um 18 Uhr.",
+  "level": "B1"
+ },
+ {
+  "w": "Geldautomat",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Geldautomaten",
+  "def": "Eine Maschine für Geld. Mit der Karte holst du Bargeld.",
+  "ex": "Der Geldautomat ist kaputt.",
+  "level": "A2"
+ },
+ {
+  "w": "Kontoauszugdrucker",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Kontoauszugdrucker",
+  "def": "Eine Maschine in der Bank. Sie druckt deinen Kontoauszug.",
+  "ex": "Der Kontoauszugdrucker ist frei.",
+  "level": "B2"
+ },
+ {
+  "w": "Überweisungsträger",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Überweisungsträger",
+  "def": "Ein Formular aus Papier. Damit schickst du Geld von deinem Konto.",
+  "ex": "Er füllt den Überweisungsträger aus.",
+  "level": "B2"
+ },
+ {
+  "w": "Weiterbildung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Weiterbildungen",
+  "def": "Lernen nach der Schule oder nach der Ausbildung. Du lernst neue Dinge für den Beruf.",
+  "ex": "Sie macht eine Weiterbildung als Erzieherin.",
+  "level": "B1"
+ },
+ {
+  "w": "Fortbildung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Fortbildungen",
+  "def": "Ein Kurs für Menschen mit einem Beruf. Sie lernen dort Neues für ihre Arbeit.",
+  "ex": "Unser Lehrer macht eine Fortbildung in Berlin.",
+  "level": "B1"
+ },
+ {
+  "w": "Umschulung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Umschulungen",
+  "def": "Du lernst einen neuen Beruf. Dein alter Beruf geht nicht mehr.",
+  "ex": "Nach der Krankheit macht er eine Umschulung.",
+  "level": "B2"
+ },
+ {
+  "w": "Bachelor",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Bachelor",
+  "def": "Der erste Abschluss an einer Hochschule. Das Studium dauert oft drei Jahre.",
+  "ex": "Sie hat einen Bachelor in Geschichte.",
+  "level": "B1"
+ },
+ {
+  "w": "Master",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Master",
+  "def": "Ein Abschluss nach dem Bachelor. Du studierst noch ein oder zwei Jahre.",
+  "ex": "Er macht seinen Master in München.",
+  "level": "B1"
+ },
+ {
+  "w": "Promotion",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Promotionen",
+  "def": "Du schreibst eine lange Arbeit an der Uni. Danach bist du Doktor.",
+  "ex": "Ihre Promotion dauert vier Jahre.",
+  "level": "B2"
+ },
+ {
+  "w": "Habilitation",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Habilitationen",
+  "def": "Eine sehr hohe Prüfung an der Uni. Danach darfst du als Professor arbeiten.",
+  "ex": "Seine Habilitation war sehr schwer.",
+  "level": "B2"
+ },
+ {
+  "w": "Stipendium",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Stipendien",
+  "def": "Geld für gute Studenten. Sie müssen es nicht zurückzahlen.",
+  "ex": "Sie bekommt ein Stipendium für ein Jahr.",
+  "level": "B1"
+ },
+ {
+  "w": "Bafög",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "meist ohne Plural",
+  "def": "Geld vom Staat für Studenten. Einen Teil zahlst du später zurück.",
+  "ex": "Er bekommt Bafög für sein Studium.",
+  "level": "B1"
+ },
+ {
+  "w": "Semesterferien",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "",
+  "extra": "nur Plural",
+  "def": "Freie Zeit an der Uni zwischen zwei Semestern. Die Studenten haben dann keine Kurse.",
+  "ex": "In den Semesterferien fahre ich nach Hause.",
+  "level": "A2"
+ },
+ {
+  "w": "Vorlesung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Vorlesungen",
+  "def": "Ein Professor spricht vor vielen Studenten. Die Studenten hören zu und schreiben mit.",
+  "ex": "Die Vorlesung beginnt um zehn Uhr.",
+  "level": "B1"
+ },
+ {
+  "w": "Seminar",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Seminare",
+  "def": "Ein Kurs an der Uni mit wenigen Studenten. Alle sprechen und arbeiten zusammen.",
+  "ex": "Das Seminar ist am Dienstag.",
+  "level": "B1"
+ },
+ {
+  "w": "Mensa",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Mensen",
+  "def": "Ein Restaurant an der Uni. Studenten essen dort billig.",
+  "ex": "Wir essen heute in der Mensa.",
+  "level": "A2"
+ },
+ {
+  "w": "Wohnheim",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Wohnheime · wohnen + Heim",
+  "def": "Ein Haus mit vielen kleinen Zimmern. Studenten wohnen dort billig.",
+  "ex": "Sie wohnt in einem Wohnheim.",
+  "level": "A2"
+ },
+ {
+  "w": "WG",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die WGs",
+  "def": "Mehrere Menschen wohnen zusammen in einer Wohnung. Sie teilen Küche und Bad.",
+  "ex": "Ich wohne in einer WG mit zwei Freunden.",
+  "level": "A2"
+ },
+ {
+  "w": "Studentenwerk",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Studentenwerke · Studenten + Werk",
+  "def": "Eine Organisation für Studenten. Sie hilft mit Wohnheim, Mensa und Geld.",
+  "ex": "Das Studentenwerk hilft bei der Wohnungssuche.",
+  "level": "B2"
+ },
+ {
+  "w": "Prüfungsamt",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Prüfungsämter · Prüfung + Amt",
+  "def": "Ein Büro an der Uni für Prüfungen. Dort meldest du dich zu Prüfungen an.",
+  "ex": "Das Prüfungsamt ist heute geschlossen.",
+  "level": "B1"
+ },
+ {
+  "w": "Immatrikulation",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Immatrikulationen",
+  "def": "Du meldest dich offiziell an einer Uni an. Danach bist du Student.",
+  "ex": "Die Immatrikulation ist im Oktober.",
+  "level": "B2"
+ },
+ {
+  "w": "Exmatrikulation",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Exmatrikulationen",
+  "def": "Du verlässt die Uni offiziell. Danach bist du kein Student mehr.",
+  "ex": "Nach dem Abschluss kommt die Exmatrikulation.",
+  "level": "B2"
+ },
+ {
+  "w": "Einschreibung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Einschreibungen",
+  "def": "Du meldest dich für einen Kurs oder eine Schule an. Du gibst deinen Namen an.",
+  "ex": "Die Einschreibung endet am Freitag.",
+  "level": "B1"
+ },
+ {
+  "w": "Zulassung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Zulassungen",
+  "def": "Eine offizielle Erlaubnis. Du darfst an der Uni studieren.",
+  "ex": "Sie hat die Zulassung für Medizin.",
+  "level": "B1"
+ },
+ {
+  "w": "Abitur",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "meist ohne Plural",
+  "def": "Die letzte Prüfung an der Schule. Danach darfst du an der Uni studieren.",
+  "ex": "Er macht nächstes Jahr Abitur.",
+  "level": "A2"
+ },
+ {
+  "w": "Hauptschulabschluss",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Hauptschulabschlüsse · Hauptschule + Abschluss",
+  "def": "Der Abschluss nach der Hauptschule. Er kommt nach der neunten Klasse.",
+  "ex": "Sie hat einen Hauptschulabschluss.",
+  "level": "B1"
+ },
+ {
+  "w": "Realschulabschluss",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Realschulabschlüsse · Realschule + Abschluss",
+  "def": "Der Abschluss nach der Realschule. Er kommt nach der zehnten Klasse.",
+  "ex": "Mit dem Realschulabschluss findet er eine Ausbildung.",
+  "level": "B1"
+ },
+ {
+  "w": "Fachhochschulreife",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Fachhochschulreifen · Fachhochschule + Reife",
+  "def": "Ein Schulabschluss für eine Fachhochschule. Du darfst dort studieren.",
+  "ex": "Sie hat die Fachhochschulreife.",
+  "level": "B2"
+ },
+ {
+  "w": "Berufsschule",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Berufsschulen · Beruf + Schule",
+  "def": "Eine Schule für Auszubildende. Sie lernen dort Theorie für den Beruf.",
+  "ex": "Er geht zweimal pro Woche zur Berufsschule.",
+  "level": "A2"
+ },
+ {
+  "w": "Ausbildungsbetrieb",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Ausbildungsbetriebe · Ausbildung + Betrieb",
+  "def": "Eine Firma mit Auszubildenden. Die jungen Menschen lernen dort einen Beruf.",
+  "ex": "Mein Ausbildungsbetrieb ist eine Bäckerei.",
+  "level": "B1"
+ },
+ {
+  "w": "Lehrling",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Lehrlinge",
+  "def": "Ein junger Mensch in der Ausbildung. Er lernt einen Beruf in einer Firma.",
+  "ex": "Der Lehrling arbeitet heute in der Werkstatt.",
+  "level": "B1"
+ },
+ {
+  "w": "Geselle",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Gesellen",
+  "def": "Ein Handwerker nach der Ausbildung. Er hat die Gesellenprüfung bestanden.",
+  "ex": "Der Geselle repariert das Dach.",
+  "level": "B2"
+ },
+ {
+  "w": "Meister",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Meister",
+  "def": "Ein Handwerker mit einer hohen Prüfung. Er darf Lehrlinge ausbilden.",
+  "ex": "Der Meister hat eine eigene Firma.",
+  "level": "B1"
+ },
+ {
+  "w": "Meisterprüfung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Meisterprüfungen · Meister + Prüfung",
+  "def": "Eine schwere Prüfung im Handwerk. Danach bist du Meister.",
+  "ex": "Sie bereitet sich auf die Meisterprüfung vor.",
+  "level": "B2"
+ },
+ {
+  "w": "Handwerkskammer",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Handwerkskammern · Handwerk + Kammer",
+  "def": "Eine Organisation für Handwerker. Sie hilft Firmen und Lehrlingen.",
+  "ex": "Die Handwerkskammer organisiert die Prüfung.",
+  "level": "B2"
+ },
+ {
+  "w": "Industriekammer",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Industriekammern · Industrie + Kammer",
+  "def": "Eine Organisation für große Firmen. Sie vertritt ihre Interessen.",
+  "ex": "Die Industriekammer hilft den Firmen.",
+  "level": "B2"
+ },
+ {
+  "w": "Handelskammer",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Handelskammern · Handel + Kammer",
+  "def": "Eine Organisation für Firmen im Handel. Sie berät und hilft ihnen.",
+  "ex": "Die Handelskammer ist in der Innenstadt.",
+  "level": "B2"
+ },
+ {
+  "w": "Gewerkschaft",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Gewerkschaften",
+  "def": "Eine Organisation für Arbeiter. Sie kämpft für bessere Löhne und Arbeitszeiten.",
+  "ex": "Die Gewerkschaft fordert mehr Geld.",
+  "level": "B1"
+ },
+ {
+  "w": "Betriebsrat",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Betriebsräte · Betrieb + Rat",
+  "def": "Arbeiter in einer Firma wählen diese Gruppe. Sie vertritt die Arbeiter vor dem Chef.",
+  "ex": "Der Betriebsrat spricht mit der Chefin.",
+  "level": "B1"
+ },
+ {
+  "w": "Personalrat",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Personalräte · Personal + Rat",
+  "def": "Eine Gruppe im öffentlichen Dienst. Sie vertritt die Mitarbeiter.",
+  "ex": "Der Personalrat hilft den Lehrern.",
+  "level": "B2"
+ },
+ {
+  "w": "Aufsichtsrat",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Aufsichtsräte · Aufsicht + Rat",
+  "def": "Eine Gruppe in einer großen Firma. Sie kontrolliert die Chefs.",
+  "ex": "Der Aufsichtsrat trifft sich morgen.",
+  "level": "B2"
+ },
+ {
+  "w": "Vorstand",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Vorstände",
+  "def": "Die wichtigsten Chefs einer Firma oder eines Vereins. Sie leiten alles.",
+  "ex": "Der Vorstand entscheidet über das Geld.",
+  "level": "B1"
+ },
+ {
+  "w": "Geschäftsführung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Geschäftsführungen · Geschäft + Führung",
+  "def": "Die Leitung einer Firma. Diese Personen entscheiden jeden Tag.",
+  "ex": "Die Geschäftsführung plant ein neues Büro.",
+  "level": "B1"
+ },
+ {
+  "w": "Anteilseigner",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Anteilseigner · Anteil + Eigner",
+  "def": "Ein Mensch besitzt einen Teil einer Firma. Er bekommt einen Teil vom Gewinn.",
+  "ex": "Die Anteilseigner treffen sich einmal im Jahr.",
+  "level": "B2"
+ },
+ {
+  "w": "Aktionär",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Aktionäre",
+  "def": "Ein Mensch besitzt Aktien einer Firma. Er ist Miteigentümer.",
+  "ex": "Die Aktionäre bekommen Geld von der Firma.",
+  "level": "B1"
+ },
+ {
+  "w": "Gesellschafter",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Gesellschafter",
+  "def": "Ein Miteigentümer einer Firma. Er hat Geld in die Firma gegeben.",
+  "ex": "Die Gesellschafter gründen eine neue Firma.",
+  "level": "B2"
+ },
+ {
+  "w": "Geschäftsführer",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Geschäftsführer · Geschäft + Führer",
+  "def": "Der Chef einer Firma. Er leitet die Arbeit jeden Tag.",
+  "ex": "Der Geschäftsführer spricht mit den Kunden.",
+  "level": "B1"
+ },
+ {
+  "w": "Prokurist",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Prokuristen",
+  "def": "Ein Mitarbeiter mit großer Vollmacht. Er darf für die Firma unterschreiben.",
+  "ex": "Der Prokurist unterschreibt den Vertrag.",
+  "level": "B2"
+ },
+ {
+  "w": "Abteilungsleiter",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Abteilungsleiter · Abteilung + Leiter",
+  "def": "Der Chef einer Abteilung. Er führt ein Team in der Firma.",
+  "ex": "Die Abteilungsleiterin ist heute krank.",
+  "level": "B1"
+ },
+ {
+  "w": "Teamleiter",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Teamleiter · Team + Leiter",
+  "def": "Der Chef eines kleinen Teams. Er organisiert die Arbeit der Gruppe.",
+  "ex": "Unser Teamleiter plant die Woche.",
+  "level": "B1"
+ },
+ {
+  "w": "Projektleiter",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Projektleiter · Projekt + Leiter",
+  "def": "Er leitet ein Projekt. Er plant Zeit, Geld und Aufgaben.",
+  "ex": "Der Projektleiter spricht mit dem Kunden.",
+  "level": "B1"
+ },
+ {
+  "w": "Sachbearbeiter",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Sachbearbeiter · Sache + Bearbeiter",
+  "def": "Ein Mitarbeiter in einem Büro. Er bearbeitet Anträge und Briefe.",
+  "ex": "Der Sachbearbeiter prüft meinen Antrag.",
+  "level": "B1"
+ },
+ {
+  "w": "Referent",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Referenten",
+  "def": "Ein Experte in einem Amt oder einer Firma. Er bereitet Themen und Vorträge vor.",
+  "ex": "Die Referentin schreibt einen Bericht.",
+  "level": "B2"
+ },
+ {
+  "w": "Assistent",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Assistenten",
+  "def": "Ein Helfer bei der Arbeit. Er unterstützt den Chef oder ein Team.",
+  "ex": "Die Assistentin organisiert die Termine.",
+  "level": "A2"
+ },
+ {
+  "w": "Empfang",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Empfänge",
+  "def": "Der erste Bereich in einem Hotel oder Büro. Dort begrüßt man die Gäste.",
+  "ex": "Am Empfang bekommst du den Schlüssel.",
+  "level": "A2"
+ },
+ {
+  "w": "Pforte",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Pforten",
+  "def": "Ein Eingang mit Kontrolle. Dort sitzt oft ein Wächter.",
+  "ex": "An der Pforte zeigst du deinen Ausweis.",
+  "level": "B1"
+ },
+ {
+  "w": "Kantine",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Kantinen",
+  "def": "Ein Restaurant in einer Firma oder Schule. Die Mitarbeiter essen dort.",
+  "ex": "Die Kantine hat heute Suppe.",
+  "level": "A2"
+ },
+ {
+  "w": "Betriebskita",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Betriebskitas · Betrieb + Kita",
+  "def": "Ein Kindergarten in einer Firma. Die Kinder der Mitarbeiter gehen dorthin.",
+  "ex": "Die Betriebskita ist neben dem Büro.",
+  "level": "B1"
+ },
+ {
+  "w": "Firmenwagen",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Firmenwagen · Firma + Wagen",
+  "def": "Ein Auto von der Firma. Ein Mitarbeiter darf es fahren.",
+  "ex": "Er fährt mit dem Firmenwagen zum Kunden.",
+  "level": "B1"
+ },
+ {
+  "w": "Diensthandy",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Diensthandys · Dienst + Handy",
+  "def": "Ein Handy von der Arbeit. Du nutzt es für die Firma.",
+  "ex": "Sie hat ein neues Diensthandy.",
+  "level": "A2"
+ },
+ {
+  "w": "Arbeitsplatz",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Arbeitsplätze · Arbeit + Platz",
+  "def": "Der Ort, wo du arbeitest. Auch eine Stelle in einer Firma heißt so.",
+  "ex": "Mein Arbeitsplatz ist am Fenster.",
+  "level": "A2"
+ },
+ {
+  "w": "Großraumbüro",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Großraumbüros · groß + Raum + Büro",
+  "def": "Ein großes Büro für viele Menschen. Alle arbeiten in einem Raum.",
+  "ex": "Im Großraumbüro ist es oft laut.",
+  "level": "B1"
+ },
+ {
+  "w": "Einzelbüro",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Einzelbüros · einzeln + Büro",
+  "def": "Ein Büro für eine Person. Du arbeitest dort allein und ruhig.",
+  "ex": "Die Chefin hat ein Einzelbüro.",
+  "level": "B1"
+ },
+ {
+  "w": "Besprechungsraum",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Besprechungsräume · Besprechung + Raum",
+  "def": "Ein Raum für Gespräche bei der Arbeit. Dort trifft sich ein Team.",
+  "ex": "Wir treffen uns im Besprechungsraum.",
+  "level": "B1"
+ },
+ {
+  "w": "Konferenzraum",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Konferenzräume · Konferenz + Raum",
+  "def": "Ein großer Raum für Konferenzen. Viele Menschen sitzen dort an einem Tisch.",
+  "ex": "Der Konferenzraum ist im zweiten Stock.",
+  "level": "B1"
+ },
+ {
+  "w": "Sitzung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Sitzungen",
+  "def": "Ein offizielles Treffen einer Gruppe. Sie sprechen und entscheiden zusammen.",
+  "ex": "Die Sitzung dauert zwei Stunden.",
+  "level": "B1"
+ },
+ {
+  "w": "Protokoll",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Protokolle",
+  "def": "Ein Text über ein Treffen. Dort steht, wer was gesagt und entschieden hat.",
+  "ex": "Sie schreibt das Protokoll der Sitzung.",
+  "level": "B1"
+ },
+ {
+  "w": "Tagesordnung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Tagesordnungen · Tag + Ordnung",
+  "def": "Eine Liste der Themen für ein Treffen. So weiß jeder, worüber man spricht.",
+  "ex": "Das Thema steht auf der Tagesordnung.",
+  "level": "B1"
+ },
+ {
+  "w": "Beschluss",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Beschlüsse",
+  "def": "Eine offizielle Entscheidung einer Gruppe. Alle stimmen dafür.",
+  "ex": "Der Beschluss ist sehr wichtig.",
+  "level": "B1"
+ },
+ {
+  "w": "Abstimmung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Abstimmungen",
+  "def": "Menschen stimmen über eine Frage ab. Die Mehrheit entscheidet.",
+  "ex": "Die Abstimmung ist morgen.",
+  "level": "B1"
+ },
+ {
+  "w": "Kandidat",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Kandidaten",
+  "def": "Ein Mensch möchte ein Amt oder einen Job. Andere wählen ihn vielleicht.",
+  "ex": "Der Kandidat spricht mit den Bürgern.",
+  "level": "B1"
+ },
+ {
+  "w": "Mandat",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Mandate",
+  "def": "Ein Sitz im Parlament nach einer Wahl. Der Politiker vertritt die Bürger.",
+  "ex": "Sie hat ein Mandat im Bundestag.",
+  "level": "B2"
+ },
+ {
+  "w": "Fraktion",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Fraktionen",
+  "def": "Die Politiker einer Partei im Parlament. Sie arbeiten als Gruppe zusammen.",
+  "ex": "Die Fraktion trifft sich am Montag.",
+  "level": "B2"
+ },
+ {
+  "w": "Koalition",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Koalitionen",
+  "def": "Mehrere Parteien regieren zusammen. Sie einigen sich auf gemeinsame Ziele.",
+  "ex": "Die Koalition plant neue Gesetze.",
+  "level": "B1"
+ },
+ {
+  "w": "Bundestag",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural · Bund + Tag",
+  "def": "Das Parlament von Deutschland. Dort sitzen die gewählten Politiker.",
+  "ex": "Der Bundestag ist in Berlin.",
+  "level": "B1"
+ },
+ {
+  "w": "Bundesrat",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "meist ohne Plural · Bund + Rat",
+  "def": "Die Vertreter der Bundesländer in Berlin. Sie entscheiden über Gesetze mit.",
+  "ex": "Der Bundesrat stimmt über das Gesetz ab.",
+  "level": "B2"
+ },
+ {
+  "w": "Landtag",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Landtage · Land + Tag",
+  "def": "Das Parlament eines Bundeslandes. Dort machen Politiker Gesetze für das Land.",
+  "ex": "Der Landtag ist in der Hauptstadt.",
+  "level": "B1"
+ },
+ {
+  "w": "Kreistag",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Kreistage · Kreis + Tag",
+  "def": "Das Parlament eines Landkreises. Es entscheidet über lokale Themen.",
+  "ex": "Der Kreistag plant eine neue Schule.",
+  "level": "B2"
+ },
+ {
+  "w": "Stadtrat",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Stadträte · Stadt + Rat",
+  "def": "Die gewählten Vertreter einer Stadt. Sie entscheiden über die Stadt.",
+  "ex": "Der Stadtrat baut einen neuen Park.",
+  "level": "B1"
+ },
+ {
+  "w": "Gemeinderat",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Gemeinderäte · Gemeinde + Rat",
+  "def": "Die gewählten Vertreter einer Gemeinde. Sie entscheiden über lokale Fragen.",
+  "ex": "Der Gemeinderat trifft sich im Rathaus.",
+  "level": "B1"
+ },
+ {
+  "w": "Bürgermeister",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Bürgermeister · Bürger + Meister",
+  "def": "Der Chef einer Stadt oder Gemeinde. Die Bürger wählen ihn.",
+  "ex": "Der Bürgermeister eröffnet das Fest.",
+  "level": "A2"
+ },
+ {
+  "w": "Landrat",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Landräte · Land + Rat",
+  "def": "Der Chef eines Landkreises. Er leitet die Verwaltung dort.",
+  "ex": "Der Landrat besucht die Schule.",
+  "level": "B2"
+ },
+ {
+  "w": "Ministerpräsident",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Ministerpräsidenten · Minister + Präsident",
+  "def": "Der Regierungschef eines Bundeslandes. Er leitet die Regierung dort.",
+  "ex": "Der Ministerpräsident spricht im Landtag.",
+  "level": "B1"
+ },
+ {
+  "w": "Bundeskanzler",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Bundeskanzler · Bund + Kanzler",
+  "def": "Der Regierungschef von Deutschland. Er leitet die Bundesregierung.",
+  "ex": "Der Bundeskanzler ist in Berlin.",
+  "level": "B1"
+ },
+ {
+  "w": "Bundespräsident",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Bundespräsidenten · Bund + Präsident",
+  "def": "Das Staatsoberhaupt von Deutschland. Er vertritt das Land nach außen.",
+  "ex": "Der Bundespräsident besucht Italien.",
+  "level": "B1"
+ },
+ {
+  "w": "Staatssekretär",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Staatssekretäre · Staat + Sekretär",
+  "def": "Ein hoher Beamter in einem Ministerium. Er hilft dem Minister.",
+  "ex": "Der Staatssekretär leitet das Treffen.",
+  "level": "B2"
+ },
+ {
+  "w": "Botschafter",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Botschafter",
+  "def": "Der Vertreter eines Landes in einem anderen Land. Er arbeitet in der Botschaft.",
+  "ex": "Der Botschafter spricht mit der Regierung.",
+  "level": "B1"
+ },
+ {
+  "w": "Konsul",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Konsuln",
+  "def": "Ein Vertreter eines Landes in einer fremden Stadt. Er hilft seinen Bürgern dort.",
+  "ex": "Der Konsul hilft den Touristen.",
+  "level": "B2"
+ },
+ {
+  "w": "Diplomat",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Diplomaten",
+  "def": "Ein Vertreter eines Staates im Ausland. Er spricht mit anderen Regierungen.",
+  "ex": "Der Diplomat arbeitet in Rom.",
+  "level": "B1"
+ },
+ {
+  "w": "Semester",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Semester",
+  "def": "Ein halbes Jahr an der Uni. Das Studium hat viele Semester.",
+  "ex": "Sie ist im dritten Semester.",
+  "level": "A2"
+ },
+ {
+  "w": "Scheck",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Schecks",
+  "def": "Ein Papier für eine Zahlung. Die Bank zahlt damit Geld aus.",
+  "ex": "Er bezahlt mit einem Scheck.",
+  "level": "B1"
+ },
+ {
+  "w": "Wechsel",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Wechsel",
+  "def": "Ein Papier mit einem Zahlungsversprechen. Auch ein Tausch heißt so.",
+  "ex": "Der Wechsel ist nach drei Monaten fällig.",
+  "level": "B2"
+ },
+ {
+  "w": "Anleihemarkt",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Anleihemärkte · Anleihe + Markt",
+  "def": "Der Markt für Anleihen. Staaten und Firmen leihen dort Geld.",
+  "ex": "Der Anleihemarkt ist heute ruhig.",
+  "level": "B2"
+ },
+ {
+  "w": "Aktienkurs",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Aktienkurse · Aktie + Kurs",
+  "def": "Der Preis einer Aktie an der Börse. Er ändert sich jeden Tag.",
+  "ex": "Der Aktienkurs steigt heute.",
+  "level": "B1"
+ },
+ {
+  "w": "Börsenkurs",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Börsenkurse · Börse + Kurs",
+  "def": "Der Preis an der Börse. Er zeigt den Wert einer Aktie.",
+  "ex": "Der Börsenkurs fällt stark.",
+  "level": "B1"
+ },
+ {
+  "w": "Wechselkurs",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Wechselkurse · Wechsel + Kurs",
+  "def": "Der Preis einer Währung in einer anderen. Zum Beispiel Euro und Dollar.",
+  "ex": "Der Wechselkurs ist heute gut.",
+  "level": "B1"
+ },
+ {
+  "w": "Inflationsrate",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Inflationsraten · Inflation + Rate",
+  "def": "Sie zeigt, wie schnell die Preise steigen. Eine hohe Rate ist schlecht für das Geld.",
+  "ex": "Die Inflationsrate ist zwei Prozent.",
+  "level": "B2"
+ },
+ {
+  "w": "Arbeitslosenquote",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Arbeitslosenquoten · Arbeitslose + Quote",
+  "def": "Sie zeigt den Anteil der Menschen ohne Arbeit. Sie ist eine wichtige Zahl.",
+  "ex": "Die Arbeitslosenquote sinkt langsam.",
+  "level": "B2"
+ },
+ {
+  "w": "Bruttoinlandsprodukt",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Bruttoinlandsprodukte · brutto + Inland + Produkt",
+  "def": "Der Wert aller Waren und Dienste eines Landes in einem Jahr. Es zeigt die Wirtschaftskraft.",
+  "ex": "Das Bruttoinlandsprodukt wächst dieses Jahr.",
+  "level": "B2"
+ },
+ {
+  "w": "Staatsverschuldung",
+  "art": "die",
+  "pos": "Substantiv",
+  "gen": "feminin",
+  "extra": "Plural: die Staatsverschuldungen · Staat + Verschuldung",
+  "def": "Alle Schulden eines Staates zusammen. Der Staat muss sie zurückzahlen.",
+  "ex": "Die Staatsverschuldung ist sehr hoch.",
+  "level": "B2"
+ },
+ {
+  "w": "Haushaltsdefizit",
+  "art": "das",
+  "pos": "Substantiv",
+  "gen": "neutral",
+  "extra": "Plural: die Haushaltsdefizite · Haushalt + Defizit",
+  "def": "Der Staat gibt mehr Geld aus als er bekommt. Es fehlt Geld im Haushalt.",
+  "ex": "Das Haushaltsdefizit wird kleiner.",
+  "level": "B2"
+ },
+ {
+  "w": "Nachtragshaushalt",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Nachtragshaushalte · Nachtrag + Haushalt",
+  "def": "Ein extra Plan für das Geld des Staates. Er kommt später im Jahr dazu.",
+  "ex": "Der Nachtragshaushalt ist nötig.",
+  "level": "B2"
+ },
+ {
+  "w": "Bundeshaushalt",
+  "art": "der",
+  "pos": "Substantiv",
+  "gen": "maskulin",
+  "extra": "Plural: die Bundeshaushalte · Bund + Haushalt",
+  "def": "Der Geldplan der Bundesregierung für ein Jahr. Dort stehen Einnahmen und Ausgaben.",
+  "ex": "Der Bundeshaushalt ist sehr groß.",
+  "level": "B2"
  }
 ];
